@@ -48,7 +48,7 @@
   .b-raqam{flex:none;width:34px;height:34px;border-radius:12px;display:grid;place-items:center;background:var(--matn);color:#fff;font-weight:800}
   .bolim h2{font-size:1.25rem;line-height:1.25}
   .daftar{font-size:.8rem;color:var(--xira);font-weight:700;margin-bottom:12px}
-  .formula{margin:6px 0 12px;padding:16px 10px;border-radius:16px;background:#FAF7FB;border:2px dashed var(--chiziq);text-align:center;font-size:1.35rem;font-weight:700}
+  .formula{margin:6px 0 12px;padding:16px 10px;border-radius:16px;background:#FAF7FB;border:2px dashed var(--chiziq);text-align:center;font-size:clamp(1.02rem,5.4vw,1.35rem);font-weight:700}
   .sodda{padding:12px 14px;border-radius:14px;background:var(--sariq-och);margin-bottom:12px}
   .sodda b{font-weight:800}
   .bolim p{margin-bottom:10px}
@@ -101,6 +101,16 @@
   .shpargalka div{padding:10px 12px;border-radius:12px;background:#FFFFFFCC;font-weight:700}
   .shpargalka small{display:block;color:var(--xira);font-weight:700;font-size:.75rem}
 
+  /* ovoz pleyeri */
+  .ovoz{display:flex;align-items:center;gap:10px;padding:10px 12px;margin:4px 0 14px;border-radius:16px;background:linear-gradient(90deg,#FFE9F1,#EAF1FF);border:1px solid #F3D5E2}
+  .ijro{flex:none;width:44px;height:44px;border-radius:50%;background:var(--p);color:#fff;font-size:1.05rem;display:grid;place-items:center;box-shadow:0 6px 14px -6px var(--p)}
+  .ovoz.ketyapti .ijro{background:var(--matn)}
+  .ovoz-ich{flex:1;min-width:0}
+  .ovoz-ich b{display:block;font-size:.86rem;font-weight:800;margin-bottom:5px}
+  .yol{height:6px;border-radius:9px;background:#FFFFFFB0;overflow:hidden;cursor:pointer}
+  .yol i{display:block;height:100%;width:0;background:var(--p);border-radius:9px}
+  .vaqt{flex:none;font-size:.8rem;font-weight:700;color:var(--xira);font-variant-numeric:tabular-nums;min-width:34px;text-align:right}
+  .tezlik{flex:none;padding:5px 8px;border-radius:9px;background:#FFFFFFB0;font-size:.78rem;font-weight:800}
   @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} .bolak,.variant{transition:none} .variant.xato{animation:none} }
 </style>
 </head>
@@ -122,6 +132,7 @@
 
   <section class="bolim">
     <h2 style="margin-bottom:8px">Avval bitta sir 🤫</h2>
+    <div class="ovoz" data-src="ovoz/0.mp3"><button class="ijro" type="button" aria-label="Kirishni tinglash">▶</button><div class="ovoz-ich"><b>🎧 Kirish so'zi</b><div class="yol"><i></i></div></div><span class="vaqt">0:00</span><button class="tezlik" type="button" aria-label="Tezlik">1×</button></div>
     <p>Daftaringda hamma joyda <b class="P">P</b> va <b class="Q">Q</b> harflari bor. Ular — shunchaki «qutichalar». Formulaga qavs ichidagi <b>birinchi narsani</b> <b class="P">P</b> deb, <b>ikkinchisini</b> <b class="Q">Q</b> deb qo'yasan. Masalan <span class="f">(<span class="P">2<i class="h">a</i></span> + <span class="Q">1</span>)<sup>2</sup></span> da <span class="P"><b>P</b> = 2<i class="h">a</i></span>, <span class="Q"><b>Q</b> = 1</span>.</p>
     <p style="margin:0">Bu sahifada <span class="P"><b>pushti</b></span> — har doim birinchi had, <span class="Q"><b>ko'k</b></span> — ikkinchi had. Ranglarni kuzatib borsang, adashmaysan.</p>
   </section>
@@ -130,6 +141,7 @@
   <section class="bolim" id="b1">
     <div class="b-bosh"><div class="b-raqam">1</div><h2>Yig'indining kvadrati</h2></div>
     <p class="daftar">Daftarda: №31–60, №101</p>
+    <div class="ovoz" data-src="ovoz/1.mp3"><button class="ijro" type="button" aria-label="Ovozli tushuntirishni tinglash">▶</button><div class="ovoz-ich"><b>🎧 Tinglash</b><div class="yol"><i></i></div></div><span class="vaqt">0:00</span><button class="tezlik" type="button" aria-label="Tezlik">1×</button></div>
     <div class="formula">(<span class="P"><i class="h">a</i></span> + <span class="Q"><i class="h">b</i></span>)<sup>2</sup> = <span class="P"><i class="h">a</i><sup>2</sup></span> + 2<span class="P"><i class="h">a</i></span><span class="Q"><i class="h">b</i></span> + <span class="Q"><i class="h">b</i><sup>2</sup></span></div>
     <p class="sodda"><b>Oddiy tilda:</b> birinchisining kvadrati, <b>plyus</b> ikkalasining ko'paytmasi <b>ikki marta</b>, <b>plyus</b> ikkinchisining kvadrati.</p>
     <h3>Nega shunday? Rasmga qara 👇</h3>
@@ -157,6 +169,7 @@
   <section class="bolim" id="b2">
     <div class="b-bosh"><div class="b-raqam">2</div><h2>Ayirmaning kvadrati</h2></div>
     <p class="daftar">Daftarda: №31–60, №103–104</p>
+    <div class="ovoz" data-src="ovoz/2.mp3"><button class="ijro" type="button" aria-label="Ovozli tushuntirishni tinglash">▶</button><div class="ovoz-ich"><b>🎧 Tinglash</b><div class="yol"><i></i></div></div><span class="vaqt">0:00</span><button class="tezlik" type="button" aria-label="Tezlik">1×</button></div>
     <div class="formula">(<span class="P"><i class="h">a</i></span> − <span class="Q"><i class="h">b</i></span>)<sup>2</sup> = <span class="P"><i class="h">a</i><sup>2</sup></span> − 2<span class="P"><i class="h">a</i></span><span class="Q"><i class="h">b</i></span> + <span class="Q"><i class="h">b</i><sup>2</sup></span></div>
     <p class="sodda"><b>Oddiy tilda:</b> 1-formulaning o'zi, faqat <b>o'rtadagi had minus</b> bo'ladi. Oxirgi had <b>doim plyus</b> — chunki istalgan sonning kvadrati manfiy bo'lmaydi.</p>
     <h3>Misol <span class="misol-raqam">№34</span> <span class="f">(<span class="P">3<i class="h">b</i></span> − <span class="Q">2</span>)<sup>2</sup></span></h3>
@@ -176,6 +189,7 @@
   <section class="bolim" id="b3">
     <div class="b-bosh"><div class="b-raqam">3</div><h2>Kvadratlar ayirmasi</h2></div>
     <p class="daftar">Daftarda: №1–30, №79, №122–127</p>
+    <div class="ovoz" data-src="ovoz/3.mp3"><button class="ijro" type="button" aria-label="Ovozli tushuntirishni tinglash">▶</button><div class="ovoz-ich"><b>🎧 Tinglash</b><div class="yol"><i></i></div></div><span class="vaqt">0:00</span><button class="tezlik" type="button" aria-label="Tezlik">1×</button></div>
     <div class="formula">(<span class="P"><i class="h">a</i></span> − <span class="Q"><i class="h">b</i></span>)(<span class="P"><i class="h">a</i></span> + <span class="Q"><i class="h">b</i></span>) = <span class="P"><i class="h">a</i><sup>2</sup></span> − <span class="Q"><i class="h">b</i><sup>2</sup></span></div>
     <p class="sodda"><b>Oddiy tilda:</b> ikkita «egizak» qavs — ichidagi narsalar bir xil, faqat bittasida <b>minus</b>, bittasida <b>plyus</b>. Javob: <b>plyusli va minusli qavsda bir xil turgan</b> hadning kvadrati <b>minus</b> ishorasi almashgan hadning kvadrati. O'rtada hech narsa qolmaydi.</p>
     <h3>O'rtadagi hadlar qayoqqa ketdi?</h3>
@@ -224,7 +238,8 @@
   <section class="bolim" id="b4">
     <div class="b-bosh"><div class="b-raqam">4</div><h2>Uch hadning kvadrati</h2></div>
     <p class="daftar">Daftarda: №61–70</p>
-    <div class="formula" style="font-size:1.1rem">(<i class="h">a</i> + <i class="h">b</i> + <i class="h">c</i>)<sup>2</sup> = <i class="h">a</i><sup>2</sup> + <i class="h">b</i><sup>2</sup> + <i class="h">c</i><sup>2</sup> + 2<i class="h">ab</i> + 2<i class="h">ac</i> + 2<i class="h">bc</i></div>
+    <div class="ovoz" data-src="ovoz/4.mp3"><button class="ijro" type="button" aria-label="Ovozli tushuntirishni tinglash">▶</button><div class="ovoz-ich"><b>🎧 Tinglash</b><div class="yol"><i></i></div></div><span class="vaqt">0:00</span><button class="tezlik" type="button" aria-label="Tezlik">1×</button></div>
+    <div class="formula" style="font-size:clamp(.86rem,4.3vw,1.1rem)">(<i class="h">a</i> + <i class="h">b</i> + <i class="h">c</i>)<sup>2</sup> = <i class="h">a</i><sup>2</sup> + <i class="h">b</i><sup>2</sup> + <i class="h">c</i><sup>2</sup> + 2<i class="h">ab</i> + 2<i class="h">ac</i> + 2<i class="h">bc</i></div>
     <p class="sodda"><b>Oddiy tilda:</b> 1) har birining kvadrati; 2) har bir <b>juftlik</b> ko'paytmasi <b>ikki marta</b>. Juftliklar doim 3 ta: <i class="h">ab</i>, <i class="h">ac</i>, <i class="h">bc</i>. Jami 6 ta had chiqadi.</p>
     <p><b>Ishora qoidasi:</b> minusli hadni minusi bilan birga ol. Kvadratlar doim plyus, juftlikda esa «minus × plyus = minus», «minus × minus = plyus».</p>
     <h3>Misol <span class="misol-raqam">№62</span> <span class="f">(<i class="h">a</i> + <i class="h">b</i> − 3)<sup>2</sup></span></h3>
@@ -241,6 +256,7 @@
   <section class="bolim" id="b5">
     <div class="b-bosh"><div class="b-raqam">5</div><h2>Teskari yo'l: to'la kvadrat</h2></div>
     <p class="daftar">Daftarda: №81–100, №106–118, №129–130</p>
+    <div class="ovoz" data-src="ovoz/5.mp3"><button class="ijro" type="button" aria-label="Ovozli tushuntirishni tinglash">▶</button><div class="ovoz-ich"><b>🎧 Tinglash</b><div class="yol"><i></i></div></div><span class="vaqt">0:00</span><button class="tezlik" type="button" aria-label="Tezlik">1×</button></div>
     <p>Endi formulani <b>o'ngdan chapga</b> o'qiymiz: uzun ifodani qisqa qavsga yig'amiz.</p>
 
     <h3>A) Tanib olish <span class="misol-raqam">№92</span> <span class="f"><i class="h">a</i><sup>2</sup> + 6<i class="h">a</i> + 9</span></h3>
@@ -298,7 +314,7 @@
 <script>
 "use strict";
 const $ = id => document.getElementById(id);
-const H = s => s.replace(/\b([a-z])\b/g, '<i class="h">$1</i>').replace(/\^(\d+)/g, "<sup>$1</sup>");
+const H = s => s.replace(/(^|[^A-Za-z'])([abcmxy])(?![A-Za-z'])/g, '$1<i class="h">$2</i>').replace(/\^(\d+)/g, "<sup>$1</sup>");
 
 /* ---------- testlar (har bir javob qo'lda tekshirilgan) ---------- */
 const TESTLAR = {
@@ -424,6 +440,46 @@ $("kochir").addEventListener("click", ()=>{
   $("kesmaMatn").innerHTML = kochdi
     ? "Endi bu — to'rtburchak: eni <b><i class=\"h\">a</i> + <i class=\"h\">b</i></b>, bo'yi <b><i class=\"h\">a</i> − <i class=\"h\">b</i></b>. Yuzi o'zgarmadi — demak <b>(<i class=\"h\">a</i> − <i class=\"h\">b</i>)(<i class=\"h\">a</i> + <i class=\"h\">b</i>) = <i class=\"h\">a</i><sup>2</sup> − <i class=\"h\">b</i><sup>2</sup></b> 🎉"
     : "Tomoni <i class=\"h\">a</i> bo'lgan kvadratdan <i class=\"h\">b</i>×<i class=\"h\">b</i> burchakni kesdik. Qolgani: <b><i class=\"h\">a</i><sup>2</sup> − <i class=\"h\">b</i><sup>2</sup></b>.";
+});
+
+/* ---------- ovozli tushuntirish: bir vaqtda faqat bittasi ---------- */
+const TEZLIKLAR = [1, 1.25, 0.85];
+let joriyOvoz = null;
+function vaqtYoz(s){ s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); }
+document.querySelectorAll(".ovoz").forEach(o=>{
+  const audio = new Audio(); audio.preload = "metadata"; audio.src = o.dataset.src;
+  const ijro = o.querySelector(".ijro"), chiziq = o.querySelector(".yol i"), vaqt = o.querySelector(".vaqt"), tez = o.querySelector(".tezlik");
+  let tezI = 0;
+  const holat = ()=>{
+    const ket = !audio.paused;
+    o.classList.toggle("ketyapti", ket);
+    ijro.textContent = ket ? "❚❚" : "▶";
+    ijro.setAttribute("aria-label", ket ? "To'xtatish" : "Tinglash");
+  };
+  audio.addEventListener("loadedmetadata", ()=>{ vaqt.textContent = vaqtYoz(audio.duration); });
+  audio.addEventListener("timeupdate", ()=>{
+    if(audio.duration) chiziq.style.width = (audio.currentTime / audio.duration * 100).toFixed(1) + "%";
+    vaqt.textContent = vaqtYoz(audio.paused && !audio.currentTime ? audio.duration : audio.currentTime);
+  });
+  audio.addEventListener("play", holat);
+  audio.addEventListener("pause", holat);
+  audio.addEventListener("ended", ()=>{ audio.currentTime = 0; chiziq.style.width = "0"; vaqt.textContent = vaqtYoz(audio.duration); holat(); });
+  ijro.addEventListener("click", ()=>{
+    if(audio.paused){
+      if(joriyOvoz && joriyOvoz !== audio) joriyOvoz.pause();
+      joriyOvoz = audio; audio.play().catch(()=>{});
+    } else audio.pause();
+  });
+  o.querySelector(".yol").addEventListener("click", e=>{
+    if(!audio.duration) return;
+    const r = e.currentTarget.getBoundingClientRect();
+    audio.currentTime = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)) * audio.duration;
+  });
+  tez.addEventListener("click", ()=>{
+    tezI = (tezI + 1) % TEZLIKLAR.length;
+    audio.playbackRate = TEZLIKLAR[tezI];
+    tez.textContent = String(TEZLIKLAR[tezI]).replace(".", ",") + "×";
+  });
 });
 
 mundarijaYangila();
