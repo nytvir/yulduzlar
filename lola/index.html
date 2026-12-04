@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Omina uchun lolalar</title>
+<meta name="description" content="Senga gul olib keldim. Ularga barmog'ing bilan teg.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Senga gul olib keldim 🌺">
+<meta property="og:description" content="Och-u, ularga barmog'ing bilan teg.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Lora:ital,wght@1,500&display=swap">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;background:#000;color:#FBEDE8;overflow:hidden;-webkit-tap-highlight-color:transparent}
+  button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+  [hidden]{display:none!important}
+
+  #gullar{position:fixed;inset:0;width:100%;height:100%;border:0;opacity:0;transition:opacity 2.2s ease}
+  #gullar.kor{opacity:1}
+
+  /* yuqoridagi yozuvlar — gullarga tegishga xalal bermaydi */
+  #yozuv{position:fixed;left:0;right:0;top:calc(env(safe-area-inset-top) + 7vh);padding:0 22px;text-align:center;pointer-events:none;z-index:2}
+  #qator{font:700 clamp(1.55rem,7vw,2.2rem)/1.2 "Caveat",cursive;color:#FFE9E4;text-shadow:0 0 18px #C8204A88,0 2px 10px #000;
+    opacity:0;transform:translateY(8px);transition:opacity 1.4s ease,transform 1.4s ease}
+  #qator.kor{opacity:1;transform:none}
+  #qator.oxirgi{color:#FFD3DC}
+
+  /* kirish */
+  #kirish{position:fixed;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;
+    background:radial-gradient(80% 50% at 50% 55%,#2A0710 0%,#000 70%);transition:opacity 1.2s ease}
+  #kirish.ket{opacity:0;pointer-events:none}
+  .konvert{width:150px;height:104px;position:relative;margin-bottom:30px;animation:suz 4s ease-in-out infinite}
+  .konvert i{position:absolute;inset:0;border-radius:8px;background:linear-gradient(160deg,#F7E6DA,#E9CDBB);box-shadow:0 14px 40px #C8204A44}
+  .konvert b{position:absolute;left:0;right:0;top:0;height:62%;background:linear-gradient(180deg,#EFD9C9,#E2C2AE);clip-path:polygon(0 0,100% 0,50% 100%);border-radius:8px 8px 0 0}
+  .konvert u{position:absolute;left:50%;top:52%;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#E24A68,#9C1430);box-shadow:0 2px 6px #0006;text-decoration:none;display:grid;place-items:center;font-size:13px}
+  @keyframes suz{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
+  #kirish h1{font:700 2.6rem/1 "Caveat",cursive;color:#FFE9E4}
+  #kirish p{font:italic 500 1.08rem/1.5 "Lora",serif;color:#E8C9C2;margin-top:10px}
+  #och{margin-top:30px;padding:14px 34px;border-radius:999px;background:linear-gradient(180deg,#E24A68,#A8173A);color:#fff;font:italic 500 1.1rem "Lora",serif;
+    box-shadow:0 0 0 8px #E24A6822,0 12px 30px #A8173A66}
+  #och:active{transform:scale(.97)}
+
+  /* xat kartochkasi */
+  #xatTugma{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:3;width:52px;height:52px;border-radius:50%;
+    background:#1A0A0Ecc;box-shadow:0 0 0 1px #ffffff26,0 0 24px #C8204A55;font-size:1.45rem;display:grid;place-items:center;opacity:0;transition:opacity 1s}
+  #xatTugma.kor{opacity:1}
+  #xatTugma.yangi::after{content:"";position:absolute;top:6px;right:6px;width:10px;height:10px;border-radius:50%;background:#FF5A7A;box-shadow:0 0 8px #FF5A7A}
+  #xat{position:fixed;inset:0;z-index:6;display:grid;place-items:center;padding:24px;background:#000a;opacity:0;pointer-events:none;transition:opacity .5s}
+  #xat.kor{opacity:1;pointer-events:auto}
+  .kartochka{width:min(100%,360px);padding:26px 24px 20px;border-radius:6px;background:linear-gradient(170deg,#FBF4EC,#F1E3D6);color:#3A1A22;
+    box-shadow:0 30px 60px #000c;transform:rotate(-2deg) translateY(16px);transition:transform .6s cubic-bezier(.2,1.3,.4,1)}
+  #xat.kor .kartochka{transform:rotate(-2deg)}
+  .kartochka p{font:700 1.5rem/1.3 "Caveat",cursive;margin-bottom:10px}
+  .kartochka .imzo{text-align:right;color:#A8173A}
+  .kartochka small{display:block;margin-top:14px;font:italic 500 .72rem "Lora",serif;color:#9A8478;text-align:center}
+  .kartochka button{display:block;margin:14px auto 0;padding:9px 22px;border-radius:999px;background:#3A1A22;color:#FBF4EC;font:italic 500 .95rem "Lora",serif}
+</style>
+</head>
+<body>
+
+<iframe id="gullar" title="Lolalar — barmoq bilan teging" allow="autoplay; fullscreen" referrerpolicy="no-referrer"></iframe>
+
+<div id="yozuv" aria-live="polite"><p id="qator"></p></div>
+
+<button id="xatTugma" type="button" aria-label="Xatni ochish">💌</button>
+<div id="xat" role="dialog" aria-modal="true" aria-label="Ramzdan xat">
+  <div class="kartochka">
+    <p>Omina,</p>
+    <p>bu gullarni men chizmadim — lekin senga atab olib keldim. Ular hech qachon so'limaydi.</p>
+    <p>Xuddi menga sen bergan baxt kabi 🌺</p>
+    <p class="imzo">— Ramz</p>
+    <small>Gullar: Rajdeep Sah «Lilies»</small>
+    <button id="yop" type="button">Gullarga qaytish</button>
+  </div>
+</div>
+
+<section id="kirish">
+  <div class="konvert" aria-hidden="true"><i></i><b></b><u>♥</u></div>
+  <h1>Omina,</h1>
+  <p>senga gul olib keldim.</p>
+  <button id="och" type="button">Ochish 🌺</button>
+</section>
+
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+// Gullar muallifning o'z sahifasidan, o'zgartirilmasdan ochiladi (wallpaper=1 — guldasta pastroqda, tepada yozuvga joy qoladi)
+const GULLAR = "https://rajdeepsah.github.io/flowers/?wallpaper=1";
+
+const QATORLAR = [
+  ["Gullarga barmog'ing bilan teg…", 6000],
+  ["Tortib ko'r — egiladi. Bossang — ochiladi 🌺", 7000],
+  ["Har bir yaprog'i qo'lda emas, kod bilan chizilgan.", 6500],
+  ["Lekin ularning hech biri senchalik chiroyli emas.", 7000],
+  ["Bu gullar hech qachon so'limaydi…", 6000],
+  ["…xuddi senga bo'lgan sevgim kabi.", 7000],
+  ["Seni sevaman, Omina ♥", 0]
+];
+
+// gullar oldindan yuklana boshlaydi — ochilganda kutish kam bo'ladi
+$("gullar").src = GULLAR;
+
+let taymer = null;
+function qatorlarniBoshla(i){
+  const q = $("qator"), [matn, ms] = QATORLAR[i];
+  q.classList.remove("kor");
+  taymer = setTimeout(()=>{
+    q.textContent = matn;
+    q.classList.toggle("oxirgi", i === QATORLAR.length - 1);
+    q.classList.add("kor");
+    if(i === QATORLAR.length - 1){ $("xatTugma").classList.add("kor","yangi"); return; }
+    taymer = setTimeout(()=>qatorlarniBoshla(i + 1), ms);
+  }, i === 0 ? 1600 : 1200);
+}
+
+$("och").addEventListener("click", ()=>{
+  $("kirish").classList.add("ket");
+  $("gullar").classList.add("kor");
+  setTimeout(()=>{ $("kirish").hidden = true; }, 1300);
+  qatorlarniBoshla(0);
+  // 25 soniyadan keyin xat tugmasi o'zi ko'rinadi (yozuvlar tugashini kutmasa ham)
+  setTimeout(()=>$("xatTugma").classList.add("kor"), 25000);
+});
+
+function xatOch(){ $("xat").classList.add("kor"); $("xatTugma").classList.remove("yangi"); }
+function xatYop(){ $("xat").classList.remove("kor"); }
+$("xatTugma").addEventListener("click", xatOch);
+$("yop").addEventListener("click", xatYop);
+$("xat").addEventListener("click", e=>{ if(e.target === $("xat")) xatYop(); });
+</script>
+</body>
+</html>
