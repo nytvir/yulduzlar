@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>Omina uchun lolalar</title>
-<meta name="description" content="Senga gul olib keldim. Ularga barmog'ing bilan teg.">
+<meta name="description" content="Qor yog'di-yu, senga gul olib keldim.">
 <meta name="theme-color" content="#000000">
-<meta property="og:title" content="Senga gul olib keldim 🌺">
+<meta property="og:title" content="Qor yog'di-yu, senga gul olib keldim 🌺❄️">
 <meta property="og:description" content="Och-u, ularga barmog'ing bilan teg.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,6 +19,7 @@
 
   #gullar{position:fixed;inset:0;width:100%;height:100%;border:0;opacity:0;transition:opacity 2.2s ease}
   #gullar.kor{opacity:1}
+  #qor{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
 
   /* yuqoridagi yozuvlar — gullarga tegishga xalal bermaydi */
   #yozuv{position:fixed;left:0;right:0;top:calc(env(safe-area-inset-top) + 7vh);padding:0 22px;text-align:center;pointer-events:none;z-index:2}
@@ -28,7 +29,7 @@
   #qator.oxirgi{color:#FFD3DC}
 
   /* kirish */
-  #kirish{position:fixed;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;
+  #kirish{position:fixed;inset:0;z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;
     background:radial-gradient(80% 50% at 50% 55%,#2A0710 0%,#000 70%);transition:opacity 1.2s ease}
   #kirish.ket{opacity:0;pointer-events:none}
   .konvert{width:150px;height:104px;position:relative;margin-bottom:30px;animation:suz 4s ease-in-out infinite}
@@ -62,14 +63,16 @@
 
 <iframe id="gullar" title="Lolalar — barmoq bilan teging" allow="autoplay; fullscreen" referrerpolicy="no-referrer"></iframe>
 
+<canvas id="qor" aria-hidden="true"></canvas>
+
 <div id="yozuv" aria-live="polite"><p id="qator"></p></div>
 
 <button id="xatTugma" type="button" aria-label="Xatni ochish">💌</button>
 <div id="xat" role="dialog" aria-modal="true" aria-label="Ramzdan xat">
   <div class="kartochka">
     <p>Omina,</p>
-    <p>bu gullarni men chizmadim — lekin senga atab olib keldim. Ular hech qachon so'limaydi.</p>
-    <p>Xuddi menga sen bergan baxt kabi 🌺</p>
+    <p>tashqarida qor yog'yapti, men esa senga gul olib keldim.</p>
+    <p>Ular hech qachon so'limaydi — mening sevgim kabi 🌺</p>
     <p class="imzo">— Ramz</p>
     <small>Gullar: Rajdeep Sah «Lilies»</small>
     <button id="yop" type="button">Gullarga qaytish</button>
@@ -79,7 +82,7 @@
 <section id="kirish">
   <div class="konvert" aria-hidden="true"><i></i><b></b><u>♥</u></div>
   <h1>Omina,</h1>
-  <p>senga gul olib keldim.</p>
+  <p>Qor yog'di-yu… senga gul olib keldim.</p>
   <button id="och" type="button">Ochish 🌺</button>
 </section>
 
@@ -94,8 +97,8 @@ const QATORLAR = [
   ["Tortib ko'r — egiladi. Bossang — ochiladi 🌺", 7000],
   ["Har bir yaprog'i qo'lda emas, kod bilan chizilgan.", 6500],
   ["Lekin ularning hech biri senchalik chiroyli emas.", 7000],
-  ["Bu gullar hech qachon so'limaydi…", 6000],
-  ["…xuddi senga bo'lgan sevgim kabi.", 7000],
+  ["Ular hech qachon so'limaydi…", 6000],
+  ["…mening sevgim kabi.", 7000],
   ["Seni sevaman, Omina ♥", 0]
 ];
 
@@ -123,6 +126,30 @@ $("och").addEventListener("click", ()=>{
   // 25 soniyadan keyin xat tugmasi o'zi ko'rinadi (yozuvlar tugashini kutmasa ham)
   setTimeout(()=>$("xatTugma").classList.add("kor"), 25000);
 });
+
+/* yengil qor — gullarga tegishga xalal bermaydi */
+(function qor(){
+  const k = $("qor"), x = k.getContext("2d"), kam = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let w = 0, h = 0, parcha = [], oxirgi = 0;
+  function olcham(){
+    const d = Math.min(2, devicePixelRatio || 1);
+    w = innerWidth; h = innerHeight; k.width = w * d; k.height = h * d; x.setTransform(d, 0, 0, d, 0, 0);
+  }
+  addEventListener("resize", olcham); olcham();
+  const soni = kam ? 25 : 70;
+  for(let i = 0; i < soni; i++) parcha.push({ x:Math.random() * w, y:Math.random() * h, r:.8 + Math.random() * 2.2, v:14 + Math.random() * 26, f:Math.random() * 6 });
+  function kadr(t){
+    const dt = Math.min(60, t - (oxirgi || t)); oxirgi = t;
+    x.clearRect(0, 0, w, h); x.fillStyle = "rgba(255,255,255,.75)";
+    for(const p of parcha){
+      p.y += p.v * dt / 1000; p.f += dt / 1100;
+      if(p.y > h + 4){ p.y = -4; p.x = Math.random() * w; }
+      x.beginPath(); x.arc(p.x + Math.sin(p.f) * 12, p.y, p.r, 0, 6.3); x.fill();
+    }
+    requestAnimationFrame(kadr);
+  }
+  requestAnimationFrame(kadr);
+})();
 
 function xatOch(){ $("xat").classList.add("kor"); $("xatTugma").classList.remove("yangi"); }
 function xatYop(){ $("xat").classList.remove("kor"); }
