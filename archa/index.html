@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Omina uchun archa</title>
+<meta name="description" content="Qor yog'di-yu, senga archa bezadim.">
+<meta name="theme-color" content="#050d1a">
+<meta property="og:title" content="Qor yog'di-yu, senga archa bezadim 🎄">
+<meta property="og:description" content="Och-u, archaga barmog'ing bilan teg.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Caveat:wght@600;700&family=Lora:ital,wght@1,500&display=swap">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;overflow:hidden;background:#050d1a;color:#fceea7;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+  button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+  [hidden]{display:none!important}
+  #canvas-container{position:fixed;inset:0;z-index:1;touch-action:none}
+  #canvas-container canvas{display:block;touch-action:none}
+
+  #ustki{position:fixed;left:0;right:0;top:calc(env(safe-area-inset-top) + 4vh);z-index:2;text-align:center;pointer-events:none;padding:0 16px}
+  #ustki small{display:block;font:700 clamp(1.6rem,7vw,2.2rem)/1 "Caveat",cursive;color:#ffd7a0;text-shadow:0 0 18px #ffaa0066}
+  #ustki h1{margin-top:4px;font:400 clamp(1.25rem,6vw,2.6rem)/1.15 "Cinzel",serif;letter-spacing:.12em;
+    background:linear-gradient(to bottom,#fff,#eebb66);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+    text-shadow:0 0 40px rgba(252,238,167,.35)}
+  #maslahat{position:fixed;left:0;right:0;bottom:calc(22px + env(safe-area-inset-bottom));z-index:2;text-align:center;pointer-events:none;
+    font:italic 500 .9rem "Lora",serif;letter-spacing:.06em;color:#d4af37cc;padding:0 70px}
+
+  #kirish{position:fixed;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;
+    background:radial-gradient(80% 50% at 50% 55%,#132a44 0%,#050d1a 70%);transition:opacity 1.2s ease}
+  #kirish.ket{opacity:0;pointer-events:none}
+  .konvert{width:150px;height:104px;position:relative;margin-bottom:30px;animation:suz 4s ease-in-out infinite}
+  .konvert i{position:absolute;inset:0;border-radius:8px;background:linear-gradient(160deg,#F7E6DA,#E9CDBB);box-shadow:0 14px 40px #d4af3740}
+  .konvert b{position:absolute;left:0;right:0;top:0;height:62%;background:linear-gradient(180deg,#EFD9C9,#E2C2AE);clip-path:polygon(0 0,100% 0,50% 100%);border-radius:8px 8px 0 0}
+  .konvert u{position:absolute;left:50%;top:52%;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#E24A68,#9C1430);box-shadow:0 2px 6px #0006;text-decoration:none;display:grid;place-items:center;font-size:13px;color:#fff}
+  @keyframes suz{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
+  #kirish h2{font:700 2.6rem/1 "Caveat",cursive;color:#FFE9D4}
+  #kirish p{font:italic 500 1.08rem/1.5 "Lora",serif;color:#E8D3B5;margin-top:10px}
+  #och{margin-top:30px;padding:14px 34px;border-radius:999px;background:linear-gradient(180deg,#ffe08a,#d4a437);color:#2a1a05;font:italic 500 1.1rem "Lora",serif;
+    box-shadow:0 0 0 8px #d4af3722,0 12px 30px #d4a43766}
+  #och:active{transform:scale(.97)}
+
+  #xatTugma{position:fixed;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:3;width:52px;height:52px;border-radius:50%;
+    background:#0b1a2ecc;box-shadow:0 0 0 1px #d4af3755,0 0 24px #d4af3744;font-size:1.45rem;display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity 1s}
+  #xatTugma.kor{opacity:1;pointer-events:auto}
+  #xatTugma.yangi::after{content:"";position:absolute;top:6px;right:6px;width:10px;height:10px;border-radius:50%;background:#FF5A7A;box-shadow:0 0 8px #FF5A7A}
+  #xat{position:fixed;inset:0;z-index:6;display:grid;place-items:center;padding:24px;background:#000a;opacity:0;pointer-events:none;transition:opacity .5s}
+  #xat.kor{opacity:1;pointer-events:auto}
+  .kartochka{width:min(100%,360px);padding:26px 24px 20px;border-radius:6px;background:linear-gradient(170deg,#FBF4EC,#F1E3D6);color:#3A1A22;
+    box-shadow:0 30px 60px #000c;transform:rotate(-2deg) translateY(16px);transition:transform .6s cubic-bezier(.2,1.3,.4,1)}
+  #xat.kor .kartochka{transform:rotate(-2deg)}
+  .kartochka p{font:700 1.5rem/1.3 "Caveat",cursive;margin-bottom:10px}
+  .kartochka .imzo{text-align:right;color:#A8173A}
+  .kartochka small{display:block;margin-top:12px;font:italic 500 .7rem "Lora",serif;color:#9A8478;text-align:center}
+  .kartochka button{display:block;margin:14px auto 0;padding:9px 22px;border-radius:999px;background:#3A1A22;color:#FBF4EC;font:italic 500 .95rem "Lora",serif}
+  #xato{position:fixed;inset:auto 20px 40%;z-index:4;text-align:center;font:italic 500 1rem "Lora",serif;color:#E8D3B5}
+</style>
+</head>
+<body>
+<div id="canvas-container"></div>
+
+<div id="ustki"><small>Omina,</small><h1>Yangi yil muborak</h1></div>
+<p id="maslahat"></p>
+
+<button id="xatTugma" type="button" aria-label="Xatni ochish">💌</button>
+<div id="xat" role="dialog" aria-modal="true" aria-label="Ramzdan xat">
+  <div class="kartochka">
+    <p>Omina,</p>
+    <p>bu yilning eng chiroyli voqeasi — sen bo'lding.</p>
+    <p>Yangi yilda faqat bitta tilagim bor: keyingi archani ikkalamiz bitta uyda bezaylik 🎄</p>
+    <p class="imzo">— Ramz</p>
+    <small>Archa: Pan Wang «Grand Luxury Tree» (MIT litsenziyasi)</small>
+    <button id="yop" type="button">Archaga qaytish</button>
+  </div>
+</div>
+
+<section id="kirish">
+  <div class="konvert" aria-hidden="true"><i></i><b></b><u>♥</u></div>
+  <h2>Omina,</h2>
+  <p>Qor yog'di-yu… senga archa bezadim.</p>
+  <button id="och" type="button">Ochish 🎄</button>
+</section>
+<p id="xato" hidden>Bu telefon 3D archani ko'rsata olmadi 🥺</p>
+
+<script type="module" src="js/main.js"></script>
+<script>
+  const $ = id => document.getElementById(id);
+  $("och").addEventListener("click", () => {
+    $("kirish").classList.add("ket");
+    setTimeout(() => { $("kirish").hidden = true; }, 1300);
+    setTimeout(() => $("xatTugma").classList.add("kor", "yangi"), 20000);
+  });
+  $("xatTugma").addEventListener("click", () => { $("xat").classList.add("kor"); $("xatTugma").classList.remove("yangi"); });
+  $("yop").addEventListener("click", () => $("xat").classList.remove("kor"));
+  $("xat").addEventListener("click", e => { if (e.target === $("xat")) $("xat").classList.remove("kor"); });
+</script>
+</body>
+</html>
