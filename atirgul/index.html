@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Omina uchun atirgullar</title>
+<meta name="description" content="Qor yog'di-yu, senga atirgul olib keldim.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Qor yog'di-yu, senga atirgul olib keldim 🌹❄️">
+<meta property="og:description" content="Och-u, ularga barmog'ing bilan teg.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Lora:ital,wght@1,500&display=swap">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;background:#000;color:#FBEDE8;overflow:hidden;-webkit-tap-highlight-color:transparent;
+    user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+  button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+  [hidden]{display:none!important}
+
+  #sahna{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;opacity:0;transition:opacity 2.2s ease}
+  #sahna.kor{opacity:1}
+  #soya{position:fixed;inset:0;pointer-events:none;background:radial-gradient(120% 85% at 50% 55%,transparent 55%,#000 100%)}
+  #qor{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+  #maslahat{position:fixed;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom));text-align:center;pointer-events:none;
+    font:italic 500 .8rem "Lora",serif;letter-spacing:.18em;color:#ffffff66;opacity:0;transition:opacity 1.5s}
+  #maslahat.kor{opacity:1}
+
+  #yozuv{position:fixed;left:0;right:0;top:calc(env(safe-area-inset-top) + 6vh);padding:0 22px;text-align:center;pointer-events:none;z-index:2}
+  #qator{font:700 clamp(1.55rem,7vw,2.2rem)/1.2 "Caveat",cursive;color:#FFE9E4;text-shadow:0 0 18px #C8204A88,0 2px 10px #000;
+    opacity:0;transform:translateY(8px);transition:opacity 1.4s ease,transform 1.4s ease}
+  #qator.kor{opacity:1;transform:none}
+  #qator.oxirgi{color:#FFD3DC}
+
+  #kirish{position:fixed;inset:0;z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;
+    background:radial-gradient(80% 50% at 50% 55%,#2A0710 0%,#000 70%);transition:opacity 1.2s ease}
+  #kirish.ket{opacity:0;pointer-events:none}
+  .konvert{width:150px;height:104px;position:relative;margin-bottom:30px;animation:suz 4s ease-in-out infinite}
+  .konvert i{position:absolute;inset:0;border-radius:8px;background:linear-gradient(160deg,#F7E6DA,#E9CDBB);box-shadow:0 14px 40px #C8204A44}
+  .konvert b{position:absolute;left:0;right:0;top:0;height:62%;background:linear-gradient(180deg,#EFD9C9,#E2C2AE);clip-path:polygon(0 0,100% 0,50% 100%);border-radius:8px 8px 0 0}
+  .konvert u{position:absolute;left:50%;top:52%;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#E24A68,#9C1430);box-shadow:0 2px 6px #0006;text-decoration:none;display:grid;place-items:center;font-size:13px}
+  @keyframes suz{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
+  #kirish h1{font:700 2.6rem/1 "Caveat",cursive;color:#FFE9E4}
+  #kirish p{font:italic 500 1.08rem/1.5 "Lora",serif;color:#E8C9C2;margin-top:10px}
+  #och{margin-top:30px;padding:14px 34px;border-radius:999px;background:linear-gradient(180deg,#E24A68,#A8173A);color:#fff;font:italic 500 1.1rem "Lora",serif;
+    box-shadow:0 0 0 8px #E24A6822,0 12px 30px #A8173A66}
+  #och:active{transform:scale(.97)}
+  #yuklanish{margin-top:14px;font:italic 500 .85rem "Lora",serif;color:#ffffff70}
+
+  #xatTugma{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:3;width:52px;height:52px;border-radius:50%;
+    background:#1A0A0Ecc;box-shadow:0 0 0 1px #ffffff26,0 0 24px #C8204A55;font-size:1.45rem;display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity 1s}
+  #xatTugma.kor{opacity:1;pointer-events:auto}
+  #xatTugma.yangi::after{content:"";position:absolute;top:6px;right:6px;width:10px;height:10px;border-radius:50%;background:#FF5A7A;box-shadow:0 0 8px #FF5A7A}
+  #xat{position:fixed;inset:0;z-index:6;display:grid;place-items:center;padding:24px;background:#000a;opacity:0;pointer-events:none;transition:opacity .5s}
+  #xat.kor{opacity:1;pointer-events:auto}
+  .kartochka{width:min(100%,360px);padding:26px 24px 20px;border-radius:6px;background:linear-gradient(170deg,#FBF4EC,#F1E3D6);color:#3A1A22;
+    box-shadow:0 30px 60px #000c;transform:rotate(-2deg) translateY(16px);transition:transform .6s cubic-bezier(.2,1.3,.4,1)}
+  #xat.kor .kartochka{transform:rotate(-2deg)}
+  .kartochka p{font:700 1.5rem/1.3 "Caveat",cursive;margin-bottom:10px}
+  .kartochka .imzo{text-align:right;color:#A8173A}
+  .kartochka button{display:block;margin:14px auto 0;padding:9px 22px;border-radius:999px;background:#3A1A22;color:#FBF4EC;font:italic 500 .95rem "Lora",serif}
+  #xato{position:fixed;inset:auto 20px 30%;text-align:center;font:italic 500 1rem "Lora",serif;color:#E8C9C2}
+</style>
+</head>
+<body>
+
+<canvas id="sahna" aria-label="Uch atirgul va ikki g'uncha. Barmoq bilan teging, torting yoki bosing."></canvas>
+<div id="soya"></div>
+<p id="maslahat">atirgullarga teg</p>
+<canvas id="qor" aria-hidden="true"></canvas>
+<div id="yozuv" aria-live="polite"><p id="qator"></p></div>
+
+<button id="xatTugma" type="button" aria-label="Xatni ochish">💌</button>
+<div id="xat" role="dialog" aria-modal="true" aria-label="Ramzdan xat">
+  <div class="kartochka">
+    <p>Omina,</p>
+    <p>tashqarida qor yog'yapti, men esa senga atirgul olib keldim.</p>
+    <p>Ularni hech qayerdan sotib olib bo'lmaydi — faqat sen uchun chizilgan. Hech qachon so'limaydi — mening sevgim kabi 🌹</p>
+    <p class="imzo">— Ramz</p>
+    <button id="yop" type="button">Gullarga qaytish</button>
+  </div>
+</div>
+
+<section id="kirish">
+  <div class="konvert" aria-hidden="true"><i></i><b></b><u>♥</u></div>
+  <h1>Omina,</h1>
+  <p>Qor yog'di-yu… senga atirgul olib keldim.</p>
+  <button id="och" type="button">Ochish 🌹</button>
+  <p id="yuklanish">gullar tayyorlanyapti…</p>
+</section>
+<p id="xato" hidden>Bu telefon 3D gullarni ko'rsata olmadi 🥺 Lekin ular baribir sen uchun edi.</p>
+
+<script type="module">
+"use strict";
+import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js";
+
+const $ = id => document.getElementById(id);
+const kamHarakat = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const sm = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+const lerp = (a, b, t) => a + (b - a) * t;
+let urug = 7;
+const tasodif = () => { urug = (urug * 16807) % 2147483647; return (urug - 1) / 2147483646; };
+
+/* ================= Renderer ================= */
+const kanva = $("sahna");
+let renderer;
+try{
+  renderer = new THREE.WebGLRenderer({ canvas:kanva, antialias:true, powerPreference:"high-performance" });
+}catch(e){
+  $("xato").hidden = false; $("yuklanish").textContent = "";
+  throw e;
+}
+let dpr = Math.min(2, devicePixelRatio || 1);
+renderer.setPixelRatio(dpr);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.0;
+renderer.setClearColor(0x000000, 1);
+
+const sahna = new THREE.Scene();
+const kamera = new THREE.PerspectiveCamera(35, 1, 0.1, 100);
+const MARKAZ = new THREE.Vector3(0, -0.2, 0);
+
+/* ================= Yorug'lik ================= */
+sahna.add(new THREE.HemisphereLight(0xffe2d6, 0x10060a, 0.55));
+const asosiy = new THREE.DirectionalLight(0xfff0e0, 2.3); asosiy.position.set(-4, 6, 7); sahna.add(asosiy);
+const orqa = new THREE.DirectionalLight(0xff6680, 1.3); orqa.position.set(5, 3, -6); sahna.add(orqa);
+const pastdan = new THREE.DirectionalLight(0x6a2030, 0.5); pastdan.position.set(0, -6, 4); sahna.add(pastdan);
+const nur = new THREE.PointLight(0xff4d6d, 0, 6, 2); sahna.add(nur);
+
+/* ================= Teksturalar ================= */
+function tomirTekstura(rang, tomir, soni){
+  const c = document.createElement("canvas"); c.width = c.height = 256;
+  const x = c.getContext("2d");
+  x.fillStyle = rang; x.fillRect(0, 0, 256, 256);
+  // mayda don
+  const img = x.getImageData(0, 0, 256, 256);
+  for(let i = 0; i < img.data.length; i += 4){ const n = (tasodif() - .5) * 14; img.data[i] += n; img.data[i+1] += n; img.data[i+2] += n; }
+  x.putImageData(img, 0, 0);
+  x.strokeStyle = tomir; x.lineWidth = 1.1;
+  for(let i = 0; i < soni; i++){
+    const tx = 128 + (i / (soni - 1) - .5) * 300;
+    x.globalAlpha = .18 + tasodif() * .2;
+    x.beginPath(); x.moveTo(128, 256);
+    x.bezierCurveTo(128 + (tx - 128) * .2, 170, tx + (tasodif() - .5) * 20, 90, tx, -10);
+    x.stroke();
+  }
+  x.globalAlpha = 1;
+  const t = new THREE.CanvasTexture(c);
+  t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+  return t;
+}
+const gulTekstura = tomirTekstura("#ffffff", "#b07080", 46);
+const bargTekstura = tomirTekstura("#ffffff", "#3d6a2a", 18);
+
+/* ================= Materiallar ================= */
+const yaproqMat = new THREE.MeshPhysicalMaterial({
+  vertexColors:true, map:gulTekstura, bumpMap:gulTekstura, bumpScale:.6,
+  roughness:.6, sheen:1, sheenRoughness:.5, sheenColor:new THREE.Color(0xb3243f),
+  side:THREE.DoubleSide
+});
+const bargMat = new THREE.MeshStandardMaterial({ color:0x2f6b2a, map:bargTekstura, roughness:.55, side:THREE.DoubleSide });
+const poyaMat = new THREE.MeshStandardMaterial({ color:0x2e5a22, roughness:.6 });
+const tikanMat = new THREE.MeshStandardMaterial({ color:0x6b4a2a, roughness:.7 });
+const lentaMat = new THREE.MeshPhysicalMaterial({ color:0xf2c7cf, roughness:.35, sheen:1, sheenColor:new THREE.Color(0xffffff), sheenRoughness:.3, side:THREE.DoubleSide });
+
+/* ================= Yaproq geometriyasi ================= */
+const RANG_TAG = new THREE.Color("#e8c48a"), RANG_ASOS = new THREE.Color("#8a0820"), RANG_CHET = new THREE.Color("#3f030d"), RANG_YORUG = new THREE.Color("#b8102e");
+function yaproqGeo(p){
+  const U = 14, V = 18, pos = [], rang = [], uv = [], ind = [];
+  const c = new THREE.Color();
+  for(let j = 0; j <= V; j++){
+    const v = j / V;
+    const a = Math.min(1, v / .7);
+    let w = .2 + .8 * Math.sin(a * Math.PI / 2);
+    if(v > .78){ const k = (v - .78) / .22; w *= Math.sqrt(Math.max(0, 1 - k * k * .93)); }
+    for(let i = 0; i <= U; i++){
+      const u = i / U * 2 - 1, au = Math.abs(u);
+      let x = u * p.W * w, y = v * p.L;
+      let z = -p.cup * u * u * p.W * w * .9;
+      const uch = sm(.5, 1, v);
+      z += p.curl * uch * uch * p.L * .38;  y -= p.curl * uch * uch * p.L * .1;
+      const chet = sm(.5, 1, au) * sm(.35, 1, v);
+      z += p.roll * chet * p.W * .5; x *= 1 - .1 * p.roll * chet;
+      z += p.ruf * Math.sin(u * 8 + p.seed) * sm(.6, 1, v) * .035;
+      pos.push(x, y, z);
+      // rang: tagi och, o'rtasi qizil, cheti to'q, ichki yorug' dog'
+      c.copy(RANG_ASOS).lerp(RANG_YORUG, sm(.2, .7, v) * (1 - au) * .55);
+      c.lerp(RANG_CHET, sm(.55, 1, au) * .55 + sm(.85, 1, v) * .25);
+      c.lerp(RANG_TAG, (1 - sm(0, .16, v)) * .7);
+      c.multiplyScalar(p.yorug);
+      rang.push(c.r, c.g, c.b);
+      uv.push(u * .5 + .5, v);
+    }
+  }
+  for(let j = 0; j < V; j++) for(let i = 0; i < U; i++){
+    const a = j * (U + 1) + i, b = a + 1, d = a + U + 1, e = d + 1;
+    ind.push(a, d, b, b, d, e);
+  }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+  g.setAttribute("color", new THREE.Float32BufferAttribute(rang, 3));
+  g.setAttribute("uv", new THREE.Float32BufferAttribute(uv, 2));
+  g.setIndex(ind); g.computeVertexNormals();
+  return g;
+}
+
+/* barg (tishli chetli, o'rtasidan bukilgan) */
+function bargGeo(L, W){
+  const U = 10, V = 16, pos = [], uv = [], ind = [];
+  for(let j = 0; j <= V; j++){
+    const v = j / V;
+    let w = Math.sin(Math.PI * Math.pow(v, .8)) * W;
+    const tish = 1 + .09 * Math.max(0, Math.sin(v * 46));
+    for(let i = 0; i <= U; i++){
+      const u = i / U * 2 - 1;
+      const x = u * w * (Math.abs(u) > .85 ? tish : 1);
+      const y = v * L;
+      const z = Math.abs(u) * w * .35 - Math.sin(v * Math.PI) * L * .08;
+      pos.push(x, y, z); uv.push(u * .5 + .5, v);
+    }
+  }
+  for(let j = 0; j < V; j++) for(let i = 0; i < U; i++){
+    const a = j * (U + 1) + i, b = a + 1, d = a + U + 1, e = d + 1;
+    ind.push(a, d, b, b, d, e);
+  }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+  g.setAttribute("uv", new THREE.Float32BufferAttribute(uv, 2));
+  g.setIndex(ind); g.computeVertexNormals();
+  return g;
+}
+
+/* ================= Atirgul ================= */
+const OLTIN = 137.508 * Math.PI / 180;
+function atirgul(n, ochiqlik){
+  const guruh = new THREE.Group(), bosh = new THREE.Group();
+  guruh.add(bosh);
+  const yaproqlar = [];
+  for(let i = 0; i < n; i++){
+    const t = n === 1 ? 1 : i / (n - 1);
+    const p = {
+      L: lerp(.62, 1.2, Math.pow(t, .9)),
+      W: lerp(.26, 1.05, Math.pow(t, .8)),
+      cup: lerp(1.6, .35, Math.pow(t, .8)),
+      curl: lerp(0, .95, sm(.25, 1, t)) * ochiqlik,
+      roll: lerp(.1, 1, sm(.3, 1, t)) * ochiqlik,
+      ruf: lerp(.2, 1, t), seed: tasodif() * 6,
+      yorug: lerp(.78, 1.05, t)
+    };
+    const tayanch = new THREE.Group();
+    tayanch.rotation.y = i * OLTIN + (tasodif() - .5) * .25;
+    const m = new THREE.Mesh(yaproqGeo(p), yaproqMat);
+    m.position.set(0, lerp(.1, 0, t), lerp(.03, .2, t));
+    // ichki yarmi — zich, tik o'ralgan g'uncha; tashqi yarmi — ochilgan halqalar
+    const ichki = t < .5;
+    const phi = (ichki ? lerp(.02, .22, t / .5) : lerp(.38, 1.38, Math.pow((t - .5) / .5, 1.2))) * ochiqlik + lerp(.03, .2, t) * (1 - ochiqlik);
+    m.rotation.x = phi;
+    tayanch.add(m); bosh.add(tayanch);
+    yaproqlar.push({ m, phi, t, faza: tasodif() * 6.28 });
+  }
+  // gul o'rni va kosacha barglari
+  const tagi = new THREE.Mesh(new THREE.SphereGeometry(.2, 16, 12), poyaMat);
+  tagi.scale.set(1, .8, 1); tagi.position.y = -.08; bosh.add(tagi);
+  const kosaGeo = bargGeo(.75, .09);
+  for(let i = 0; i < 5; i++){
+    const tg = new THREE.Group(); tg.rotation.y = i * Math.PI * 2 / 5 + .3;
+    const k = new THREE.Mesh(kosaGeo, bargMat);
+    k.position.set(0, -.08, .12); k.rotation.x = 1.9 + (tasodif() - .5) * .3;
+    tg.add(k); bosh.add(tg);
+  }
+  return { guruh, bosh, yaproqlar, ochil:0, ochilMaqsad:0, egil:new THREE.Vector2(), egilTezlik:new THREE.Vector2(), egilMaqsad:new THREE.Vector2(), asosRx:0, asosRz:0, olcham:1 };
+}
+
+const GULLAR = [];
+const guldasta = new THREE.Group(); sahna.add(guldasta);
+const BOG = new THREE.Vector3(0, -3.3, .15);   // poyalar bog'langan joy
+const JOYLAR = [
+  { n:24, och:1,   p:[ 0,   2.3,  .35], rx:.95, rz: 0,   s:1.0 },
+  { n:22, och:.92, p:[-1.75, 1.25, -.1], rx:.8,  rz:.38, s:.86 },
+  { n:22, och:.95, p:[ 1.7,  1.05,  .05], rx:.78, rz:-.42, s:.9 },
+  { n:11, och:.25, p:[-.75, 3.75, -.55], rx:.35, rz:.15, s:.55 },
+  { n:11, och:.3,  p:[ 1.05, 3.35, -.45], rx:.3,  rz:-.25, s:.5 }
+];
+for(const j of JOYLAR){
+  const a = atirgul(j.n, j.och);
+  a.guruh.position.set(...j.p);
+  a.asosRx = j.rx; a.asosRz = j.rz; a.olcham = j.s;
+  a.guruh.scale.setScalar(j.s);
+  a.guruh.rotation.set(j.rx, 0, j.rz);
+  guldasta.add(a.guruh);
+  GULLAR.push(a);
+  // poya
+  const o = new THREE.Vector3(0, 1, 0).applyEuler(a.guruh.rotation);
+  const bosh0 = a.guruh.position.clone().addScaledVector(o, -.25 * j.s);
+  const orta = bosh0.clone().lerp(BOG, .55); orta.x *= 1.15; orta.z -= .15;
+  const egri = new THREE.CatmullRomCurve3([bosh0, orta, BOG.clone().add(new THREE.Vector3(j.p[0] * .06, 0, 0)), new THREE.Vector3(j.p[0] * .18, -6.2, j.p[2] * .3)]);
+  const poya = new THREE.Mesh(new THREE.TubeGeometry(egri, 48, .055, 8, false), poyaMat);
+  guldasta.add(poya);
+  // tikanlar
+  for(let k = 0; k < 3; k++){
+    const t = .2 + k * .22 + tasodif() * .05, nuqta = egri.getPointAt(t), tg = egri.getTangentAt(t);
+    const tikan = new THREE.Mesh(new THREE.ConeGeometry(.035, .14, 6), tikanMat);
+    tikan.position.copy(nuqta);
+    tikan.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), new THREE.Vector3(tasodif() - .5, .3, tasodif() - .5).normalize());
+    guldasta.add(tikan);
+  }
+  // barglar (katta gullarda)
+  if(j.n > 20){
+    const bg = bargGeo(.9, .32);
+    for(let k = 0; k < 2; k++){
+      const t = .3 + k * .25, nuqta = egri.getPointAt(t);
+      const barg = new THREE.Mesh(bg, bargMat);
+      barg.position.copy(nuqta);
+      const tomon = (k % 2 ? 1 : -1) * (j.p[0] >= 0 ? 1 : -1);
+      barg.rotation.set(.5 + tasodif() * .3, tomon * .6, tomon * (1.1 + tasodif() * .3));
+      guldasta.add(barg);
+    }
+  }
+}
+// lenta (bant)
+{
+  const bant = new THREE.Group(); bant.position.copy(BOG);
+  const halqa = new THREE.Mesh(new THREE.CylinderGeometry(.24, .24, .2, 24, 1, true), lentaMat); bant.add(halqa);
+  for(const s of [-1, 1]){
+    const h = new THREE.Mesh(new THREE.TorusGeometry(.26, .06, 8, 24), lentaMat);
+    h.scale.set(1.2, .7, .5); h.position.set(s * .32, .02, .25); h.rotation.set(0, 0, s * .35); bant.add(h);
+    const dum = new THREE.Mesh(new THREE.PlaneGeometry(.14, .9), lentaMat);
+    dum.position.set(s * .16, -.5, .26); dum.rotation.z = s * .25; bant.add(dum);
+  }
+  const tugun = new THREE.Mesh(new THREE.SphereGeometry(.09, 12, 10), lentaMat); tugun.position.z = .27; bant.add(tugun);
+  guldasta.add(bant);
+}
+
+/* ================= To'kiladigan yaproqlar ================= */
+const tokilganGeo = yaproqGeo({ L:.32, W:.26, cup:.5, curl:.3, roll:.2, ruf:.3, seed:1, yorug:1 });
+const tokilgan = [];
+function yaproqTok(gul){
+  const markaz = new THREE.Vector3(); gul.bosh.getWorldPosition(markaz);
+  for(let i = 0; i < 7; i++){
+    const m = new THREE.Mesh(tokilganGeo, yaproqMat);
+    m.position.copy(markaz).add(new THREE.Vector3((tasodif() - .5) * .8, (tasodif() - .2) * .5, .3 + tasodif() * .3));
+    m.rotation.set(tasodif() * 6, tasodif() * 6, tasodif() * 6);
+    sahna.add(m);
+    tokilgan.push({ m, v:new THREE.Vector3((tasodif() - .5) * .9, .4 + tasodif() * .5, .3 + tasodif() * .5), aylan:new THREE.Vector3(tasodif() - .5, tasodif() - .5, tasodif() - .5).multiplyScalar(4), umr:0 });
+  }
+}
+
+/* ================= Kamera o'lchami ================= */
+function olcham(){
+  const w = innerWidth, h = innerHeight;
+  renderer.setSize(w, h, false);
+  kamera.aspect = w / h;
+  const tanH = Math.tan(THREE.MathUtils.degToRad(kamera.fov / 2));
+  const masofa = Math.max(3.0 / (tanH * kamera.aspect), 5.6 / tanH);
+  kamera.position.set(0, MARKAZ.y + 1.2, masofa);
+  kamera.lookAt(MARKAZ.x, MARKAZ.y + .6, MARKAZ.z);
+  kamera.updateProjectionMatrix();
+}
+addEventListener("resize", olcham); olcham();
+
+/* ================= Teginish ================= */
+const vaqtV = new THREE.Vector3();
+function gulTop(x, y){
+  let eng = null, engMasofa = Infinity;
+  for(const g of GULLAR){
+    g.bosh.getWorldPosition(vaqtV); vaqtV.project(kamera);
+    const sx = (vaqtV.x * .5 + .5) * innerWidth, sy = (-vaqtV.y * .5 + .5) * innerHeight;
+    const radius = 1.25 * g.olcham / (2 * Math.tan(THREE.MathUtils.degToRad(kamera.fov / 2)) * kamera.position.z) * innerHeight;
+    const d = Math.hypot(x - sx, y - sy);
+    if(d < radius * 1.15 && d < engMasofa){ eng = g; engMasofa = d; }
+  }
+  return eng;
+}
+const barmoqlar = new Map();
+let shamol = 0;
+kanva.addEventListener("pointerdown", e=>{
+  kanva.setPointerCapture?.(e.pointerId);
+  barmoqlar.set(e.pointerId, { x:e.clientX, y:e.clientY, x0:e.clientX, y0:e.clientY, t0:performance.now(), gul:gulTop(e.clientX, e.clientY) });
+});
+kanva.addEventListener("pointermove", e=>{
+  const b = barmoqlar.get(e.pointerId); if(!b) return;
+  const dx = e.clientX - b.x, dy = e.clientY - b.y;
+  b.x = e.clientX; b.y = e.clientY;
+  if(b.gul){
+    b.gul.egilMaqsad.set(
+      THREE.MathUtils.clamp((e.clientX - b.x0) / 160, -.7, .7),
+      THREE.MathUtils.clamp((e.clientY - b.y0) / 160, -.6, .6));
+  } else {
+    shamol = Math.min(1.6, shamol + Math.hypot(dx, dy) * .004);
+  }
+});
+function qoyibYubor(e){
+  const b = barmoqlar.get(e.pointerId); if(!b) return;
+  barmoqlar.delete(e.pointerId);
+  const qisqa = performance.now() - b.t0 < 380 && Math.hypot(e.clientX - b.x0, e.clientY - b.y0) < 12;
+  if(b.gul){
+    b.gul.egilMaqsad.set(0, 0);
+    if(qisqa){ b.gul.ochilMaqsad = 1; yaproqTok(b.gul); nurGul = b.gul; nurKuch = 1; try{ navigator.vibrate?.(18); }catch(_){} }
+  } else if(qisqa){ shamol = Math.min(1.6, shamol + .9); }
+}
+kanva.addEventListener("pointerup", qoyibYubor);
+kanva.addEventListener("pointercancel", qoyibYubor);
+
+/* ================= Kadr ================= */
+let nurGul = null, nurKuch = 0, oldingi = performance.now(), vaqt = 0, sekinKadr = 0, kadrSoni = 0;
+function kadr(hozir){
+  const dt = Math.min(.05, (hozir - oldingi) / 1000); oldingi = hozir; vaqt += dt;
+  shamol *= Math.pow(.35, dt);
+  for(const g of GULLAR){
+    // egilish — prujina
+    const k = 40, s = 7;
+    g.egilTezlik.x += ((g.egilMaqsad.x - g.egil.x) * k - g.egilTezlik.x * s) * dt;
+    g.egilTezlik.y += ((g.egilMaqsad.y - g.egil.y) * k - g.egilTezlik.y * s) * dt;
+    g.egil.addScaledVector(g.egilTezlik, dt);
+    const tebranish = kamHarakat ? 0 : Math.sin(vaqt * .9 + g.asosRz * 5) * .025 + Math.sin(vaqt * 2.3 + g.asosRx * 7) * .02 * shamol;
+    g.guruh.rotation.x = g.asosRx + g.egil.y * .8;
+    g.guruh.rotation.z = g.asosRz - g.egil.x * .8 + tebranish;
+    // ochilish
+    g.ochil += (g.ochilMaqsad - g.ochil) * Math.min(1, dt * 2.2);
+    g.ochilMaqsad *= Math.pow(.55, dt);
+    for(const y of g.yaproqlar){
+      const shab = kamHarakat ? 0 : Math.sin(vaqt * 3.1 + y.faza) * .07 * shamol * y.t + Math.sin(vaqt * 1.2 + y.faza) * .012 * y.t;
+      y.m.rotation.x = y.phi + g.ochil * .38 * Math.pow(y.t, 1.3) + shab;
+    }
+  }
+  // nur
+  if(nurGul){ nurGul.bosh.getWorldPosition(nur.position); nur.position.z += .8; }
+  nurKuch *= Math.pow(.25, dt); nur.intensity = nurKuch * 6;
+  // to'kilgan yaproqlar
+  for(let i = tokilgan.length - 1; i >= 0; i--){
+    const p = tokilgan[i]; p.umr += dt;
+    p.v.y -= .55 * dt; p.v.x += Math.sin(vaqt * 2 + i) * .25 * dt + shamol * .3 * dt;
+    p.v.multiplyScalar(Math.pow(.6, dt));
+    p.m.position.addScaledVector(p.v, dt);
+    p.m.rotation.x += p.aylan.x * dt; p.m.rotation.y += p.aylan.y * dt; p.m.rotation.z += p.aylan.z * dt;
+    if(p.umr > 7 || p.m.position.y < -8){ sahna.remove(p.m); tokilgan.splice(i, 1); }
+  }
+  renderer.render(sahna, kamera);
+  // sekin telefonlarda piksel zichligini kamaytirish
+  kadrSoni++;
+  if(dt > .045) sekinKadr++;
+  if(kadrSoni === 90 && sekinKadr > 40 && dpr > 1){ dpr = 1; renderer.setPixelRatio(1); olcham(); }
+  requestAnimationFrame(kadr);
+}
+requestAnimationFrame(kadr);
+$("yuklanish").textContent = "";
+
+/* ================= Yozuvlar, xat, qor ================= */
+const QATORLAR = [
+  ["Atirgullarga barmog'ing bilan teg…", 6000],
+  ["Tortib ko'r — egiladi. Bossang — ochiladi 🌹", 7000],
+  ["Bu atirgullarni hech qayerdan sotib ololmaysan…", 6000],
+  ["…ular faqat sen uchun chizilgan.", 6500],
+  ["Ular hech qachon so'limaydi…", 6000],
+  ["…mening sevgim kabi.", 7000],
+  ["Seni sevaman, Omina ♥", 0]
+];
+function qatorlar(i){
+  const q = $("qator"), [matn, ms] = QATORLAR[i];
+  q.classList.remove("kor");
+  setTimeout(()=>{
+    q.textContent = matn; q.classList.toggle("oxirgi", i === QATORLAR.length - 1); q.classList.add("kor");
+    if(i === QATORLAR.length - 1){ $("xatTugma").classList.add("kor", "yangi"); return; }
+    setTimeout(()=>qatorlar(i + 1), ms);
+  }, i === 0 ? 1600 : 1200);
+}
+$("och").addEventListener("click", ()=>{
+  $("kirish").classList.add("ket"); kanva.classList.add("kor");
+  setTimeout(()=>{ $("kirish").hidden = true; $("maslahat").classList.add("kor"); }, 1300);
+  setTimeout(()=>$("maslahat").classList.remove("kor"), 9000);
+  qatorlar(0);
+  setTimeout(()=>$("xatTugma").classList.add("kor"), 25000);
+});
+$("xatTugma").addEventListener("click", ()=>{ $("xat").classList.add("kor"); $("xatTugma").classList.remove("yangi"); });
+$("yop").addEventListener("click", ()=>$("xat").classList.remove("kor"));
+$("xat").addEventListener("click", e=>{ if(e.target === $("xat")) $("xat").classList.remove("kor"); });
+
+(function qor(){
+  const k = $("qor"), x = k.getContext("2d");
+  let w = 0, h = 0, oxirgi = 0;
+  const parcha = [];
+  function o(){ const d = Math.min(2, devicePixelRatio || 1); w = innerWidth; h = innerHeight; k.width = w * d; k.height = h * d; x.setTransform(d, 0, 0, d, 0, 0); }
+  addEventListener("resize", o); o();
+  for(let i = 0; i < (kamHarakat ? 25 : 60); i++) parcha.push({ x:Math.random() * w, y:Math.random() * h, r:.8 + Math.random() * 2, v:14 + Math.random() * 24, f:Math.random() * 6 });
+  function f(t){
+    const dt = Math.min(60, t - (oxirgi || t)); oxirgi = t;
+    x.clearRect(0, 0, w, h); x.fillStyle = "rgba(255,255,255,.7)";
+    for(const p of parcha){
+      p.y += p.v * dt / 1000; p.f += dt / 1100;
+      if(p.y > h + 4){ p.y = -4; p.x = Math.random() * w; }
+      x.beginPath(); x.arc(p.x + Math.sin(p.f) * 12, p.y, p.r, 0, 6.3); x.fill();
+    }
+    requestAnimationFrame(f);
+  }
+  requestAnimationFrame(f);
+})();
+</script>
+</body>
+</html>
