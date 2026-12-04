@@ -16,7 +16,7 @@ const TILAKLAR = [
   "2027 — faqat birga",
   "Toshkent + Andijon = 0 km",
   "Har bir qor parchasi — bitta sog'inch",
-  "Yangi yildagi birinchi tilagim — sen",
+  "Birinchi qordagi birinchi tilagim — sen",
   "Kelasi yil: bitta deraza, bitta archa",
   "Kulgingni sog'indim",
   "Seni sevaman, Omina",
