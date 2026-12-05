@@ -1,0 +1,688 @@
+{
+ "kirish": {
+  "davom": 32.03,
+  "belgilar": {
+   "1": 6.36,
+   "2": 12.32,
+   "3": 20.15
+  },
+  "gaplar": [
+   [
+    0.14,
+    "Salom!"
+   ],
+   [
+    1.63,
+    "Bu video-darsda ikkinchi ma'ruzani birga, chuqur tushunib chiqamiz."
+   ],
+   [
+    6.51,
+    "Mavzu: media reklama vositalarining turlari va ularning kommunikatsiya xususiyatlari."
+   ],
+   [
+    12.47,
+    "Avval reklama odamga qaysi yo'llar bilan yetib borishini va bu yo'llarni qanday raqamlar bilan solishtirishni o'rganamiz."
+   ],
+   [
+    20.3,
+    "Keyin televideniye, radio, internet, tashqi, transport va ambient reklamani birma-bir ko'rib chiqamiz."
+   ],
+   [
+    27.69,
+    "Oxirida esa oraliq nazorat uchun eng muhim savollarga javob beramiz."
+   ]
+  ]
+ },
+ "media": {
+  "davom": 31.79,
+  "belgilar": {
+   "1": 5.88,
+   "2": 14.64,
+   "3": 22.74
+  },
+  "gaplar": [
+   [
+    0.15,
+    "Avval asosiy tushuncha."
+   ],
+   [
+    2.58,
+    "Reklama xabarini maktub deb tasavvur qiling."
+   ],
+   [
+    6.03,
+    "Media esa shu maktubni odamga olib boradigan yo'l: televizor, radio, telefon, ko'chadagi bilbord yoki metrodagi ekran."
+   ],
+   [
+    14.79,
+    "Har bir yo'lning o'z xususiyati bor: biri ko'p odamga yetadi, lekin qimmat; boshqasi arzon, lekin tez unutiladi."
+   ],
+   [
+    22.89,
+    "Shuning uchun marketolog qaysi yo'llardan, qachon va qancha foydalanishni oldindan rejalashtiradi."
+   ],
+   [
+    29.5,
+    "Bu reja media-reja deb ataladi."
+   ]
+  ]
+ },
+ "korsatkichlar": {
+  "davom": 21.48,
+  "belgilar": {
+   "1": 3.81,
+   "2": 6.95,
+   "3": 10.66,
+   "4": 14.55
+  },
+  "gaplar": [
+   [
+    0.17,
+    "Media-reja to'rtta asosiy ko'rsatkichga tayanadi."
+   ],
+   [
+    3.96,
+    "Birinchisi — qamrov, inglizcha rich."
+   ],
+   [
+    7.1,
+    "Ikkinchisi — chastota, inglizcha frikvensi."
+   ],
+   [
+    10.81,
+    "Uchinchisi — Ji-Ar-Pi, ya'ni umumiy reyting ballari."
+   ],
+   [
+    14.7,
+    "To'rtinchisi — Si-Pi-Em, ya'ni ming kontakt narxi."
+   ],
+   [
+    18.57,
+    "Endi har birini oddiy misol bilan ko'ramiz."
+   ]
+  ]
+ },
+ "qamrov": {
+  "davom": 22.44,
+  "belgilar": {
+   "1": 4.6,
+   "2": 8.91,
+   "3": 16.13
+  },
+  "gaplar": [
+   [
+    0.14,
+    "Tasavvur qiling, maqsadli auditoriyangizda 100 kishi bor."
+   ],
+   [
+    4.75,
+    "Reklamangizni ulardan 40 kishi kamida bir marta ko'rdi."
+   ],
+   [
+    9.06,
+    "Demak qamrov 40 foiz."
+   ],
+   [
+    11.6,
+    "Qamrov bitta savolga javob beradi: xabarimiz necha kishiga yetdi?"
+   ],
+   [
+    16.28,
+    "E'tibor bering: bir kishi reklamani besh marta ko'rsa ham, qamrovda u faqat bir marta hisoblanadi."
+   ]
+  ]
+ },
+ "chastota": {
+  "davom": 30.58,
+  "belgilar": {
+   "1": 2.01,
+   "2": 8.76,
+   "3": 16.87
+  },
+  "gaplar": [
+   [
+    0.18,
+    "Endi chastota."
+   ],
+   [
+    2.16,
+    "Ko'rgan 40 kishining ba'zilari reklamani bir marta, boshqalari ikki, uch yoki besh marta ko'rdi."
+   ],
+   [
+    8.91,
+    "Agar jami 120 marta ko'rilgan bo'lsa, 120 ni 40 ga bo'lamiz — o'rtacha chastota 3 ga teng."
+   ],
+   [
+    17.02,
+    "Nega bu muhim?"
+   ],
+   [
+    19.01,
+    "Odam reklamani bir marta ko'rib, odatda eslab qolmaydi."
+   ],
+   [
+    23.36,
+    "Xabar esda qolishi uchun uni bir necha marta ko'rsatish kerak, lekin haddan tashqari ko'p takror odamni zeriktiradi."
+   ]
+  ]
+ },
+ "grp": {
+  "davom": 31.57,
+  "belgilar": {
+   "1": 3.26,
+   "2": 8.31,
+   "3": 13.08,
+   "4": 20.76
+  },
+  "gaplar": [
+   [
+    0.15,
+    "Ji-Ar-Pi — kampaniyaning umumiy bosimi."
+   ],
+   [
+    3.41,
+    "Formula oddiy: qamrov foizini o'rtacha chastotaga ko'paytiramiz."
+   ],
+   [
+    8.46,
+    "Bizning misolda: 40 ko'paytiruv 3 — 120 Ji-Ar-Pi."
+   ],
+   [
+    13.23,
+    "Diqqat: Ji-Ar-Pi 100 dan oshishi mumkin, chunki u odamlar sonini emas, jami ko'rishlar bosimini ko'rsatadi."
+   ],
+   [
+    20.91,
+    "Xuddi shu 120 ni 60 foiz qamrov va 2 chastota bilan ham olish mumkin."
+   ],
+   [
+    27.04,
+    "Shuning uchun Ji-Ar-Pi doim qamrov va chastota bilan birga tahlil qilinadi."
+   ]
+  ]
+ },
+ "cpm": {
+  "davom": 33.85,
+  "belgilar": {
+   "1": 2.78,
+   "2": 8.0,
+   "3": 13.78,
+   "4": 23.53
+  },
+  "gaplar": [
+   [
+    0.15,
+    "Si-Pi-Em — ming kontakt narxi."
+   ],
+   [
+    2.93,
+    "Formula: reklama narxini kontaktlar soniga bo'lib, mingga ko'paytiramiz."
+   ],
+   [
+    8.15,
+    "Ma'ruzadagi misol: 12 million so'm to'lab, 800 ming kontakt oldik."
+   ],
+   [
+    13.93,
+    "12 million bo'linadi 800 mingga, ko'paytiruv ming — 15 ming so'm."
+   ],
+   [
+    19.78,
+    "Ya'ni har ming ko'rish bizga 15 ming so'mga tushdi."
+   ],
+   [
+    23.68,
+    "Si-Pi-Em turli vositalarni bir o'lchovda solishtirish uchun kerak: televizor va Instagramning narxi har xil, lekin ming kontakt narxini bemalol taqqoslash mumkin."
+   ]
+  ]
+ },
+ "blits": {
+  "davom": 23.09,
+  "belgilar": {
+   "1": 2.74,
+   "2": 14.46
+  },
+  "gaplar": [
+   [
+    0.17,
+    "Endi o'zingizni sinab ko'ring."
+   ],
+   [
+    2.89,
+    "6 million so'mlik reklama 400 ming kontakt bersa, Si-Pi-Em qancha bo'ladi?"
+   ],
+   [
+    8.54,
+    "Javob variantlari ekranda."
+   ],
+   [
+    11.17,
+    "Formulani eslang va bir oz o'ylab ko'ring."
+   ],
+   [
+    14.61,
+    "To'g'ri javob — B, 15 ming so'm."
+   ],
+   [
+    17.62,
+    "6 million bo'linadi 400 mingga — 15, ko'paytiruv ming — 15 ming so'm."
+   ]
+  ]
+ },
+ "xarita": {
+  "davom": 36.74,
+  "belgilar": {
+   "1": 5.9,
+   "2": 9.68,
+   "3": 12.99,
+   "4": 17.15,
+   "5": 21.09,
+   "6": 25.28,
+   "7": 29.54,
+   "8": 33.12
+  },
+  "gaplar": [
+   [
+    0.17,
+    "Endi media vositalarining xaritasi."
+   ],
+   [
+    3.38,
+    "Ma'ruzada sakkizta guruh bor."
+   ],
+   [
+    6.05,
+    "Televideniye — keng qamrov va kuchli emotsiya."
+   ],
+   [
+    9.83,
+    "Bosma nashrlar — gazeta va jurnallar."
+   ],
+   [
+    13.14,
+    "Radio va audio — arzon, tezkor va doim hamroh."
+   ],
+   [
+    17.3,
+    "Internet — qidiruv, video va ijtimoiy tarmoqlar."
+   ],
+   [
+    21.24,
+    "Mobil — ilova, push xabar, QR kod va geolokatsiya."
+   ],
+   [
+    25.43,
+    "Tashqi reklama — bilbord, sitilayt va raqamli ekranlar."
+   ],
+   [
+    29.69,
+    "Transport — metro, avtobus va aeroport."
+   ],
+   [
+    33.27,
+    "Ambient esa kutilmagan joylardagi ijodiy reklama."
+   ]
+  ]
+ },
+ "tv-uz": {
+  "davom": 33.16,
+  "belgilar": {
+   "1": 3.35,
+   "2": 8.9,
+   "3": 13.21,
+   "4": 20.11
+  },
+  "gaplar": [
+   [
+    0.18,
+    "O'zbekistonda televideniye hamon kuchli."
+   ],
+   [
+    3.5,
+    "Kantar ma'lumotiga ko'ra, televideniyening oylik qamrovi 87 foiz."
+   ],
+   [
+    9.05,
+    "Har kuni 15 milliondan ortiq kishi televizor ko'radi."
+   ],
+   [
+    13.36,
+    "2026 yilda TV reklama bozori yana 8 dan 12 foizgacha o'sishi kutilmoqda."
+   ],
+   [
+    20.26,
+    "Taqqoslash uchun: dunyoda audio reklamaning ulushi atigi 3 butun 95 foiz atrofida."
+   ],
+   [
+    26.98,
+    "Xulosa: keng auditoriyaga tez chiqish kerak bo'lsa, O'zbekistonda TV hali ham eng kuchli vosita."
+   ]
+  ]
+ },
+ "tv-radio": {
+  "davom": 40.57,
+  "belgilar": {
+   "1": 3.26,
+   "2": 10.44,
+   "3": 18.99,
+   "4": 28.05,
+   "5": 33.21
+  },
+  "gaplar": [
+   [
+    0.14,
+    "Televideniye va radioni solishtiramiz."
+   ],
+   [
+    3.41,
+    "Televideniyening kuchi — tasvir, ovoz va harakat bir vaqtda; u eng keng qamrov va obro' beradi."
+   ],
+   [
+    10.59,
+    "Kamchiligi — narxi yuqori va reklama juda ko'p, ya'ni klatter: sizning rolikingiz boshqalar orasida yo'qolib qolishi mumkin."
+   ],
+   [
+    19.14,
+    "Yangi yo'nalish — Si-Ti-Vi, ya'ni internetga ulangan televizor."
+   ],
+   [
+    23.79,
+    "U televizor kuchini raqamli targeting bilan birlashtiradi."
+   ],
+   [
+    28.2,
+    "Radio esa arzon va tezkor, mashinada va ishda odamga hamroh bo'ladi."
+   ],
+   [
+    33.36,
+    "Lekin u faqat ovoz, shuning uchun tez unutiladi."
+   ],
+   [
+    37.29,
+    "Radioda kalit — esda qoladigan jingl va takror."
+   ]
+  ]
+ },
+ "ijtimoiy": {
+  "davom": 41.22,
+  "belgilar": {
+   "1": 2.3,
+   "2": 10.27,
+   "3": 17.95,
+   "4": 26.49
+  },
+  "gaplar": [
+   [
+    0.17,
+    "Endi raqamli dunyo."
+   ],
+   [
+    2.45,
+    "O'zbekistonda ijtimoiy tarmoq foydalanuvchilari 2024 yil yanvarida 8 butun 7 million edi."
+   ],
+   [
+    10.42,
+    "2025 yil yanvarida 11 butun 7 million, oktabrda esa 14 butun 1 million bo'ldi."
+   ],
+   [
+    18.1,
+    "2026 yil oktabrda 16 butun 2 million."
+   ],
+   [
+    22.99,
+    "Ikki yarim yilda deyarli ikki barobar o'sish!"
+   ],
+   [
+    26.64,
+    "Internet foydalanuvchilari 33 butun 9 million, aholining 42 butun 8 foizi ijtimoiy mediada."
+   ],
+   [
+    34.87,
+    "E'tibor bering: bu raqamlarga Telegram kiritilmagan, demak haqiqiy auditoriya bundan ham katta."
+   ]
+  ]
+ },
+ "raqamli": {
+  "davom": 43.91,
+  "belgilar": {
+   "1": 5.34,
+   "2": 15.59,
+   "3": 20.3,
+   "4": 25.7,
+   "5": 30.7,
+   "6": 38.0
+  },
+  "gaplar": [
+   [
+    0.21,
+    "Raqamli reklamaning asosiy turlari va ularning turizmdagi qo'llanilishi."
+   ],
+   [
+    5.49,
+    "Qidiruv reklamasi: kimdir «Samarqandga tur» deb qidirsa, sizning e'loningiz chiqadi."
+   ],
+   [
+    11.35,
+    "Odam allaqachon qiziqqan, shuning uchun bu juda samarali."
+   ],
+   [
+    15.74,
+    "Video: YouTube'dagi 15 soniyalik destinatsiya roligi."
+   ],
+   [
+    20.45,
+    "Ijtimoiy tarmoqlar: Instagram Reels, TikTok va Telegram reklamasi."
+   ],
+   [
+    25.85,
+    "Influenserlar: xorijiy travel-blogerlarni safarga taklif qilish."
+   ],
+   [
+    30.85,
+    "Riteyl-media: bron platformalarining o'z ichidagi reklama — odam aynan xarid qilish arafasida turibdi."
+   ],
+   [
+    38.15,
+    "Va programmatik reklama: reklama joyi real vaqtdagi auksionda avtomatik sotib olinadi."
+   ]
+  ]
+ },
+ "tashqi": {
+  "davom": 32.1,
+  "belgilar": {
+   "1": 3.76,
+   "2": 11.95,
+   "3": 16.67,
+   "4": 25.27
+  },
+  "gaplar": [
+   [
+    0.13,
+    "Tashqi reklamaning oltin qoidasi — 3 soniya."
+   ],
+   [
+    3.91,
+    "Haydovchi yoki yo'lovchi bilbordni atigi 2 dan 5 soniyagacha ko'radi, shuning uchun matn 7 so'zdan oshmasligi kerak."
+   ],
+   [
+    12.1,
+    "Yorqin tasvir, kontrast ranglar va katta shrift — majburiy."
+   ],
+   [
+    16.82,
+    "Raqamli ekranlar, ya'ni Di-O-O-Eych, kontentni dinamik almashtirish imkonini beradi: ertalab bir xabar, kechqurun boshqasi."
+   ],
+   [
+    25.42,
+    "Muhim huquqiy jihat: davlat joylarida tashqi reklama joylari 5 yillik elektron auksion orqali beriladi."
+   ]
+  ]
+ },
+ "transport": {
+  "davom": 34.31,
+  "belgilar": {
+   "1": 4.3,
+   "2": 7.83,
+   "3": 11.92,
+   "4": 16.14,
+   "5": 20.27,
+   "6": 23.77
+  },
+  "gaplar": [
+   [
+    0.14,
+    "Transport reklamasi — bizning soha uchun ayniqsa muhim."
+   ],
+   [
+    4.45,
+    "Metro: bekat, vagon ichi va eskalator."
+   ],
+   [
+    7.98,
+    "Avtobus va taksi: tashqi brendlash va salon ichi."
+   ],
+   [
+    12.07,
+    "Poyezd va vokzal: tezyurar poyezd va kutish zallari."
+   ],
+   [
+    16.29,
+    "Aeroport va bort: xalqaro sayyohlar va bort jurnali."
+   ],
+   [
+    20.42,
+    "Yo'l bo'yi: avtomagistral bilbordlari."
+   ],
+   [
+    23.92,
+    "Va eng muhim tushuncha — majburiy kutish."
+   ],
+   [
+    27.26,
+    "Yo'lovchi poyezd yoki reysni kutayotganda vaqti bor va atrofga qaraydi, shuning uchun uning e'tibori yuqori bo'ladi."
+   ]
+  ]
+ },
+ "ambient": {
+  "davom": 25.97,
+  "belgilar": {
+   "1": 4.54,
+   "2": 10.81,
+   "3": 20.06
+  },
+  "gaplar": [
+   [
+    0.15,
+    "Ambient reklama — kutilmagan joylardagi ijodiy reklama."
+   ],
+   [
+    4.69,
+    "Zinapoya, lift, eskalator tutqichi yoki bekat o'rindig'i reklama maydoniga aylanadi."
+   ],
+   [
+    10.96,
+    "Uning asosiy kuchi — kutilmaganlik: odamlar uni suratga olib, ijtimoiy tarmoqlarda ulashadi, ya'ni reklama o'z-o'zidan bepul tarqaladi."
+   ],
+   [
+    20.21,
+    "Turizmda misol: muzeylardagi QR kodli stendlar va mehmonxona xonasidagi broshyuralar."
+   ]
+  ]
+ },
+ "keys": {
+  "davom": 43.56,
+  "belgilar": {
+   "1": 3.9,
+   "2": 11.26,
+   "3": 17.61,
+   "4": 24.84,
+   "5": 30.88,
+   "6": 35.33
+  },
+  "gaplar": [
+   [
+    0.14,
+    "Keys: FIFA-2026 va aeroport."
+   ],
+   [
+    4.05,
+    "Turizm qo'mitasi jahon chempionati davomida kampaniya o'tkazdi va u bir milliarddan ortiq ko'rish to'pladi."
+   ],
+   [
+    11.41,
+    "Taqdimot Atlanta aeroportida o'tkazildi, mezbon shaharlarda esa joyida targ'ibot qilindi."
+   ],
+   [
+    17.76,
+    "Savol: nima uchun aynan aeroport va sport tadbiri tanlangan?"
+   ],
+   [
+    22.45,
+    "Javob uch qismdan iborat."
+   ],
+   [
+    24.99,
+    "Birinchidan, aeroportdagi odam — tayyor sayyoh, u allaqachon sayohat qilyapti."
+   ],
+   [
+    31.03,
+    "Ikkinchidan, majburiy kutish tufayli uning e'tibori yuqori."
+   ],
+   [
+    35.48,
+    "Uchinchidan, jahon chempionati butun dunyo e'tiborini bir joyga to'playdi va ommaviy axborot vositalarida bepul tarqalish beradi."
+   ]
+  ]
+ },
+ "xulosa": {
+  "davom": 33.3,
+  "belgilar": {
+   "1": 1.95,
+   "2": 10.89,
+   "3": 18.13,
+   "4": 23.73
+  },
+  "gaplar": [
+   [
+    0.14,
+    "Xulosa qilamiz."
+   ],
+   [
+    2.1,
+    "Media vositalari qamrov, chastota, Ji-Ar-Pi, Si-Pi-Em, selektivlik va xabar umrini hisobga olib, media-reja asosida tanlanadi."
+   ],
+   [
+    11.04,
+    "O'zbekistonda televideniye hanuz eng keng qamrovli vosita, lekin raqamli kanallar juda tez o'smoqda."
+   ],
+   [
+    18.28,
+    "Raqamli va mobil reklama aniq targeting va natijani o'lchash imkonini beradi."
+   ],
+   [
+    23.88,
+    "Tashqi, transport va ambient reklama esa jamoat joylarida ko'p martalik kontakt beradi; aeroport va vokzallar xalqaro sayyohlar uchun eng muhim maydon."
+   ]
+  ]
+ },
+ "oraliq": {
+  "davom": 16.9,
+  "belgilar": {
+   "1": 3.77
+  },
+  "gaplar": [
+   [
+    0.15,
+    "Oraliq nazoratga tayyorlanish uchun video ostida hammasi bor: nazorat savollariga namunaviy javoblar, test, Si-Pi-Em va Ji-Ar-Pi kalkulyatori hamda atamalar lug'ati."
+   ],
+   [
+    11.05,
+    "Ayniqsa formulalarni yodda tuting va misollarni o'zingiz yechib ko'ring."
+   ],
+   [
+    16.16,
+    "Omad!"
+   ]
+  ]
+ }
+}
