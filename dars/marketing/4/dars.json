@@ -1,0 +1,200 @@
+{
+  "id": "4",
+  "fan": "Marketing kommunikatsiyasi · 3-kurs",
+  "sarlavha": "PR chora-tadbirlari. PR va reklama orqali psixologik ta'sir",
+  "vosita": "pressreliz",
+  "sahnalar": [
+    {
+      "id": "kirish", "sarlavha": "Kirish",
+      "vizual": { "tur": "muqova", "kichik": "4-ma'ruza", "katta": "PR va psixologik ta'sir", "ost": "jamoatchilik bilan aloqalar va iste'molchi psixologiyasi",
+        "chiplar": [ {"q":2, "t":"🤝 PR modellari va vositalari"}, {"q":2, "t":"🚨 Inqiroz kommunikatsiyasi"}, {"q":3, "t":"🧠 Chaldinining 7 tamoyili"} ] },
+      "matn": "Salom! Bu to'rtinchi ma'ruza. {1}Mavzu: jamoatchilik bilan aloqalar, ya'ni PR chora-tadbirlari, hamda PR va reklama orqali iste'molchiga psixologik ta'sir. {2}Avval PR nima ekanini, uning modellari va vositalarini, press-reliz va inqiroz kommunikatsiyasini ko'ramiz. {3}Keyin odamlarni nima ishontirishini — psixologik ta'sir modellarini va Chaldinining yetti tamoyilini o'rganamiz. Oxirida etika, keys va nazorat savollari."
+    },
+    {
+      "id": "farq", "sarlavha": "Reklama va PR: farqi nimada?",
+      "vizual": { "tur": "ikki_ustun",
+        "chap": {"i":"📣", "nom":"Reklama", "qatorlar":[ {"q":2,"t":"Maqsad — sotuv","ijobiy":true}, {"q":2,"t":"To'lanadigan media","ijobiy":true}, {"q":3,"t":"Xabar to'liq nazoratda","ijobiy":true}, {"q":3,"t":"Ishonch — o'rtacha","ijobiy":false} ]},
+        "ong": {"i":"🤝", "nom":"PR", "qatorlar":[ {"q":4,"t":"Maqsad — ishonch va obro'","ijobiy":true}, {"q":4,"t":"Ishlab topiladigan media","ijobiy":true}, {"q":5,"t":"Nazorat cheklangan","ijobiy":false}, {"q":5,"t":"Ishonch — yuqori (uchinchi tomon)","ijobiy":true} ]} },
+      "matn": "PR — bu tashkilot va jamoatchilik o'rtasida o'zaro manfaatli munosabatlarni o'rnatuvchi strategik kommunikatsiya. {1}Uni reklama bilan solishtirsak, farq yaqqol ko'rinadi. {2}Reklamaning maqsadi — sotuv, u to'lanadigan media orqali ishlaydi. {3}Reklamada xabar to'liq kompaniya nazoratida, lekin odamlarning unga ishonchi o'rtacha: hamma biladi, bu pullik e'lon. {4}PR ning maqsadi esa ishonch va obro'. U ishlab topiladigan media orqali ishlaydi: jurnalist o'zi yozadi, bloger o'zi aytadi. {5}Shuning uchun nazorat cheklangan, lekin ishonch yuqori, chunki gapni uchinchi tomon aytyapti."
+    },
+    {
+      "id": "imij", "sarlavha": "Imij, reputatsiya, destinatsiya imiji",
+      "vizual": { "tur": "kartalar", "ustun": 3, "kartalar": [
+        {"q":1, "i":"🪞", "nom":"Imij", "izoh":"Hozirgi tasavvur: tez shakllanadi, kommunikatsiya bilan quriladi"},
+        {"q":2, "i":"🏛️", "nom":"Reputatsiya", "izoh":"Yillar davomidagi ish-harakatlarga asoslangan baho: sekin quriladi, tez buziladi"},
+        {"q":3, "i":"🗺️", "nom":"Destinatsiya imiji", "izoh":"Sayyohlar ongidagi joy obrazi: «Samarqand — Sharq durdonasi»"} ] },
+      "matn": "Nazorat savollarida imij va reputatsiya farqi so'raladi, keling, uni aniq ajratamiz. {1}Imij — odamlar ongidagi hozirgi tasavvur. U tez shakllanadi va reklama hamda PR orqali quriladi. {2}Reputatsiya esa yillar davomidagi haqiqiy ish-harakatlarga asoslangan baho. U sekin quriladi, lekin bitta inqiroz bilan tez buzilishi mumkin. Qisqasi: imij — biz nima demoqchimiz, reputatsiya — biz aslida nima qilamiz. {3}Destinatsiya imiji — sayyohlar ongidagi joy haqidagi obraz. Masalan: «Samarqand — Sharq durdonasi». Turizm PR ining asosiy vazifasi — shu obrazni yaratish va mustahkamlash."
+    },
+    {
+      "id": "modellar", "sarlavha": "Grunig–Xant: PR ning 4 modeli",
+      "vizual": { "tur": "kartalar", "ustun": 2, "kartalar": [
+        {"q":1, "i":"1", "nom":"Press-agentlik", "izoh":"Bir tomonlama targ'ibot, e'tibor uchun"},
+        {"q":2, "i":"2", "nom":"Xabardor qilish", "izoh":"Bir tomonlama, lekin haqqoniy"},
+        {"q":3, "i":"3", "nom":"Asimmetrik", "izoh":"Ikki tomonlama, ishontirishga intiladi"},
+        {"q":4, "i":"4", "nom":"Simmetrik", "izoh":"Muloqot va kelishuv — eng samarali", "urgu":true} ] },
+      "matn": "Jeyms Grunig va Todd Xant PR ning to'rtta modelini ajratgan. {1}Birinchisi — press-agentlik: bir tomonlama targ'ibot, maqsad faqat e'tibor qozonish, haqiqat ikkinchi o'rinda. {2}Ikkinchisi — jamoatchilikni xabardor qilish: bu ham bir tomonlama, lekin axborot haqqoniy. {3}Uchinchisi — ikki tomonlama asimmetrik model: kompaniya jamoatchilik fikrini o'rganadi, lekin undan faqat ularni ishontirish uchun foydalanadi. {4}To'rtinchisi — ikki tomonlama simmetrik model: haqiqiy muloqot va kelishuv, kompaniya ham o'zgarishga tayyor. Aynan shu model eng samarali hisoblanadi."
+    },
+    {
+      "id": "pencils", "sarlavha": "PR vositalari: PENCILS",
+      "vizual": { "tur": "kartalar", "ustun": 4, "ixcham": true, "kartalar": [
+        {"q":1, "i":"P", "nom":"Publications", "izoh":"Nashrlar, hisobotlar"},
+        {"q":2, "i":"E", "nom":"Events", "izoh":"Press-konferensiya, festival"},
+        {"q":3, "i":"N", "nom":"News", "izoh":"Press-reliz, media-kit"},
+        {"q":4, "i":"C", "nom":"Community", "izoh":"Hamjamiyat hayoti"},
+        {"q":5, "i":"I", "nom":"Identity", "izoh":"Korporativ uslub"},
+        {"q":6, "i":"L", "nom":"Lobbying", "izoh":"GR, qonunchilik"},
+        {"q":7, "i":"S", "nom":"Social responsibility", "izoh":"KIM, ESG loyihalar"},
+        {"q":8, "i":"S", "nom":"Speeches", "izoh":"Rahbar chiqishlari"} ] },
+      "matn": "PR vositalarini eslab qolish uchun PENCILS so'zi, ya'ni inglizcha «qalamlar» ishlatiladi. {1}P — Publications: nashrlar va hisobotlar. {2}E — Events: press-konferensiya va festivallar. {3}N — News: yangiliklar, press-reliz va media-kit. {4}C — Community: mahalliy hamjamiyat hayotida ishtirok. {5}I — Identity: korporativ uslub, logotip va ranglar. {6}L — Lobbying: davlat organlari bilan aloqalar. {7}S — Social responsibility: korporativ ijtimoiy mas'uliyat va ekologik loyihalar. {8}Va yana bir S — Speeches: rahbarning ommaviy chiqishlari."
+    },
+    {
+      "id": "reliz", "sarlavha": "Press-reliz tuzilishi",
+      "vizual": { "tur": "voronka", "bosqichlar": [
+        {"q":1, "harf":"1", "nom":"Sarlavha", "misol":"Qisqa, yangilik bor: «Toshkent–Xiva tezyurar poyezdi ishga tushdi»"},
+        {"q":2, "harf":"2", "nom":"Lid — birinchi abzats", "misol":"Kim? Nima? Qachon? Qayerda? Nega?"},
+        {"q":3, "harf":"3", "nom":"Tafsilotlar", "misol":"Raqamlar, faktlar — muhimdan kamroq muhimga"},
+        {"q":4, "harf":"4", "nom":"Iqtibos", "misol":"Rahbar yoki ekspert so'zi"},
+        {"q":5, "harf":"5", "nom":"Kompaniya haqida + kontaktlar", "misol":"Matbuot xizmati telefoni, e-mail"} ],
+        "izoh": {"q":6, "t":"«Teskari piramida»: eng muhim ma'lumot boshida — jurnalist birinchi abzatsdan qaror qiladi"} },
+      "matn": "PR ning asosiy hujjati — press-reliz. Uning tuzilishi teskari piramida shaklida. {1}Birinchi — sarlavha: qisqa va unda yangilik bo'lishi shart. {2}Ikkinchi — lid, ya'ni birinchi abzats. U beshta savolga javob beradi: kim, nima, qachon, qayerda va nega. {3}Uchinchi — tafsilotlar: raqamlar va faktlar, muhimidan kamroq muhimiga qarab. {4}To'rtinchi — iqtibos: rahbar yoki ekspertning so'zi, bu matnga jonlilik beradi. {5}Beshinchi — kompaniya haqida qisqa ma'lumot va matbuot xizmati kontaktlari. {6}Nega teskari piramida? Jurnalistda vaqt kam: u birinchi abzatsni o'qib qaror qiladi, shuning uchun eng muhim gap boshida turishi kerak."
+    },
+    {
+      "id": "inqiroz", "sarlavha": "Inqiroz kommunikatsiyasi: 5 qoida",
+      "vizual": { "tur": "kartalar", "ustun": 1, "kartalar": [
+        {"q":1, "i":"⏱️", "nom":"Tezkorlik", "izoh":"«Oltin soat» ichida bayonot"},
+        {"q":2, "i":"✅", "nom":"Haqqoniylik", "izoh":"Faktlarni yashirmaslik"},
+        {"q":3, "i":"❤️", "nom":"Hamdardlik", "izoh":"Jabrlanganlar birinchi o'rinda"},
+        {"q":4, "i":"🎙️", "nom":"Yagona spiker", "izoh":"Ziddiyatli gaplar yo'q"},
+        {"q":5, "i":"📋", "nom":"Harakat rejasi", "izoh":"Nima qilinyapti va natija haqida xabar"} ] },
+      "matn": "Endi inqiroz kommunikatsiyasi. Transport kompaniyasi misolida: tasavvur qiling, poyezd yo'lda soatlab to'xtab qoldi va bu haqda ijtimoiy tarmoqlarda shov-shuv boshlandi. Beshta qoida bor. {1}Tezkorlik: birinchi «oltin soat» ichida rasmiy bayonot berish kerak, aks holda bo'shliqni mish-mishlar to'ldiradi. {2}Haqqoniylik: faktlarni yashirmaslik — yolg'on keyin baribir ochiladi va zararni ikki barobar oshiradi. {3}Hamdardlik: jabrlangan yo'lovchilar birinchi o'rinda — uzr so'rash, suv va ovqat, kompensatsiya. {4}Yagona spiker: kompaniyadan faqat bitta vakil gapiradi, shunda ziddiyatli gaplar chiqmaydi. {5}Harakat rejasi: nima qilinayotganini va natijani muntazam xabar qilib borish."
+    },
+    {
+      "id": "psix", "sarlavha": "Psixologik ta'sir modellari",
+      "vizual": { "tur": "jadval", "ustunlar": ["Model", "Bosqichlar"], "qatorlar": [
+        {"q":1, "a":"AIDA (1898)", "b":"E'tibor → Qiziqish → Xohish → Harakat"},
+        {"q":2, "a":"Ta'sir iyerarxiyasi (1961)", "b":"Xabardorlik → Bilim → Yoqtirish → Afzal ko'rish → Ishonch → Xarid"},
+        {"q":3, "a":"DAGMAR (1961)", "b":"Bexabarlik → Xabardorlik → Tushunish → Ishonch → Harakat"},
+        {"q":4, "a":"FCB matritsasi", "b":"Jalb etilganlik × (Fikrlash / His qilish)"},
+        {"q":5, "a":"Customer journey", "b":"Xabardorlik → Ko'rib chiqish → Xarid → Tajriba → Tavsiya"} ] },
+      "matn": "Ma'ruzaning ikkinchi qismi — psixologik ta'sir. Reklama odamga qanday ta'sir qilishini bir nechta model tushuntiradi. {1}AIDA, 1898 yil: e'tibor, qiziqish, xohish, harakat — buni birinchi ma'ruzada ko'rgandik. {2}Ta'sir iyerarxiyasi, 1961 yil: xabardorlik, bilim, yoqtirish, afzal ko'rish, ishonch va xarid. {3}DAGMAR, 1961 yil: bexabarlikdan xabardorlikka, tushunishga, ishonchga va harakatga. Uning g'oyasi — reklama maqsadini o'lchanadigan qilib qo'yish. {4}FCB matritsasi xaridlarni ikki o'lchov bo'yicha ajratadi: odam qanchalik jalb etilgan va u fikrlab qaror qiladimi yoki his bilan. {5}Customer journey, ya'ni mijoz yo'li: xabardorlik, ko'rib chiqish, xarid, tajriba va tavsiya. E'tibor bering, oxirgi bosqich — tavsiya: mamnun sayyoh yangi sayyoh olib keladi."
+    },
+    {
+      "id": "apellyatsiya", "sarlavha": "Ratsional va emotsional apellyatsiya",
+      "vizual": { "tur": "ikki_ustun",
+        "chap": {"i":"🧠", "nom":"Ratsional", "qatorlar":[ {"q":1,"t":"Fakt, raqam, mantiq","ijobiy":true}, {"q":1,"t":"«Samarqandga 2 soatda»","ijobiy":true}, {"q":1,"t":"«Hammasi kiritilgan — $299»","ijobiy":true}, {"q":2,"t":"Qimmat va murakkab xaridlarda","ijobiy":true} ]},
+        "ong": {"i":"❤️", "nom":"Emotsional", "qatorlar":[ {"q":3,"t":"Quvonch, nostalgiya, faxr","ijobiy":true}, {"q":3,"t":"«Oilangiz bilan unutilmas tong»","ijobiy":true}, {"q":4,"t":"Storitelling va musiqa","ijobiy":true}, {"q":4,"t":"Turizmda ustunlik qiladi","ijobiy":true} ]} },
+      "matn": "Reklama ikki yo'l bilan ishontiradi. {1}Ratsional apellyatsiya — fakt, raqam va mantiq: «Samarqandga ikki soatda», «hammasi kiritilgan — 299 dollar». {2}U qimmat va murakkab xaridlarda kuchli, chunki odam hisob-kitob qiladi. {3}Emotsional apellyatsiya — quvonch, nostalgiya va faxr hissi: «Oilangiz bilan unutilmas tong». {4}Uning vositalari — storitelling, ya'ni hikoya, va musiqa. Turizmda emotsional apellyatsiya ustunlik qiladi, chunki odam joy emas, taassurot sotib oladi."
+    },
+    {
+      "id": "chaldini", "sarlavha": "Chaldini: ishontirishning 7 tamoyili",
+      "vizual": { "tur": "kartalar", "ustun": 4, "ixcham": true, "kartalar": [
+        {"q":1, "i":"🔁", "nom":"O'zaro javob", "izoh":"Bepul choy — minnatdorlik"},
+        {"q":2, "i":"🔗", "nom":"Izchillik", "izoh":"Kichik «ha» → katta «ha»"},
+        {"q":3, "i":"👥", "nom":"Ijtimoiy isbot", "izoh":"«1200 ta 5★ sharh»"},
+        {"q":4, "i":"🎓", "nom":"Hokimiyat", "izoh":"Ekspert gid tavsiyasi"},
+        {"q":5, "i":"😊", "nom":"Yoqimtoylik", "izoh":"Samimiy bloger"},
+        {"q":6, "i":"⏳", "nom":"Taqchillik", "izoh":"«3 ta xona qoldi!»"},
+        {"q":7, "i":"🏠", "nom":"Birlik", "izoh":"«Vatandoshlar uchun»"} ] },
+      "matn": "Robert Chaldini odamlarni ishontirishning yetti tamoyilini aniqlagan. {1}O'zaro javob: biror narsa bepul olgan odam minnatdorlik bilan javob qaytargisi keladi — masalan, mehmonxonadagi bepul choy. {2}Izchillik: kichik «ha» degan odam keyin katta «ha» deyishga moyil bo'ladi. {3}Ijtimoiy isbot: «1200 ta besh yulduzli sharh» — ko'pchilik tanlagan narsa to'g'ri tuyuladi. {4}Hokimiyat: ekspert gidning tavsiyasiga ko'proq ishonamiz. {5}Yoqimtoylik: o'zimizga yoqqan, samimiy odamning gapiga ishonamiz. {6}Taqchillik: «faqat 3 ta xona qoldi!» — kam narsaning qadri baland. {7}Birlik: «vatandoshlar uchun» — o'zimiznikilar degan his."
+    },
+    {
+      "id": "blits", "sarlavha": "Blits-savol",
+      "vizual": { "tur": "savol", "savol": "«Faqat 3 ta xona qoldi!» xabari Chaldinining qaysi tamoyiliga asoslangan?",
+        "variantlar": ["A · Ijtimoiy isbot", "B · Taqchillik", "C · O'zaro javob", "D · Hokimiyat"], "togri": 1, "ochish": 2,
+        "izoh": "Taqchillik — lekin xabar haqiqatga mos bo'lishi shart!" },
+      "matn": "Blits-savol. {1}«Faqat 3 ta xona qoldi!» degan xabar Chaldinining qaysi tamoyiliga asoslangan? Variantlar ekranda. {2}To'g'ri javob — B, taqchillik. Kam narsaning qadri baland. Lekin muhim shart: bu xabar haqiqatga mos bo'lishi kerak. Xonalar ko'p bo'lsa-yu, «3 ta qoldi» deyilsa, bu allaqachon manipulyatsiya."
+    },
+    {
+      "id": "ishonch", "sarlavha": "Ishonch kimga ko'chmoqda?",
+      "vizual": { "tur": "raqamlar", "raqamlar": [
+        {"q":1, "son":78, "old":"", "ort":"%", "izoh":"xodimlar o'z ish beruvchisiga ishonadi (Edelman 2026)"},
+        {"q":2, "son":70, "old":"", "ort":"%", "izoh":"o'zidan farqli odamga ishonishga ikkilanadi (Edelman 2026)"},
+        {"q":3, "son":83, "old":"", "ort":"%", "izoh":"do'st va oila tavsiyasiga ishonadi (Nielsen)"},
+        {"q":4, "matnSon":"$33 mlrd", "izoh":"influenser-marketing bozori, 2025 (IMH)"} ],
+        "manba": "Manbalar: Edelman Trust Barometer 2026; Nielsen Global Trust in Advertising; Influencer Marketing Hub" },
+      "matn": "Zamonaviy tendensiya: ishonch «yaqin doira»ga ko'chmoqda. {1}Edelman tadqiqotiga ko'ra, xodimlarning 78 foizi o'z ish beruvchisiga ishonadi. {2}Shu bilan birga 70 foiz odam o'zidan farqli odamga ishonishga ikkilanadi. {3}Nielsen ma'lumotiga ko'ra, 83 foiz odam do'st va oila tavsiyasiga ishonadi. {4}Shuning uchun influenser-marketing bozori 2025 yilda 33 milliard dollarga yetdi. Xulosa: sharhlar, tavsiyalar va mikro-blogerlar kuchaymoqda."
+    },
+    {
+      "id": "etika", "sarlavha": "Etik chegaralar",
+      "vizual": { "tur": "kartalar", "ustun": 1, "kartalar": [
+        {"q":1, "i":"🚫", "nom":"Manipulyatsiya", "izoh":"Soxta sharhlar, yolg'on taqchillik, yashirin reklama — obro'ga jiddiy zarar"},
+        {"q":2, "i":"⚖️", "nom":"Qonun", "izoh":"«Reklama to'g'risida»gi Qonun noetik va nomaqbul reklamani taqiqlaydi"},
+        {"q":3, "i":"#️⃣", "nom":"Ochiqlik", "izoh":"Blogerlar bilan pullik hamkorlik ochiq belgilanadi: #reklama"} ] },
+      "matn": "Psixologik ta'sir kuchli qurol, shuning uchun uning etik chegaralari bor. {1}Soxta sharhlar, yolg'on taqchillik va yashirin reklama — bu manipulyatsiya. U fosh bo'lganda obro'ga jiddiy zarar yetkazadi. {2}«Reklama to'g'risida»gi Qonun noetik va nomaqbul reklamani taqiqlaydi. {3}Blogerlar bilan pullik hamkorlik ochiq belgilanishi kerak, masalan, «reklama» belgisi bilan. Ishonch — PR ning asosiy kapitali, uni yo'qotish oson, qaytarish esa juda qiyin."
+    },
+    {
+      "id": "keys", "sarlavha": "Keys: media kampus va brend elchilari",
+      "vizual": { "tur": "keys",
+        "vaziyat": [ {"q":1,"t":"Xalqaro media kampus: xorijiy blogerlar va jurnalistlar (2025)"}, {"q":1,"t":"Janubiy Koreyada turizm brend elchisi tayinlandi (2025)"}, {"q":2,"t":"Press-tur: jurnalist joyni o'z ko'zi bilan ko'radi"} ],
+        "savol": {"q":3, "t":"Nima uchun bu usullar oddiy reklamadan ko'ra ko'proq ishonch uyg'otadi?"},
+        "javoblar": [ {"q":4,"t":"🗣️ Gapni uchinchi tomon aytadi — earned media"}, {"q":5,"t":"👀 O'z ko'zi bilan ko'rgan — haqiqiylik"}, {"q":6,"t":"😊 Bloger va elchi — yoqimtoylik, birlik, ijtimoiy isbot"} ] },
+      "matn": "Keys: media kampus va brend elchilari. {1}2025 yilda O'zbekiston xorijiy blogerlar va jurnalistlar uchun xalqaro media kampus o'tkazdi, Janubiy Koreyada esa turizm brend elchisi tayinlandi. {2}Press-turda jurnalist joyni o'z ko'zi bilan ko'radi. {3}Savol: nima uchun bu usullar oddiy reklamadan ko'ra ko'proq ishonch uyg'otadi? {4}Birinchidan, gapni kompaniya emas, uchinchi tomon aytadi — bu ishlab topilgan media. {5}Ikkinchidan, jurnalist va bloger joyni o'z ko'zi bilan ko'rgan — ularning hikoyasi haqiqiy. {6}Uchinchidan, Chaldini tamoyillari ishlaydi: auditoriya o'z blogerini yoqtiradi, koreys tomoshabin uchun o'z elchisi — «biznikilardan», ko'p blogerning bir xil fikri esa ijtimoiy isbot."
+    },
+    {
+      "id": "xulosa", "sarlavha": "Xulosa",
+      "vizual": { "tur": "royxat", "qatorlar": [
+        {"q":1, "t":"PR — tashkilot va jamoatchilik o'rtasidagi o'zaro manfaatli munosabatlar tizimi; reklamadan farqli o'laroq ishlab topiladigan media orqali ishonch va reputatsiya yaratadi."},
+        {"q":2, "t":"PR vositalari: press-reliz, press-tur, tadbirlar, KIM loyihalari; inqirozda tezkorlik, haqqoniylik va hamdardlik hal qiluvchi."},
+        {"q":3, "t":"Psixologik ta'sir AIDA, ta'sir iyerarxiyasi, DAGMAR, FCB modellari va Chaldinining 7 tamoyili orqali tushuntiriladi."},
+        {"q":4, "t":"Ishonch «yaqin doira»ga ko'chmoqda: sharhlar, tavsiyalar va mikro-blogerlar kuchaymoqda — lekin faqat etik chegaralarda."} ] },
+      "matn": "Xulosa qilamiz. {1}PR — tashkilot va jamoatchilik o'rtasidagi o'zaro manfaatli munosabatlar tizimi; u reklamadan farqli o'laroq ishlab topiladigan media orqali ishonch va reputatsiya yaratadi. {2}PR vositalari — press-reliz, press-tur, tadbirlar va ijtimoiy mas'uliyat loyihalari; inqirozda esa tezkorlik, haqqoniylik va hamdardlik hal qiluvchi. {3}Iste'molchiga psixologik ta'sir AIDA, ta'sir iyerarxiyasi, DAGMAR, FCB modellari va Chaldinining yetti tamoyili orqali tushuntiriladi; turizmda emotsional apellyatsiya va storitelling ustunlik qiladi. {4}Ishonch yaqin doiraga ko'chmoqda: sharhlar, tavsiyalar va mikro-blogerlar kuchaymoqda — lekin psixologik ta'sir faqat etik va qonuniy chegaralarda qo'llanilishi kerak."
+    },
+    {
+      "id": "oraliq", "sarlavha": "Oraliqqa tayyorgarlik",
+      "vizual": { "tur": "yakun", "qatorlar": [ {"q":1,"t":"📝 Nazorat savollariga namunaviy javoblar"}, {"q":1,"t":"✅ 10 savollik test"}, {"q":1,"t":"📰 Press-reliz konstruktori"}, {"q":1,"t":"📖 Atamalar lug'ati"} ], "ost": "Pastga tushing ↓" },
+      "matn": "Video ostida nazorat savollariga namunaviy javoblar, test, press-reliz konstruktori va atamalar lug'ati bor. {1}Ayniqsa Grunig–Xant modellari, PENCILS va Chaldini tamoyillarini misol bilan ayta oling, press-relizni esa o'zingiz yozib ko'ring. Omad!"
+    }
+  ],
+  "savollar": [
+    { "s": "PR tushunchasini ta'riflang. Uning reklamadan asosiy farqlari nimada?",
+      "javob": "<p><b>PR (pablik rileyshnz)</b> — tashkilot va uning jamoatchiligi o'rtasida o'zaro manfaatli munosabatlarni o'rnatuvchi strategik kommunikatsiya; u ishonch va reputatsiyani shakllantiradi.</p><p><b>Farqlari:</b></p><ul><li><b>Maqsad:</b> reklama — sotuv; PR — ishonch va obro';</li><li><b>Media:</b> reklama — to'lanadigan (paid); PR — ishlab topiladigan (earned);</li><li><b>Nazorat:</b> reklamada xabar to'liq nazoratda; PR'da cheklangan (jurnalist o'zi yozadi);</li><li><b>Ishonch:</b> reklamaga — o'rtacha; PR'ga — yuqori, chunki gapni uchinchi tomon aytadi.</li></ul>" },
+    { "s": "Imij va reputatsiya o'rtasidagi farqni tushuntiring. Destinatsiya imiji nima?",
+      "javob": "<p><b>Imij</b> — odamlar ongidagi hozirgi tasavvur; tez shakllanadi, reklama va PR orqali quriladi («biz nima demoqchimiz»).</p><p><b>Reputatsiya</b> — yillar davomidagi haqiqiy ish-harakatlarga asoslangan baho; sekin quriladi, bitta inqiroz bilan tez buzilishi mumkin («biz aslida nima qilamiz»).</p><p><b>Destinatsiya imiji</b> — sayyohlar ongidagi joy (shahar, mamlakat) haqidagi obraz: masalan, «Samarqand — Sharq durdonasi», «O'zbekiston — Ipak yo'li yuragi». Turizm PR'ining vazifasi — shu obrazni yaratish va mustahkamlash.</p>" },
+    { "s": "Grunig va Xantning to'rt PR modelini tavsiflang",
+      "javob": "<ol style='margin-left:18px'><li><b>Press-agentlik</b> — bir tomonlama targ'ibot, maqsad e'tibor qozonish, haqqoniylik ikkinchi o'rinda;</li><li><b>Jamoatchilikni xabardor qilish</b> — bir tomonlama, lekin haqqoniy axborot;</li><li><b>Ikki tomonlama asimmetrik</b> — jamoatchilik fikri o'rganiladi, lekin faqat ishontirish uchun;</li><li><b>Ikki tomonlama simmetrik</b> — haqiqiy muloqot va kelishuv; tashkilot ham o'zgarishga tayyor — eng samarali model.</li></ol>" },
+    { "s": "PENCILS formulasi bo'yicha PR vositalarini sanab bering",
+      "javob": "<ul><li><b>P — Publications:</b> nashrlar, yillik hisobotlar;</li><li><b>E — Events:</b> press-konferensiya, festival;</li><li><b>N — News:</b> press-reliz, media-kit;</li><li><b>C — Community:</b> mahalliy hamjamiyat hayotida ishtirok;</li><li><b>I — Identity:</b> korporativ uslub (logo, ranglar);</li><li><b>L — Lobbying:</b> GR — davlat organlari bilan aloqa, qonunchilik;</li><li><b>S — Social responsibility:</b> KIM, ESG loyihalari;</li><li><b>S — Speeches:</b> rahbarning ommaviy chiqishlari.</li></ul>" },
+    { "s": "Press-reliz qanday tuzilishga ega bo'lishi kerak?",
+      "javob": "<p>Press-reliz <b>«teskari piramida»</b> tamoyilida yoziladi — eng muhim ma'lumot boshida:</p><ol style='margin-left:18px'><li><b>Sarlavha</b> — qisqa, yangilik bilan;</li><li><b>Lid</b> (1-abzats) — 5 savolga javob: kim? nima? qachon? qayerda? nega?;</li><li><b>Tafsilotlar</b> — raqamlar va faktlar, muhimdan kamroq muhimga;</li><li><b>Iqtibos</b> — rahbar yoki ekspert so'zi;</li><li><b>Kompaniya haqida</b> qisqa ma'lumot va <b>matbuot xizmati kontaktlari</b>.</li></ol><p>Sabab: jurnalist birinchi abzatsni o'qib, materialdan foydalanish-foydalanmaslikni hal qiladi.</p>" },
+    { "s": "Inqiroz kommunikatsiyasining asosiy tamoyillarini transport kompaniyasi misolida tushuntiring",
+      "javob": "<p>Vaziyat: poyezd yo'lda bir necha soat to'xtab qoldi, ijtimoiy tarmoqlarda shov-shuv boshlandi.</p><ul><li><b>Tezkorlik:</b> «oltin soat» ichida rasmiy bayonot — aks holda bo'shliqni mish-mishlar to'ldiradi;</li><li><b>Haqqoniylik:</b> sababni yashirmaslik — yolg'on ochilsa, zarar ikki barobar;</li><li><b>Hamdardlik:</b> yo'lovchilar birinchi o'rinda — uzr, suv va ovqat, kompensatsiya;</li><li><b>Yagona spiker:</b> faqat matbuot kotibi gapiradi — ziddiyatli bayonotlar yo'q;</li><li><b>Harakat rejasi:</b> nima qilinayotgani va natijalar haqida muntazam xabar berish.</li></ul>" }
+  ],
+  "test": [
+    { "s":"PR ning asosiy maqsadi:", "v":["Darhol sotuv","Ishonch va obro'","Chegirma tarqatish","Narxni tushirish"], "t":1, "iz":"Reklama — sotuv; PR — ishonch va obro'." },
+    { "s":"PR asosan qaysi media orqali ishlaydi?", "v":["Paid","Earned","Owned","Programmatik"], "t":1, "iz":"PR — ishlab topiladigan media: jurnalist yoki bloger o'zi yozadi, shuning uchun ishonch yuqori." },
+    { "s":"Grunig–Xant modellaridan eng samaralisi:", "v":["Press-agentlik","Xabardor qilish","Asimmetrik","Simmetrik"], "t":3, "iz":"Ikki tomonlama simmetrik model — haqiqiy muloqot va kelishuv." },
+    { "s":"PENCILS formulasidagi L harfi:", "v":["Leadership","Lobbying","Loyalty","Logo"], "t":1, "iz":"L — Lobbying: GR, davlat organlari bilan aloqalar." },
+    { "s":"Inqirozda «oltin soat» qaysi tamoyilga tegishli?", "v":["Tezkorlik","Hamdardlik","Yagona spiker","Haqqoniylik"], "t":0, "iz":"Tezkorlik — birinchi soat ichida bayonot berish." },
+    { "s":"DAGMAR modelining birinchi bosqichi:", "v":["Xabardorlik","E'tibor","Bexabarlik","Tushunish"], "t":2, "iz":"DAGMAR: Bexabarlik → Xabardorlik → Tushunish → Ishonch → Harakat." },
+    { "s":"«1200 ta 5★ sharh» — Chaldinining qaysi tamoyili?", "v":["Hokimiyat","Ijtimoiy isbot","Birlik","O'zaro javob"], "t":1, "iz":"Ijtimoiy isbot: ko'pchilik tanlagan narsa to'g'ri tuyuladi." },
+    { "s":"«Kichik «ha» → katta «ha»» — qaysi tamoyil?", "v":["Izchillik","Taqchillik","Yoqimtoylik","Hokimiyat"], "t":0, "iz":"Izchillik: odam o'z oldingi qaroriga mos harakat qilishga intiladi." },
+    { "s":"Turizmda qaysi apellyatsiya ustunlik qiladi?", "v":["Ratsional","Emotsional","Huquqiy","Texnik"], "t":1, "iz":"Turizmda odam taassurot sotib oladi — emotsional apellyatsiya va storitelling ustun." },
+    { "s":"Bloger bilan pullik hamkorlik qanday bo'lishi kerak?", "v":["Yashirin","Ochiq belgilangan (#reklama)","Faqat chet tilida","Sharh ko'rinishida"], "t":1, "iz":"Yashirin reklama — manipulyatsiya; pullik hamkorlik ochiq belgilanadi." }
+  ],
+  "lugat": [
+    ["PR (pablik rileyshnz)","Tashkilot va jamoatchilik o'rtasida o'zaro manfaatli munosabatlarni o'rnatuvchi strategik kommunikatsiya."],
+    ["Imij","Odamlar ongidagi hozirgi tasavvur; kommunikatsiya orqali tez quriladi."],
+    ["Reputatsiya","Yillar davomidagi haqiqiy ish-harakatlarga asoslangan baho; sekin quriladi, tez buziladi."],
+    ["Destinatsiya imiji","Sayyohlar ongidagi joy (shahar, mamlakat) obrazi."],
+    ["Media rileyshnz","OAV bilan ishlash: jurnalistlar bilan aloqa, materiallar tayyorlash."],
+    ["Press-reliz","OAV uchun yangilik matni; «teskari piramida» tuzilishida."],
+    ["Lid","Press-relizning birinchi abzatsi: kim, nima, qachon, qayerda, nega."],
+    ["Media-kit","Jurnalistlar uchun to'plam: faktlar, rasmlar, logotip, kontaktlar."],
+    ["Press-tur","Jurnalistlar uchun tanishuv safari — joyni o'z ko'zi bilan ko'rish."],
+    ["Inqiroz kommunikatsiyasi","Favqulodda vaziyatda jamoatchilik bilan muloqotni boshqarish."],
+    ["«Oltin soat»","Inqirozdan keyingi birinchi soat — bayonot berish uchun eng muhim vaqt."],
+    ["Grunig–Xant modellari","PR ning 4 modeli: press-agentlik, xabardor qilish, asimmetrik, simmetrik."],
+    ["PENCILS","PR vositalari: Publications, Events, News, Community, Identity, Lobbying, Social responsibility, Speeches."],
+    ["GR","Government Relations — davlat organlari bilan aloqalar (lobbizm)."],
+    ["KIM / ESG","Korporativ ijtimoiy mas'uliyat; ekologik, ijtimoiy va boshqaruv loyihalari."],
+    ["Ta'sir iyerarxiyasi","Xabardorlik → Bilim → Yoqtirish → Afzal ko'rish → Ishonch → Xarid (1961)."],
+    ["DAGMAR","Reklama maqsadlarini o'lchanadigan qilib qo'yish modeli (1961): bexabarlikdan harakatgacha."],
+    ["FCB matritsasi","Xaridlarni jalb etilganlik va fikrlash/his qilish bo'yicha tasniflash."],
+    ["Customer journey","Mijoz yo'li: xabardorlik → ko'rib chiqish → xarid → tajriba → tavsiya."],
+    ["Apellyatsiya","Reklamaning murojaat usuli: ratsional (mantiq) yoki emotsional (his)."],
+    ["Storitelling","Hikoya orqali xabar yetkazish — emotsional ta'sirning kuchli vositasi."],
+    ["Chaldini tamoyillari","O'zaro javob, izchillik, ijtimoiy isbot, hokimiyat, yoqimtoylik, taqchillik, birlik."],
+    ["Brend elchisi","Brendni o'z auditoriyasida tanishtiradigan obro'li shaxs."],
+    ["Manipulyatsiya","Soxta sharh, yolg'on taqchillik, yashirin reklama kabi noetik ta'sir usullari."]
+  ]
+}

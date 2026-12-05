@@ -4,155 +4,903 @@
   "sarlavha": "Media reklama vositalarining turlari va ularning kommunikatsiya xususiyatlari",
   "sahnalar": [
     {
-      "id": "kirish", "sarlavha": "Kirish",
-      "vizual": { "tur": "muqova", "kichik": "2-ma'ruza", "katta": "Media reklama vositalari", "ost": "turlari va kommunikatsiya xususiyatlari",
-        "chiplar": [ {"q":2, "t":"📊 Ko'rsatkichlar"}, {"q":3, "t":"📺 8 ta vosita"}, {"q":3, "t":"✅ Oraliqqa savollar"} ] },
+      "id": "kirish",
+      "sarlavha": "Kirish",
+      "vizual": {
+        "tur": "muqova",
+        "kichik": "2-ma'ruza",
+        "katta": "Media reklama vositalari",
+        "ost": "turlari va kommunikatsiya xususiyatlari",
+        "chiplar": [
+          {
+            "q": 2,
+            "t": "📊 Ko'rsatkichlar"
+          },
+          {
+            "q": 3,
+            "t": "📺 8 ta vosita"
+          },
+          {
+            "q": 3,
+            "t": "✅ Oraliqqa savollar"
+          }
+        ]
+      },
       "matn": "Salom! Bu video-darsda ikkinchi ma'ruzani birga, chuqur tushunib chiqamiz. {1}Mavzu: media reklama vositalarining turlari va ularning kommunikatsiya xususiyatlari. {2}Avval reklama odamga qaysi yo'llar bilan yetib borishini va bu yo'llarni qanday raqamlar bilan solishtirishni o'rganamiz. {3}Keyin televideniye, radio, internet, tashqi, transport va ambient reklamani birma-bir ko'rib chiqamiz. Oxirida esa oraliq nazorat uchun eng muhim savollarga javob beramiz."
     },
     {
-      "id": "media", "sarlavha": "Media nima?",
-      "vizual": { "tur": "yol", "markaz": "✉️", "markazNom": "Reklama xabari",
-        "kanallar": [ {"q":1,"i":"📺","t":"TV"}, {"q":1,"i":"📻","t":"Radio"}, {"q":1,"i":"📱","t":"Telefon"}, {"q":1,"i":"🪧","t":"Bilbord"}, {"q":1,"i":"🚇","t":"Metro"}, {"q":1,"i":"🌐","t":"Internet"} ],
-        "teglar": [ {"q":2,"t":"Ko'p odamga yetadi, lekin qimmat"}, {"q":2,"t":"Arzon, lekin tez unutiladi"} ],
-        "yakun": {"q":3,"t":"📋 Media-reja: qaysi yo'l, qachon, qancha?"} },
+      "id": "media",
+      "sarlavha": "Media nima?",
+      "vizual": {
+        "tur": "yol",
+        "markaz": "✉️",
+        "markazNom": "Reklama xabari",
+        "kanallar": [
+          {
+            "q": 1,
+            "i": "📺",
+            "t": "TV"
+          },
+          {
+            "q": 1,
+            "i": "📻",
+            "t": "Radio"
+          },
+          {
+            "q": 1,
+            "i": "📱",
+            "t": "Telefon"
+          },
+          {
+            "q": 1,
+            "i": "🪧",
+            "t": "Bilbord"
+          },
+          {
+            "q": 1,
+            "i": "🚇",
+            "t": "Metro"
+          },
+          {
+            "q": 1,
+            "i": "🌐",
+            "t": "Internet"
+          }
+        ],
+        "teglar": [
+          {
+            "q": 2,
+            "t": "Ko'p odamga yetadi, lekin qimmat"
+          },
+          {
+            "q": 2,
+            "t": "Arzon, lekin tez unutiladi"
+          }
+        ],
+        "yakun": {
+          "q": 3,
+          "t": "📋 Media-reja: qaysi yo'l, qachon, qancha?"
+        }
+      },
       "matn": "Avval asosiy tushuncha. Reklama xabarini maktub deb tasavvur qiling. {1}Media esa shu maktubni odamga olib boradigan yo'l: televizor, radio, telefon, ko'chadagi bilbord yoki metrodagi ekran. {2}Har bir yo'lning o'z xususiyati bor: biri ko'p odamga yetadi, lekin qimmat; boshqasi arzon, lekin tez unutiladi. {3}Shuning uchun marketolog qaysi yo'llardan, qachon va qancha foydalanishni oldindan rejalashtiradi. Bu reja media-reja deb ataladi."
     },
     {
-      "id": "korsatkichlar", "sarlavha": "4 ta asosiy ko'rsatkich",
-      "vizual": { "tur": "kartalar", "ustun": 2, "kartalar": [
-        {"q":1, "i":"👥", "nom":"Reach · Qamrov", "izoh":"Kamida 1 marta ko'rganlar ulushi"},
-        {"q":2, "i":"🔁", "nom":"Frequency · Chastota", "izoh":"O'rtacha necha marta ko'rgan"},
-        {"q":3, "i":"📈", "nom":"GRP", "izoh":"Reach % × Frequency — umumiy bosim"},
-        {"q":4, "i":"💰", "nom":"CPM", "izoh":"Narx ÷ Kontakt × 1000 — ming kontakt narxi"} ] },
+      "id": "korsatkichlar",
+      "sarlavha": "4 ta asosiy ko'rsatkich",
+      "vizual": {
+        "tur": "kartalar",
+        "ustun": 2,
+        "kartalar": [
+          {
+            "q": 1,
+            "i": "👥",
+            "nom": "Reach · Qamrov",
+            "izoh": "Kamida 1 marta ko'rganlar ulushi"
+          },
+          {
+            "q": 2,
+            "i": "🔁",
+            "nom": "Frequency · Chastota",
+            "izoh": "O'rtacha necha marta ko'rgan"
+          },
+          {
+            "q": 3,
+            "i": "📈",
+            "nom": "GRP",
+            "izoh": "Reach % × Frequency — umumiy bosim"
+          },
+          {
+            "q": 4,
+            "i": "💰",
+            "nom": "CPM",
+            "izoh": "Narx ÷ Kontakt × 1000 — ming kontakt narxi"
+          }
+        ]
+      },
       "matn": "Media-reja to'rtta asosiy ko'rsatkichga tayanadi. {1}Birinchisi — qamrov, inglizcha rich. {2}Ikkinchisi — chastota, inglizcha frikvensi. {3}Uchinchisi — Ji-Ar-Pi, ya'ni umumiy reyting ballari. {4}To'rtinchisi — Si-Pi-Em, ya'ni ming kontakt narxi. Endi har birini oddiy misol bilan ko'ramiz."
     },
     {
-      "id": "qamrov", "sarlavha": "Qamrov (Reach)",
-      "vizual": { "tur": "olomon", "rejim": "qamrov", "jami": 100, "korgan": 40,
-        "yozuvlar": [ {"q":2, "t":"Qamrov = 40 / 100 = 40%"}, {"q":3, "t":"5 marta ko'rsa ham → qamrovda 1 kishi"} ] },
+      "id": "qamrov",
+      "sarlavha": "Qamrov (Reach)",
+      "vizual": {
+        "tur": "olomon",
+        "rejim": "qamrov",
+        "jami": 100,
+        "korgan": 40,
+        "yozuvlar": [
+          {
+            "q": 2,
+            "t": "Qamrov = 40 / 100 = 40%"
+          },
+          {
+            "q": 3,
+            "t": "5 marta ko'rsa ham → qamrovda 1 kishi"
+          }
+        ]
+      },
       "matn": "Tasavvur qiling, maqsadli auditoriyangizda 100 kishi bor. {1}Reklamangizni ulardan 40 kishi kamida bir marta ko'rdi. {2}Demak qamrov 40 foiz. Qamrov bitta savolga javob beradi: xabarimiz necha kishiga yetdi? {3}E'tibor bering: bir kishi reklamani besh marta ko'rsa ham, qamrovda u faqat bir marta hisoblanadi."
     },
     {
-      "id": "chastota", "sarlavha": "Chastota (Frequency)",
-      "vizual": { "tur": "olomon", "rejim": "chastota", "jami": 100, "korgan": 40,
-        "yozuvlar": [ {"q":2, "t":"120 ko'rish ÷ 40 kishi = 3"} ],
-        "shkala": {"q":3, "chap":"Kam — esda qolmaydi", "orta":"Me'yor", "ong":"Ko'p — zeriktiradi"} },
+      "id": "chastota",
+      "sarlavha": "Chastota (Frequency)",
+      "vizual": {
+        "tur": "olomon",
+        "rejim": "chastota",
+        "jami": 100,
+        "korgan": 40,
+        "yozuvlar": [
+          {
+            "q": 2,
+            "t": "120 ko'rish ÷ 40 kishi = 3"
+          }
+        ],
+        "shkala": {
+          "q": 3,
+          "chap": "Kam — esda qolmaydi",
+          "orta": "Me'yor",
+          "ong": "Ko'p — zeriktiradi"
+        }
+      },
       "matn": "Endi chastota. {1}Ko'rgan 40 kishining ba'zilari reklamani bir marta, boshqalari ikki, uch yoki besh marta ko'rdi. {2}Agar jami 120 marta ko'rilgan bo'lsa, 120 ni 40 ga bo'lamiz — o'rtacha chastota 3 ga teng. {3}Nega bu muhim? Odam reklamani bir marta ko'rib, odatda eslab qolmaydi. Xabar esda qolishi uchun uni bir necha marta ko'rsatish kerak, lekin haddan tashqari ko'p takror odamni zeriktiradi."
     },
     {
-      "id": "grp", "sarlavha": "GRP — umumiy bosim",
-      "vizual": { "tur": "formula", "formula": "GRP = Reach % × Frequency",
-        "qatorlar": [ {"q":2, "t":"40 × 3 = 120 GRP", "asosiy":true}, {"q":3, "t":"⚠️ GRP 100 dan oshishi mumkin", "ogoh":true}, {"q":4, "t":"60 × 2 = 120 GRP — xuddi shu bosim, boshqa tarkib"} ] },
+      "id": "grp",
+      "sarlavha": "GRP — umumiy bosim",
+      "vizual": {
+        "tur": "formula",
+        "formula": "GRP = Reach % × Frequency",
+        "qatorlar": [
+          {
+            "q": 2,
+            "t": "40 × 3 = 120 GRP",
+            "asosiy": true
+          },
+          {
+            "q": 3,
+            "t": "⚠️ GRP 100 dan oshishi mumkin",
+            "ogoh": true
+          },
+          {
+            "q": 4,
+            "t": "60 × 2 = 120 GRP — xuddi shu bosim, boshqa tarkib"
+          }
+        ]
+      },
       "matn": "Ji-Ar-Pi — kampaniyaning umumiy bosimi. {1}Formula oddiy: qamrov foizini o'rtacha chastotaga ko'paytiramiz. {2}Bizning misolda: 40 ko'paytiruv 3 — 120 Ji-Ar-Pi. {3}Diqqat: Ji-Ar-Pi 100 dan oshishi mumkin, chunki u odamlar sonini emas, jami ko'rishlar bosimini ko'rsatadi. {4}Xuddi shu 120 ni 60 foiz qamrov va 2 chastota bilan ham olish mumkin. Shuning uchun Ji-Ar-Pi doim qamrov va chastota bilan birga tahlil qilinadi."
     },
     {
-      "id": "cpm", "sarlavha": "CPM — ming kontakt narxi",
-      "vizual": { "tur": "formula", "formula": "CPM = Narx ÷ Kontakt × 1000",
-        "qatorlar": [ {"q":2, "t":"Narx: 12 000 000 so'm · Kontakt: 800 000"}, {"q":3, "t":"12 000 000 ÷ 800 000 × 1000 = 15 000 so'm", "asosiy":true}, {"q":4, "t":"TV va Instagramni bir o'lchovda solishtirish mumkin"} ] },
+      "id": "cpm",
+      "sarlavha": "CPM — ming kontakt narxi",
+      "vizual": {
+        "tur": "formula",
+        "formula": "CPM = Narx ÷ Kontakt × 1000",
+        "qatorlar": [
+          {
+            "q": 2,
+            "t": "Narx: 12 000 000 so'm · Kontakt: 800 000"
+          },
+          {
+            "q": 3,
+            "t": "12 000 000 ÷ 800 000 × 1000 = 15 000 so'm",
+            "asosiy": true
+          },
+          {
+            "q": 4,
+            "t": "TV va Instagramni bir o'lchovda solishtirish mumkin"
+          }
+        ]
+      },
       "matn": "Si-Pi-Em — ming kontakt narxi. {1}Formula: reklama narxini kontaktlar soniga bo'lib, mingga ko'paytiramiz. {2}Ma'ruzadagi misol: 12 million so'm to'lab, 800 ming kontakt oldik. {3}12 million bo'linadi 800 mingga, ko'paytiruv ming — 15 ming so'm. Ya'ni har ming ko'rish bizga 15 ming so'mga tushdi. {4}Si-Pi-Em turli vositalarni bir o'lchovda solishtirish uchun kerak: televizor va Instagramning narxi har xil, lekin ming kontakt narxini bemalol taqqoslash mumkin."
     },
     {
-      "id": "blits", "sarlavha": "Blits-savol",
-      "vizual": { "tur": "savol", "savol": "6 mln so'mlik reklama 400 ming kontakt bersa, CPM qancha?",
-        "variantlar": ["A · 1 500 so'm", "B · 15 000 so'm", "C · 150 000 so'm", "D · 66 667 so'm"], "togri": 1, "ochish": 2,
-        "izoh": "6 000 000 ÷ 400 000 × 1000 = 15 000 so'm" },
+      "id": "blits",
+      "sarlavha": "Blits-savol",
+      "vizual": {
+        "tur": "savol",
+        "savol": "6 mln so'mlik reklama 400 ming kontakt bersa, CPM qancha?",
+        "variantlar": [
+          "A · 1 500 so'm",
+          "B · 15 000 so'm",
+          "C · 150 000 so'm",
+          "D · 66 667 so'm"
+        ],
+        "togri": 1,
+        "ochish": 2,
+        "izoh": "6 000 000 ÷ 400 000 × 1000 = 15 000 so'm"
+      },
       "matn": "Endi o'zingizni sinab ko'ring. {1}6 million so'mlik reklama 400 ming kontakt bersa, Si-Pi-Em qancha bo'ladi? Javob variantlari ekranda. Formulani eslang va bir oz o'ylab ko'ring. {2}To'g'ri javob — B, 15 ming so'm. 6 million bo'linadi 400 mingga — 15, ko'paytiruv ming — 15 ming so'm."
     },
     {
-      "id": "xarita", "sarlavha": "Media vositalari xaritasi",
-      "vizual": { "tur": "kartalar", "ustun": 4, "ixcham": true, "kartalar": [
-        {"q":1, "i":"📺", "nom":"Televideniye", "izoh":"Keng qamrov, kuchli emotsiya"},
-        {"q":2, "i":"📰", "nom":"Bosma OAV", "izoh":"Gazeta va jurnallar"},
-        {"q":3, "i":"📻", "nom":"Radio va audio", "izoh":"Arzon, mobil, tezkor"},
-        {"q":4, "i":"🌐", "nom":"Internet", "izoh":"Qidiruv, video, ijtimoiy"},
-        {"q":5, "i":"📱", "nom":"Mobil", "izoh":"Ilova, push, QR, geo"},
-        {"q":6, "i":"🪧", "nom":"Tashqi (OOH)", "izoh":"Bilbord, sitilayt, DOOH"},
-        {"q":7, "i":"🚌", "nom":"Transport", "izoh":"Metro, avtobus, aeroport"},
-        {"q":8, "i":"✨", "nom":"Ambient", "izoh":"Kutilmagan joylarda"} ] },
+      "id": "xarita",
+      "sarlavha": "Media vositalari xaritasi",
+      "vizual": {
+        "tur": "kartalar",
+        "ustun": 4,
+        "ixcham": true,
+        "kartalar": [
+          {
+            "q": 1,
+            "i": "📺",
+            "nom": "Televideniye",
+            "izoh": "Keng qamrov, kuchli emotsiya"
+          },
+          {
+            "q": 2,
+            "i": "📰",
+            "nom": "Bosma OAV",
+            "izoh": "Gazeta va jurnallar"
+          },
+          {
+            "q": 3,
+            "i": "📻",
+            "nom": "Radio va audio",
+            "izoh": "Arzon, mobil, tezkor"
+          },
+          {
+            "q": 4,
+            "i": "🌐",
+            "nom": "Internet",
+            "izoh": "Qidiruv, video, ijtimoiy"
+          },
+          {
+            "q": 5,
+            "i": "📱",
+            "nom": "Mobil",
+            "izoh": "Ilova, push, QR, geo"
+          },
+          {
+            "q": 6,
+            "i": "🪧",
+            "nom": "Tashqi (OOH)",
+            "izoh": "Bilbord, sitilayt, DOOH"
+          },
+          {
+            "q": 7,
+            "i": "🚌",
+            "nom": "Transport",
+            "izoh": "Metro, avtobus, aeroport"
+          },
+          {
+            "q": 8,
+            "i": "✨",
+            "nom": "Ambient",
+            "izoh": "Kutilmagan joylarda"
+          }
+        ]
+      },
       "matn": "Endi media vositalarining xaritasi. Ma'ruzada sakkizta guruh bor. {1}Televideniye — keng qamrov va kuchli emotsiya. {2}Bosma nashrlar — gazeta va jurnallar. {3}Radio va audio — arzon, tezkor va doim hamroh. {4}Internet — qidiruv, video va ijtimoiy tarmoqlar. {5}Mobil — ilova, push xabar, QR kod va geolokatsiya. {6}Tashqi reklama — bilbord, sitilayt va raqamli ekranlar. {7}Transport — metro, avtobus va aeroport. {8}Ambient esa kutilmagan joylardagi ijodiy reklama."
     },
     {
-      "id": "tv-uz", "sarlavha": "O'zbekistonda TV hamon kuchli",
-      "vizual": { "tur": "raqamlar", "raqamlar": [
-        {"q":1, "son":87, "old":"", "ort":"%", "izoh":"televideniyening oylik qamrovi (Kantar)"},
-        {"q":2, "son":15, "old":"", "ort":" mln+", "izoh":"kishi har kuni televizor ko'radi"},
-        {"q":3, "matnSon":"8–12%", "izoh":"TV reklama bozorining 2026-yilgi kutilayotgan o'sishi"},
-        {"q":4, "matnSon":"3,95%", "izoh":"audioning global reklamadagi ulushi (WPP)"} ],
-        "manba": "Manbalar: Kantar Uzbekistan / Ledokol Group (kun.uz, 2026), WPP Media" },
+      "id": "tv-uz",
+      "sarlavha": "O'zbekistonda TV hamon kuchli",
+      "vizual": {
+        "tur": "raqamlar",
+        "raqamlar": [
+          {
+            "q": 1,
+            "son": 87,
+            "old": "",
+            "ort": "%",
+            "izoh": "televideniyening oylik qamrovi (Kantar)"
+          },
+          {
+            "q": 2,
+            "son": 15,
+            "old": "",
+            "ort": " mln+",
+            "izoh": "kishi har kuni televizor ko'radi"
+          },
+          {
+            "q": 3,
+            "matnSon": "8–12%",
+            "izoh": "TV reklama bozorining 2026-yilgi kutilayotgan o'sishi"
+          },
+          {
+            "q": 4,
+            "matnSon": "3,95%",
+            "izoh": "audioning global reklamadagi ulushi (WPP)"
+          }
+        ],
+        "manba": "Manbalar: Kantar Uzbekistan / Ledokol Group (kun.uz, 2026), WPP Media"
+      },
       "matn": "O'zbekistonda televideniye hamon kuchli. {1}Kantar ma'lumotiga ko'ra, televideniyening oylik qamrovi 87 foiz. {2}Har kuni 15 milliondan ortiq kishi televizor ko'radi. {3}2026 yilda TV reklama bozori yana 8 dan 12 foizgacha o'sishi kutilmoqda. {4}Taqqoslash uchun: dunyoda audio reklamaning ulushi atigi 3 butun 95 foiz atrofida. Xulosa: keng auditoriyaga tez chiqish kerak bo'lsa, O'zbekistonda TV hali ham eng kuchli vosita."
     },
     {
-      "id": "tv-radio", "sarlavha": "TV va radio: kuchli va zaif tomonlar",
-      "vizual": { "tur": "ikki_ustun",
-        "chap": {"i":"📺", "nom":"Televideniye", "qatorlar":[ {"q":1,"t":"Tasvir + ovoz + harakat","ijobiy":true}, {"q":1,"t":"Eng keng qamrov va obro'","ijobiy":true}, {"q":2,"t":"Yuqori narx, klatter","ijobiy":false}, {"q":3,"t":"CTV — raqamli targeting","ijobiy":true} ]},
-        "ong": {"i":"📻", "nom":"Radio", "qatorlar":[ {"q":4,"t":"Arzon va tezkor","ijobiy":true}, {"q":4,"t":"Mashinada va ishda hamroh","ijobiy":true}, {"q":5,"t":"Faqat ovoz — tez unutiladi","ijobiy":false}, {"q":5,"t":"Kalit: jingl va takror","ijobiy":true} ]} },
+      "id": "tv-radio",
+      "sarlavha": "TV va radio: kuchli va zaif tomonlar",
+      "vizual": {
+        "tur": "ikki_ustun",
+        "chap": {
+          "i": "📺",
+          "nom": "Televideniye",
+          "qatorlar": [
+            {
+              "q": 1,
+              "t": "Tasvir + ovoz + harakat",
+              "ijobiy": true
+            },
+            {
+              "q": 1,
+              "t": "Eng keng qamrov va obro'",
+              "ijobiy": true
+            },
+            {
+              "q": 2,
+              "t": "Yuqori narx, klatter",
+              "ijobiy": false
+            },
+            {
+              "q": 3,
+              "t": "CTV — raqamli targeting",
+              "ijobiy": true
+            }
+          ]
+        },
+        "ong": {
+          "i": "📻",
+          "nom": "Radio",
+          "qatorlar": [
+            {
+              "q": 4,
+              "t": "Arzon va tezkor",
+              "ijobiy": true
+            },
+            {
+              "q": 4,
+              "t": "Mashinada va ishda hamroh",
+              "ijobiy": true
+            },
+            {
+              "q": 5,
+              "t": "Faqat ovoz — tez unutiladi",
+              "ijobiy": false
+            },
+            {
+              "q": 5,
+              "t": "Kalit: jingl va takror",
+              "ijobiy": true
+            }
+          ]
+        }
+      },
       "matn": "Televideniye va radioni solishtiramiz. {1}Televideniyening kuchi — tasvir, ovoz va harakat bir vaqtda; u eng keng qamrov va obro' beradi. {2}Kamchiligi — narxi yuqori va reklama juda ko'p, ya'ni klatter: sizning rolikingiz boshqalar orasida yo'qolib qolishi mumkin. {3}Yangi yo'nalish — Si-Ti-Vi, ya'ni internetga ulangan televizor. U televizor kuchini raqamli targeting bilan birlashtiradi. {4}Radio esa arzon va tezkor, mashinada va ishda odamga hamroh bo'ladi. {5}Lekin u faqat ovoz, shuning uchun tez unutiladi. Radioda kalit — esda qoladigan jingl va takror."
     },
     {
-      "id": "ijtimoiy", "sarlavha": "Ijtimoiy media auditoriyasi",
-      "vizual": { "tur": "grafik", "birlik": "mln", "ustunlar": [
-        {"q":1, "nom":"Yan 2024", "son":8.7}, {"q":2, "nom":"Yan 2025", "son":11.7}, {"q":2, "nom":"Okt 2025", "son":14.1}, {"q":3, "nom":"Okt 2026", "son":16.2} ],
-        "yon": [ {"q":4, "t":"33,9 mln internet foydalanuvchisi"}, {"q":4, "t":"Aholining 42,8% — ijtimoiy mediada"}, {"q":4, "t":"Telegram hisobga olinmagan"} ],
-        "manba": "Manba: DataReportal, Digital 2024–2027: Uzbekistan" },
+      "id": "ijtimoiy",
+      "sarlavha": "Ijtimoiy media auditoriyasi",
+      "vizual": {
+        "tur": "grafik",
+        "birlik": "mln",
+        "ustunlar": [
+          {
+            "q": 1,
+            "nom": "Yan 2024",
+            "son": 8.7
+          },
+          {
+            "q": 2,
+            "nom": "Yan 2025",
+            "son": 11.7
+          },
+          {
+            "q": 2,
+            "nom": "Okt 2025",
+            "son": 14.1
+          },
+          {
+            "q": 3,
+            "nom": "Okt 2026",
+            "son": 16.2
+          }
+        ],
+        "yon": [
+          {
+            "q": 4,
+            "t": "33,9 mln internet foydalanuvchisi"
+          },
+          {
+            "q": 4,
+            "t": "Aholining 42,8% — ijtimoiy mediada"
+          },
+          {
+            "q": 4,
+            "t": "Telegram hisobga olinmagan"
+          }
+        ],
+        "manba": "Manba: DataReportal, Digital 2024–2027: Uzbekistan"
+      },
       "matn": "Endi raqamli dunyo. {1}O'zbekistonda ijtimoiy tarmoq foydalanuvchilari 2024 yil yanvarida 8 butun 7 million edi. {2}2025 yil yanvarida 11 butun 7 million, oktabrda esa 14 butun 1 million bo'ldi. {3}2026 yil oktabrda 16 butun 2 million. Ikki yarim yilda deyarli ikki barobar o'sish! {4}Internet foydalanuvchilari 33 butun 9 million, aholining 42 butun 8 foizi ijtimoiy mediada. E'tibor bering: bu raqamlarga Telegram kiritilmagan, demak haqiqiy auditoriya bundan ham katta."
     },
     {
-      "id": "raqamli", "sarlavha": "Raqamli reklama turlari va turizm",
-      "vizual": { "tur": "jadval", "ustunlar": ["Turi", "Turizmda qo'llanilishi"], "qatorlar": [
-        {"q":1, "a":"🔎 Qidiruv reklama", "b":"«Samarqandga tur» so'roviga e'lon"},
-        {"q":2, "a":"🎬 Video", "b":"YouTube'da 15 soniyalik destinatsiya roligi"},
-        {"q":3, "a":"💬 Ijtimoiy tarmoqlar", "b":"Instagram Reels, TikTok, Telegram Ads"},
-        {"q":4, "a":"🤳 Influenser", "b":"Xorijiy travel-blogerlar safari"},
-        {"q":5, "a":"🛒 Riteyl-media", "b":"Bron platformalari ichidagi targ'ibot"},
-        {"q":6, "a":"⚡ Programmatik", "b":"Real vaqt auksionida avtomatik xarid"} ] },
+      "id": "raqamli",
+      "sarlavha": "Raqamli reklama turlari va turizm",
+      "vizual": {
+        "tur": "jadval",
+        "ustunlar": [
+          "Turi",
+          "Turizmda qo'llanilishi"
+        ],
+        "qatorlar": [
+          {
+            "q": 1,
+            "a": "🔎 Qidiruv reklama",
+            "b": "«Samarqandga tur» so'roviga e'lon"
+          },
+          {
+            "q": 2,
+            "a": "🎬 Video",
+            "b": "YouTube'da 15 soniyalik destinatsiya roligi"
+          },
+          {
+            "q": 3,
+            "a": "💬 Ijtimoiy tarmoqlar",
+            "b": "Instagram Reels, TikTok, Telegram Ads"
+          },
+          {
+            "q": 4,
+            "a": "🤳 Influenser",
+            "b": "Xorijiy travel-blogerlar safari"
+          },
+          {
+            "q": 5,
+            "a": "🛒 Riteyl-media",
+            "b": "Bron platformalari ichidagi targ'ibot"
+          },
+          {
+            "q": 6,
+            "a": "⚡ Programmatik",
+            "b": "Real vaqt auksionida avtomatik xarid"
+          }
+        ]
+      },
       "matn": "Raqamli reklamaning asosiy turlari va ularning turizmdagi qo'llanilishi. {1}Qidiruv reklamasi: kimdir «Samarqandga tur» deb qidirsa, sizning e'loningiz chiqadi. Odam allaqachon qiziqqan, shuning uchun bu juda samarali. {2}Video: YouTube'dagi 15 soniyalik destinatsiya roligi. {3}Ijtimoiy tarmoqlar: Instagram Reels, TikTok va Telegram reklamasi. {4}Influenserlar: xorijiy travel-blogerlarni safarga taklif qilish. {5}Riteyl-media: bron platformalarining o'z ichidagi reklama — odam aynan xarid qilish arafasida turibdi. {6}Va programmatik reklama: reklama joyi real vaqtdagi auksionda avtomatik sotib olinadi."
     },
     {
-      "id": "tashqi", "sarlavha": "Tashqi reklama: 3 soniya qoidasi",
-      "vizual": { "tur": "bilbord", "matn": "Samarqand. 3 kun. Unutilmas.",
-        "qoidalar": [ {"q":1,"i":"👁️","t":"O'qish vaqti 2–5 soniya — matn 7 so'zgacha"}, {"q":2,"i":"🎨","t":"Yorqin tasvir, kontrast rang, katta shrift"}, {"q":3,"i":"🖥️","t":"DOOH: raqamli ekranlar — dinamik kontent"}, {"q":4,"i":"⚖️","t":"Davlat joylarida — 5 yillik elektron auksion"} ] },
+      "id": "tashqi",
+      "sarlavha": "Tashqi reklama: 3 soniya qoidasi",
+      "vizual": {
+        "tur": "bilbord",
+        "matn": "Samarqand. 3 kun. Unutilmas.",
+        "qoidalar": [
+          {
+            "q": 1,
+            "i": "👁️",
+            "t": "O'qish vaqti 2–5 soniya — matn 7 so'zgacha"
+          },
+          {
+            "q": 2,
+            "i": "🎨",
+            "t": "Yorqin tasvir, kontrast rang, katta shrift"
+          },
+          {
+            "q": 3,
+            "i": "🖥️",
+            "t": "DOOH: raqamli ekranlar — dinamik kontent"
+          },
+          {
+            "q": 4,
+            "i": "⚖️",
+            "t": "Davlat joylarida — 5 yillik elektron auksion"
+          }
+        ]
+      },
       "matn": "Tashqi reklamaning oltin qoidasi — 3 soniya. {1}Haydovchi yoki yo'lovchi bilbordni atigi 2 dan 5 soniyagacha ko'radi, shuning uchun matn 7 so'zdan oshmasligi kerak. {2}Yorqin tasvir, kontrast ranglar va katta shrift — majburiy. {3}Raqamli ekranlar, ya'ni Di-O-O-Eych, kontentni dinamik almashtirish imkonini beradi: ertalab bir xabar, kechqurun boshqasi. {4}Muhim huquqiy jihat: davlat joylarida tashqi reklama joylari 5 yillik elektron auksion orqali beriladi."
     },
     {
-      "id": "transport", "sarlavha": "Transportda reklama",
-      "vizual": { "tur": "kartalar", "ustun": 3, "ixcham": true, "kartalar": [
-        {"q":1, "i":"🚇", "nom":"Metro", "izoh":"Bekat, vagon ichi, eskalator"},
-        {"q":2, "i":"🚌", "nom":"Avtobus va taksi", "izoh":"Tashqi brendlash, salon"},
-        {"q":3, "i":"🚄", "nom":"Poyezd va vokzal", "izoh":"Tezyurar poyezd, kutish zali"},
-        {"q":4, "i":"✈️", "nom":"Aeroport va bort", "izoh":"Xalqaro sayyohlar, bort jurnali"},
-        {"q":5, "i":"🛣️", "nom":"Yo'l bo'yi", "izoh":"Avtomagistral bilbordlari"},
-        {"q":6, "i":"⏳", "nom":"«Majburiy kutish»", "izoh":"Yo'lovchi e'tibori yuqori", "urgu":true} ] },
+      "id": "transport",
+      "sarlavha": "Transportda reklama",
+      "vizual": {
+        "tur": "kartalar",
+        "ustun": 3,
+        "ixcham": true,
+        "kartalar": [
+          {
+            "q": 1,
+            "i": "🚇",
+            "nom": "Metro",
+            "izoh": "Bekat, vagon ichi, eskalator"
+          },
+          {
+            "q": 2,
+            "i": "🚌",
+            "nom": "Avtobus va taksi",
+            "izoh": "Tashqi brendlash, salon"
+          },
+          {
+            "q": 3,
+            "i": "🚄",
+            "nom": "Poyezd va vokzal",
+            "izoh": "Tezyurar poyezd, kutish zali"
+          },
+          {
+            "q": 4,
+            "i": "✈️",
+            "nom": "Aeroport va bort",
+            "izoh": "Xalqaro sayyohlar, bort jurnali"
+          },
+          {
+            "q": 5,
+            "i": "🛣️",
+            "nom": "Yo'l bo'yi",
+            "izoh": "Avtomagistral bilbordlari"
+          },
+          {
+            "q": 6,
+            "i": "⏳",
+            "nom": "«Majburiy kutish»",
+            "izoh": "Yo'lovchi e'tibori yuqori",
+            "urgu": true
+          }
+        ]
+      },
       "matn": "Transport reklamasi — bizning soha uchun ayniqsa muhim. {1}Metro: bekat, vagon ichi va eskalator. {2}Avtobus va taksi: tashqi brendlash va salon ichi. {3}Poyezd va vokzal: tezyurar poyezd va kutish zallari. {4}Aeroport va bort: xalqaro sayyohlar va bort jurnali. {5}Yo'l bo'yi: avtomagistral bilbordlari. {6}Va eng muhim tushuncha — majburiy kutish. Yo'lovchi poyezd yoki reysni kutayotganda vaqti bor va atrofga qaraydi, shuning uchun uning e'tibori yuqori bo'ladi."
     },
     {
-      "id": "ambient", "sarlavha": "Ambient reklama",
-      "vizual": { "tur": "kartalar", "ustun": 3, "kartalar": [
-        {"q":1, "i":"🪜", "nom":"Kutilmagan joylar", "izoh":"Zinapoya, lift, eskalator tutqichi, bekat o'rindig'i"},
-        {"q":2, "i":"📸", "nom":"Kuchi — kutilmaganlik", "izoh":"Odamlar suratga olib, ijtimoiy tarmoqda ulashadi"},
-        {"q":3, "i":"🏛️", "nom":"Turizmda", "izoh":"Muzeylarda QR-kodli stendlar, mehmonxonada broshyuralar"} ] },
+      "id": "ambient",
+      "sarlavha": "Ambient reklama",
+      "vizual": {
+        "tur": "kartalar",
+        "ustun": 3,
+        "kartalar": [
+          {
+            "q": 1,
+            "i": "🪜",
+            "nom": "Kutilmagan joylar",
+            "izoh": "Zinapoya, lift, eskalator tutqichi, bekat o'rindig'i"
+          },
+          {
+            "q": 2,
+            "i": "📸",
+            "nom": "Kuchi — kutilmaganlik",
+            "izoh": "Odamlar suratga olib, ijtimoiy tarmoqda ulashadi"
+          },
+          {
+            "q": 3,
+            "i": "🏛️",
+            "nom": "Turizmda",
+            "izoh": "Muzeylarda QR-kodli stendlar, mehmonxonada broshyuralar"
+          }
+        ]
+      },
       "matn": "Ambient reklama — kutilmagan joylardagi ijodiy reklama. {1}Zinapoya, lift, eskalator tutqichi yoki bekat o'rindig'i reklama maydoniga aylanadi. {2}Uning asosiy kuchi — kutilmaganlik: odamlar uni suratga olib, ijtimoiy tarmoqlarda ulashadi, ya'ni reklama o'z-o'zidan bepul tarqaladi. {3}Turizmda misol: muzeylardagi QR kodli stendlar va mehmonxona xonasidagi broshyuralar."
     },
     {
-      "id": "keys", "sarlavha": "Keys: FIFA-2026 va aeroport",
-      "vizual": { "tur": "keys",
-        "vaziyat": [ {"q":1,"t":"Turizm qo'mitasi kampaniyasi: 1 mlrd+ ko'rish"}, {"q":2,"t":"Atlanta (Hartsfield–Jackson) aeroportida taqdimot"}, {"q":2,"t":"Mezbon shaharlarda joyida targ'ibot"} ],
-        "savol": {"q":3, "t":"Nima uchun aynan aeroport va sport tadbiri?"},
-        "javoblar": [ {"q":4,"t":"✈️ Aeroportdagi odam — tayyor sayyoh"}, {"q":5,"t":"⏳ Majburiy kutish → e'tibor yuqori"}, {"q":6,"t":"⚽ Chempionat — butun dunyo e'tibori va bepul OAV tarqalishi"} ] },
+      "id": "keys",
+      "sarlavha": "Keys: FIFA-2026 va aeroport",
+      "vizual": {
+        "tur": "keys",
+        "vaziyat": [
+          {
+            "q": 1,
+            "t": "Turizm qo'mitasi kampaniyasi: 1 mlrd+ ko'rish"
+          },
+          {
+            "q": 2,
+            "t": "Atlanta (Hartsfield–Jackson) aeroportida taqdimot"
+          },
+          {
+            "q": 2,
+            "t": "Mezbon shaharlarda joyida targ'ibot"
+          }
+        ],
+        "savol": {
+          "q": 3,
+          "t": "Nima uchun aynan aeroport va sport tadbiri?"
+        },
+        "javoblar": [
+          {
+            "q": 4,
+            "t": "✈️ Aeroportdagi odam — tayyor sayyoh"
+          },
+          {
+            "q": 5,
+            "t": "⏳ Majburiy kutish → e'tibor yuqori"
+          },
+          {
+            "q": 6,
+            "t": "⚽ Chempionat — butun dunyo e'tibori va bepul OAV tarqalishi"
+          }
+        ]
+      },
       "matn": "Keys: FIFA-2026 va aeroport. {1}Turizm qo'mitasi jahon chempionati davomida kampaniya o'tkazdi va u bir milliarddan ortiq ko'rish to'pladi. {2}Taqdimot Atlanta aeroportida o'tkazildi, mezbon shaharlarda esa joyida targ'ibot qilindi. {3}Savol: nima uchun aynan aeroport va sport tadbiri tanlangan? Javob uch qismdan iborat. {4}Birinchidan, aeroportdagi odam — tayyor sayyoh, u allaqachon sayohat qilyapti. {5}Ikkinchidan, majburiy kutish tufayli uning e'tibori yuqori. {6}Uchinchidan, jahon chempionati butun dunyo e'tiborini bir joyga to'playdi va ommaviy axborot vositalarida bepul tarqalish beradi."
     },
     {
-      "id": "xulosa", "sarlavha": "Xulosa",
-      "vizual": { "tur": "royxat", "qatorlar": [
-        {"q":1, "t":"Media vositalari qamrov, chastota, GRP, CPM, selektivlik va xabar umrini hisobga olib, media-reja asosida tanlanadi."},
-        {"q":2, "t":"O'zbekistonda TV hanuz eng keng qamrovli vosita (87%), lekin raqamli kanallar tez o'smoqda: 33,9 mln internet foydalanuvchisi."},
-        {"q":3, "t":"Raqamli va mobil reklama aniq targeting va o'lchanuvchanlik beradi; turizmda qidiruv, video, ijtimoiy tarmoq va bron platformalari samarali."},
-        {"q":4, "t":"Tashqi, transport va ambient reklama jamoat joylarida yuqori chastotali kontakt beradi; aeroport va vokzallar — xalqaro sayyohlar maydoni."} ] },
+      "id": "xulosa",
+      "sarlavha": "Xulosa",
+      "vizual": {
+        "tur": "royxat",
+        "qatorlar": [
+          {
+            "q": 1,
+            "t": "Media vositalari qamrov, chastota, GRP, CPM, selektivlik va xabar umrini hisobga olib, media-reja asosida tanlanadi."
+          },
+          {
+            "q": 2,
+            "t": "O'zbekistonda TV hanuz eng keng qamrovli vosita (87%), lekin raqamli kanallar tez o'smoqda: 33,9 mln internet foydalanuvchisi."
+          },
+          {
+            "q": 3,
+            "t": "Raqamli va mobil reklama aniq targeting va o'lchanuvchanlik beradi; turizmda qidiruv, video, ijtimoiy tarmoq va bron platformalari samarali."
+          },
+          {
+            "q": 4,
+            "t": "Tashqi, transport va ambient reklama jamoat joylarida yuqori chastotali kontakt beradi; aeroport va vokzallar — xalqaro sayyohlar maydoni."
+          }
+        ]
+      },
       "matn": "Xulosa qilamiz. {1}Media vositalari qamrov, chastota, Ji-Ar-Pi, Si-Pi-Em, selektivlik va xabar umrini hisobga olib, media-reja asosida tanlanadi. {2}O'zbekistonda televideniye hanuz eng keng qamrovli vosita, lekin raqamli kanallar juda tez o'smoqda. {3}Raqamli va mobil reklama aniq targeting va natijani o'lchash imkonini beradi. {4}Tashqi, transport va ambient reklama esa jamoat joylarida ko'p martalik kontakt beradi; aeroport va vokzallar xalqaro sayyohlar uchun eng muhim maydon."
     },
     {
-      "id": "oraliq", "sarlavha": "Oraliqqa tayyorgarlik",
-      "vizual": { "tur": "yakun", "qatorlar": [ {"q":1,"t":"📝 Nazorat savollariga namunaviy javoblar"}, {"q":1,"t":"✅ 10 savollik test"}, {"q":1,"t":"🧮 CPM va GRP kalkulyatori"}, {"q":1,"t":"📖 Atamalar lug'ati"} ], "ost": "Pastga tushing ↓" },
+      "id": "oraliq",
+      "sarlavha": "Oraliqqa tayyorgarlik",
+      "vizual": {
+        "tur": "yakun",
+        "qatorlar": [
+          {
+            "q": 1,
+            "t": "📝 Nazorat savollariga namunaviy javoblar"
+          },
+          {
+            "q": 1,
+            "t": "✅ 10 savollik test"
+          },
+          {
+            "q": 1,
+            "t": "🧮 CPM va GRP kalkulyatori"
+          },
+          {
+            "q": 1,
+            "t": "📖 Atamalar lug'ati"
+          }
+        ],
+        "ost": "Pastga tushing ↓"
+      },
       "matn": "Oraliq nazoratga tayyorlanish uchun video ostida hammasi bor: {1}nazorat savollariga namunaviy javoblar, test, Si-Pi-Em va Ji-Ar-Pi kalkulyatori hamda atamalar lug'ati. Ayniqsa formulalarni yodda tuting va misollarni o'zingiz yechib ko'ring. Omad!"
     }
-  ]
+  ],
+  "savollar": [
+    {
+      "s": "Media-reja nima va u qanday ko'rsatkichlarga asoslanadi?",
+      "javob": "<p><b>Media-reja</b> — reklama xabarini qaysi vositalarda, qachon, qancha muddat va qancha byudjet bilan joylashtirishning oldindan tuzilgan rejasi.</p> <p>U quyidagi ko'rsatkichlarga asoslanadi:</p> <ul><li><b>Qamrov (reach)</b> — necha foiz auditoriya kamida bir marta ko'rdi;</li><li><b>Chastota (frequency)</b> — o'rtacha necha marta ko'rdi;</li><li><b>GRP</b> — umumiy bosim (qamrov % × chastota);</li><li><b>CPM</b> — ming kontakt narxi;</li><li><b>Selektivlik</b> — vosita aynan kerakli auditoriyaga yeta oladimi;</li><li><b>Xabar umri</b> — xabar qancha vaqt \"yashaydi\" (TV — soniyalar, jurnal — oylar).</li></ul> <p>Misol: yangi tur paketi uchun avval qamrov muhim (ko'p odam bilishi kerak), keyin chastota (esda qolishi kerak).</p>"
+    },
+    {
+      "s": "Qamrov, chastota va GRP o'rtasidagi bog'liqlikni misolda tushuntiring",
+      "javob": "<p>Formula: <span class=\"formula-q\">GRP = Qamrov % × Chastota</span></p> <p>Misol: auditoriyaning 40% reklamani ko'rdi, har biri o'rtacha 3 marta → GRP = 40 × 3 = <b>120</b>.</p> <p>Xuddi shu 120 GRP ni 60% × 2 bilan ham olish mumkin. Birinchisi — kam odamga ko'p marta (esda qoldirish), ikkinchisi — ko'p odamga kamroq (tanishtirish). Shuning uchun GRP yolg'iz emas, qamrov va chastota bilan birga tahlil qilinadi. GRP 100 dan oshishi mumkin, chunki u ko'rishlar bosimini o'lchaydi, odamlar sonini emas.</p>"
+    },
+    {
+      "s": "CPM qanday hisoblanadi va u nima uchun kerak?",
+      "javob": "<p>Formula: <span class=\"formula-q\">CPM = Narx ÷ Kontaktlar soni × 1000</span></p> <p>Misol: 12 000 000 so'm ÷ 800 000 kontakt × 1000 = <b>15 000 so'm</b> — har ming ko'rish 15 ming so'mga tushdi.</p> <p>Nima uchun kerak: turli vositalar narxi har xil (TV, Instagram, bilbord), CPM ularni bitta o'lchovda solishtirish imkonini beradi. Lekin eng past CPM har doim eng yaxshi degani emas — auditoriya sifati va selektivlikni ham hisobga olish kerak.</p>"
+    },
+    {
+      "s": "Televizion reklamaning afzalliklari va kamchiliklari. CTV nima?",
+      "javob": "<p><b>Afzalliklari:</b> tasvir, ovoz va harakat bir vaqtda — kuchli emotsiya; eng keng qamrov (O'zbekistonda oylik 87%); obro' va ishonch.</p> <p><b>Kamchiliklari:</b> yuqori narx; klatter (reklama ko'pligidan xabar yo'qolib qoladi); an'anaviy TV'da aniq targeting yo'q; xabar umri qisqa.</p> <p><b>CTV (Connected TV)</b> — internetga ulangan televizor (Smart TV) orqali ko'rsatiladigan reklama. U televizorning katta ekran kuchini raqamli targeting va natijani o'lchash bilan birlashtiradi.</p>"
+    },
+    {
+      "s": "Radio reklamani samarali qilish uchun qanday tavsiyalar mavjud?",
+      "javob": "<ul><li>Xabar oddiy va bitta g'oyaga qaratilgan bo'lsin — radio faqat ovoz;</li><li>Esda qoladigan <b>jingl</b> va brend nomini bir necha marta aytish;</li><li><b>Takror</b> (chastota) — radio tez unutiladi, shuning uchun ko'p marta efirga chiqish;</li><li>Tinglovchi ko'p bo'lgan vaqtni tanlash (masalan, ertalab va kechqurun yo'lda);</li><li>Tovush effektlari bilan \"tasvir chizish\" va aniq chaqiriq: qo'ng'iroq qiling, saytga kiring.</li></ul>"
+    },
+    {
+      "s": "Raqamli reklamaning asosiy turlarini turizm misolida tavsiflang",
+      "javob": "<ul><li><b>Qidiruv reklama</b> — \"Samarqandga tur\" so'roviga e'lon: odam allaqachon qiziqqan;</li><li><b>Video</b> — YouTube'da 15 soniyalik destinatsiya roligi;</li><li><b>Ijtimoiy tarmoqlar</b> — Instagram Reels, TikTok, Telegram Ads;</li><li><b>Influenser</b> — xorijiy travel-blogerlarni safarga taklif qilish;</li><li><b>Riteyl-media</b> — bron platformalari ichidagi reklama, xarid arafasidagi odamga;</li><li><b>Programmatik</b> — reklama joyi real vaqt auksionida avtomatik sotib olinadi.</li></ul>"
+    }
+  ],
+  "test": [
+    {
+      "s": "Qamrov (reach) nimani bildiradi?",
+      "v": [
+        "Jami ko'rishlar soni",
+        "Auditoriyaning kamida 1 marta ko'rgan ulushi",
+        "Ming kontakt narxi",
+        "O'rtacha ko'rish soni"
+      ],
+      "t": 1,
+      "iz": "Qamrov — necha foiz odamga yetdik. Bir kishi 5 marta ko'rsa ham qamrovda 1 marta hisoblanadi."
+    },
+    {
+      "s": "Reklamani 50 kishi ko'rdi, jami 200 marta ko'rildi. O'rtacha chastota?",
+      "v": [
+        "2",
+        "4",
+        "50",
+        "250"
+      ],
+      "t": 1,
+      "iz": "Chastota = jami ko'rishlar ÷ ko'rgan kishilar = 200 ÷ 50 = 4."
+    },
+    {
+      "s": "Qamrov 50%, chastota 4 bo'lsa, GRP qancha?",
+      "v": [
+        "54",
+        "12,5",
+        "200",
+        "46"
+      ],
+      "t": 2,
+      "iz": "GRP = Qamrov % × Chastota = 50 × 4 = 200. GRP 100 dan oshishi mumkin."
+    },
+    {
+      "s": "9 mln so'mlik reklama 600 ming kontakt berdi. CPM?",
+      "v": [
+        "1 500 so'm",
+        "15 000 so'm",
+        "66 667 so'm",
+        "150 000 so'm"
+      ],
+      "t": 1,
+      "iz": "9 000 000 ÷ 600 000 × 1000 = 15 000 so'm."
+    },
+    {
+      "s": "«Klatter» nima?",
+      "v": [
+        "Reklama ko'pligidan alohida xabarning yo'qolib qolishi",
+        "Radio jingli",
+        "Bilbord turi",
+        "Internetga ulangan televizor"
+      ],
+      "t": 0,
+      "iz": "Klatter — reklama shovqini. TV'da ayniqsa kuchli: roligingiz boshqalar orasida e'tibordan chetda qolishi mumkin."
+    },
+    {
+      "s": "CTV nima?",
+      "v": [
+        "Kabel televideniye",
+        "Internetga ulangan televizor orqali targetingli reklama",
+        "Shahar televideniyesi",
+        "Tashqi raqamli ekran"
+      ],
+      "t": 1,
+      "iz": "CTV (Connected TV) — Smart TV orqali reklama: TV kuchi + raqamli targeting va o'lchash."
+    },
+    {
+      "s": "Bilbord matni necha so'zdan oshmasligi kerak?",
+      "v": [
+        "3",
+        "7",
+        "15",
+        "25"
+      ],
+      "t": 1,
+      "iz": "Bilbord 2–5 soniya ko'riladi — 7 so'zgacha qoidasi (3 soniya qoidasi)."
+    },
+    {
+      "s": "Davlat joylaridagi tashqi reklama joylari qanday beriladi?",
+      "v": [
+        "Tanlovsiz, to'g'ridan-to'g'ri",
+        "1 yillik ijara",
+        "5 yillik elektron auksion",
+        "Faqat davlat reklamasi uchun"
+      ],
+      "t": 2,
+      "iz": "Ma'ruzaga ko'ra: davlat joylarida — 5 yillik elektron auksion."
+    },
+    {
+      "s": "«Majburiy kutish» qaysi reklamaning kuchli tomoni?",
+      "v": [
+        "Radio",
+        "Gazeta",
+        "Transport (vokzal, aeroport)",
+        "Qidiruv reklama"
+      ],
+      "t": 2,
+      "iz": "Yo'lovchi poyezd yoki reysni kutayotganda vaqti bor va atrofga qaraydi — e'tibor yuqori."
+    },
+    {
+      "s": "Xarid arafasidagi odamga bron platformasi ichida ko'rsatiladigan reklama qaysi tur?",
+      "v": [
+        "Programmatik",
+        "Riteyl-media",
+        "Ambient",
+        "Influenser"
+      ],
+      "t": 1,
+      "iz": "Riteyl-media — savdo/bron platformalarining o'z ichidagi reklama."
+    }
+  ],
+  "lugat": [
+    [
+      "Media",
+      "Reklama xabarini auditoriyaga yetkazadigan vosita yoki kanal: TV, radio, internet, bilbord va h.k."
+    ],
+    [
+      "Media-reja",
+      "Xabarni qaysi vositada, qachon, qancha muddat va qancha byudjet bilan joylashtirish rejasi."
+    ],
+    [
+      "Qamrov (Reach)",
+      "Auditoriyaning reklamani kamida bir marta ko'rgan qismi, foizda."
+    ],
+    [
+      "Chastota (Frequency)",
+      "Ko'rgan odam reklamani o'rtacha necha marta ko'rgani."
+    ],
+    [
+      "GRP",
+      "Gross Rating Points — umumiy bosim: qamrov % × chastota. 100 dan oshishi mumkin."
+    ],
+    [
+      "CPM",
+      "Cost Per Mille — ming kontakt narxi: narx ÷ kontakt × 1000."
+    ],
+    [
+      "Kontakt",
+      "Auditoriya vakilining reklama bilan bir marta to'qnashuvi (bir ko'rish yoki eshitish)."
+    ],
+    [
+      "Selektivlik",
+      "Vositaning aynan kerakli auditoriyani ajratib yeta olish qobiliyati."
+    ],
+    [
+      "Xabar umri",
+      "Reklama xabarining \"yashash\" davomiyligi: TV roligi — soniyalar, gazeta — kun, jurnal — oy, bilbord — oylar."
+    ],
+    [
+      "Klatter",
+      "Reklama shovqini: reklama ko'pligidan alohida xabar e'tibordan chetda qolishi."
+    ],
+    [
+      "Jingl",
+      "Brendga bog'langan qisqa, esda qoladigan musiqiy kuy."
+    ],
+    [
+      "CTV",
+      "Connected TV — internetga ulangan televizor orqali targetingli reklama."
+    ],
+    [
+      "Targeting",
+      "Reklamani faqat kerakli auditoriyaga (yosh, joy, qiziqish bo'yicha) ko'rsatish."
+    ],
+    [
+      "Programmatik reklama",
+      "Reklama joylarini real vaqtdagi avtomatik auksion orqali sotib olish."
+    ],
+    [
+      "OOH",
+      "Out-of-Home — uydan tashqaridagi reklama: bilbord, sitilayt, bekatlar."
+    ],
+    [
+      "DOOH",
+      "Digital OOH — raqamli ekranlardagi tashqi reklama, kontent dinamik almashadi."
+    ],
+    [
+      "Sitilayt",
+      "Ichidan yoritiladigan kichik formatli ko'cha reklama qutisi, asosan piyodalar uchun."
+    ],
+    [
+      "Transit reklama",
+      "Transport vositalari va bekatlardagi reklama: metro, avtobus, vokzal, aeroport."
+    ],
+    [
+      "Ambient reklama",
+      "Kutilmagan joy va obyektlardan (zinapoya, lift, o'rindiq) ijodiy foydalanadigan reklama."
+    ],
+    [
+      "Riteyl-media",
+      "Savdo va bron platformalarining o'z ichidagi reklama."
+    ],
+    [
+      "Influenser",
+      "O'z auditoriyasiga ta'sir qiladigan bloger; uning tavsiyasi reklama vositasiga aylanadi."
+    ]
+  ],
+  "vosita": "cpm-grp"
 }

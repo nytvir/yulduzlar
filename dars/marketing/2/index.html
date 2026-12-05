@@ -3,227 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>2-ma'ruza · Media reklama vositalari — video-dars</title>
-<meta name="description" content="Marketing kommunikatsiyasi, 2-ma'ruza: media reklama vositalari. Ovozli animatsion tushuntirish, nazorat savollari, test va kalkulyator.">
+<title>Marketing kommunikatsiyasi — video-dars</title>
+<meta name="description" content="Marketing kommunikatsiyasi: ovozli animatsion video-dars, nazorat savollariga javoblar, test va lug'at.">
 <meta name="theme-color" content="#0d1326">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Unbounded:wght@500;700&display=swap">
-<style>
-  :root{
-    --tun:#0d1326; --tun2:#172042; --chiziq:#ffffff1f; --oq:#f4f6ff; --xira:#9aa3c7;
-    --a:#ff6b5b; --b:#2ec4b6; --c:#ffc857; --d:#8b7bff; --yashil:#3ddc97; --qizil:#ff5d73;
-    --fon:#f5f6fb; --karta:#fff; --matn:#1b2140; --matn2:#5b6386; --chiziq2:#e4e7f2;
-    --sh:"Manrope",system-ui,sans-serif; --sar:"Unbounded","Manrope",sans-serif;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{background:var(--fon);color:var(--matn);font:500 16px/1.6 var(--sh);-webkit-tap-highlight-color:transparent}
-  button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
-  [hidden]{display:none!important}
-  .joy{max-width:980px;margin:0 auto;padding:16px 14px 60px}
-
-  header.bosh{padding:6px 2px 14px}
-  header.bosh small{font-weight:800;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--matn2)}
-  header.bosh h1{font:700 clamp(1.25rem,4.2vw,1.8rem)/1.25 var(--sar);margin-top:4px}
-
-  /* ============ PLEYER ============ */
-  .pleyer{background:var(--tun);border-radius:22px;overflow:hidden;box-shadow:0 20px 50px -25px #0d132699;color:var(--oq)}
-  .sahna{position:relative;aspect-ratio:16/10;overflow:hidden;
-    background:radial-gradient(90% 80% at 80% 0%,#25306a 0%,transparent 60%),radial-gradient(70% 60% at 0% 100%,#2b1d4f 0%,transparent 60%),var(--tun)}
-  @media (max-width:640px){ .sahna{aspect-ratio:9/13} }
-  .sahna-nom{position:absolute;left:18px;top:14px;right:18px;z-index:3;display:flex;align-items:center;gap:10px;font-weight:800;font-size:.8rem;letter-spacing:.06em;color:var(--xira);text-transform:uppercase}
-  .sahna-nom b{color:var(--c)}
-  .vizual{position:absolute;inset:46px 18px 74px;display:flex;align-items:center;justify-content:center}
-  .subtitr{position:absolute;left:12px;right:12px;bottom:12px;z-index:3;text-align:center;min-height:48px;display:flex;align-items:flex-end;justify-content:center}
-  .subtitr span{display:inline;padding:5px 10px;border-radius:10px;background:#000000a8;font-weight:600;font-size:clamp(.82rem,2.4vw,1rem);line-height:1.45;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-  .boshlash{position:absolute;inset:0;z-index:5;display:grid;place-items:center;background:#0d1326cc;backdrop-filter:blur(3px)}
-  .boshlash button{display:flex;flex-direction:column;align-items:center;gap:12px;font-weight:800}
-  .boshlash i{width:86px;height:86px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:2rem;background:linear-gradient(135deg,var(--a),#ff9a5b);box-shadow:0 0 0 10px #ff6b5b33,0 14px 40px #ff6b5b66;padding-left:6px}
-  .boshlash span{font-size:.95rem;color:var(--oq)}
-  .boshlash small{color:var(--xira);font-weight:600}
-
-  .boshqaruv{display:flex;align-items:center;gap:8px;padding:10px 12px;border-top:1px solid var(--chiziq)}
-  .boshqaruv button{height:40px;min-width:40px;border-radius:12px;background:#ffffff12;display:grid;place-items:center;font-size:1rem}
-  .boshqaruv button:active{transform:scale(.96)}
-  #ijro{width:48px;background:var(--a)!important;color:#fff}
-  .yol{flex:1;display:flex;gap:3px;align-items:center;height:40px;cursor:pointer}
-  .yol i{flex:1;height:6px;border-radius:4px;background:#ffffff22;overflow:hidden;position:relative}
-  .yol i b{position:absolute;inset:0;width:0;background:var(--c);border-radius:4px}
-  .yol i.otgan b{width:100%}
-  #tezlik{font-weight:800;font-size:.8rem;padding:0 8px}
-  .bolimlar{display:flex;gap:6px;overflow-x:auto;padding:0 12px 12px;scrollbar-width:none}
-  .bolimlar::-webkit-scrollbar{display:none}
-  .bolimlar button{flex:none;padding:7px 11px;border-radius:999px;background:#ffffff10;font-size:.78rem;font-weight:700;color:var(--xira);white-space:nowrap}
-  .bolimlar button.faol{background:var(--c);color:#1b1400}
-
-  /* ============ VIZUALLAR ============ */
-  .q{opacity:0;transform:translateY(14px) scale(.98);transition:opacity .6s ease,transform .6s cubic-bezier(.2,1.2,.4,1)}
-  .q.kor{opacity:1;transform:none}
-  .moslash{width:100%;transform-origin:center center;display:flex;flex-direction:column;align-items:center}
-  .v-wrap{width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
-
-  .muqova{text-align:center}
-  .muqova small{font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--c);font-size:.8rem}
-  .muqova h2{font:700 clamp(1.5rem,5.4vw,3rem)/1.1 var(--sar);margin:10px 0 6px;background:linear-gradient(90deg,#fff,#ffd9b0);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-  .muqova p{color:var(--xira);font-weight:700;font-size:clamp(.9rem,2.6vw,1.15rem)}
-  .chiplar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
-  .chip{padding:8px 14px;border-radius:999px;background:#ffffff14;border:1px solid var(--chiziq);font-weight:700;font-size:.9rem}
-
-  .yolv{position:relative;width:min(100%,520px);aspect-ratio:1.3}
-  @media (max-width:640px){ .yolv{aspect-ratio:.95} }
-  .yolv .markaz{position:absolute;left:50%;top:44%;translate:-50% -50%;text-align:center;z-index:2}
-  .yolv .markaz div{font-size:clamp(2.4rem,9vw,3.6rem);filter:drop-shadow(0 8px 20px #ffc85755)}
-  .yolv .markaz b{display:block;font-size:.85rem;color:var(--c)}
-  .yolv .kanal{position:absolute;translate:-50% -50%;text-align:center;width:74px}
-  .yolv .kanal div{width:52px;height:52px;margin:0 auto 4px;border-radius:16px;display:grid;place-items:center;font-size:1.5rem;background:#ffffff12;border:1px solid var(--chiziq)}
-  .yolv .kanal span{font-size:.75rem;font-weight:700;color:var(--xira)}
-  .yolv svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-  .yolv svg line{stroke:#ffc85766;stroke-width:1.5;stroke-dasharray:4 5;animation:oqim 1s linear infinite}
-  @keyframes oqim{to{stroke-dashoffset:-18}}
-  .teglar{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
-  .teg{padding:6px 12px;border-radius:10px;font-size:.82rem;font-weight:700;background:#2ec4b622;color:#9ff0e7;border:1px solid #2ec4b655}
-  .teg:nth-child(2){background:#ff6b5b22;color:#ffc1b9;border-color:#ff6b5b55}
-  .yakun-badge{padding:10px 16px;border-radius:14px;background:var(--c);color:#241800;font-weight:800}
-
-  .kartalar{display:grid;gap:12px;width:100%}
-  .karta{padding:16px;border-radius:18px;background:#ffffff10;border:1px solid var(--chiziq);display:flex;gap:12px;align-items:flex-start}
-  .karta .ik{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:1.4rem;background:linear-gradient(135deg,#ffffff1a,#ffffff08)}
-  .karta b{display:block;font-size:1rem}
-  .karta span{display:block;color:var(--xira);font-size:.88rem;font-weight:600;line-height:1.35}
-  .kartalar.ixcham .karta{padding:10px;flex-direction:column;align-items:center;text-align:center;gap:6px}
-  .kartalar.ixcham .karta .ik{width:40px;height:40px;font-size:1.2rem}
-  .kartalar.ixcham .karta b{font-size:.86rem;line-height:1.2}
-  .kartalar.ixcham .karta span{font-size:.74rem}
-  .karta.urgu{background:#ffc85726;border-color:#ffc85788}
-  @media (max-width:640px){ .kartalar.ixcham .karta span{display:none} }
-
-  .olomon{display:grid;grid-template-columns:repeat(10,1fr);gap:clamp(3px,.8vw,7px);width:min(100%,340px)}
-  @media (max-width:640px){ .olomon{width:min(100%,250px)} }
-  .olomon i{aspect-ratio:1;border-radius:50%;background:#ffffff1f;position:relative;transition:background .5s,box-shadow .5s,transform .5s;display:grid;place-items:center;font-style:normal;font-size:.62rem;font-weight:800;color:#1b1400}
-  .olomon i.korgan{background:var(--c);box-shadow:0 0 12px #ffc85788}
-  .olomon i.urgu{transform:scale(1.35);background:var(--a);box-shadow:0 0 0 4px #ff6b5b55}
-  .olomon i em{font-style:normal;opacity:0;transition:opacity .4s}
-  .olomon.sonlar i em{opacity:1}
-  .yozuvlar{display:flex;flex-direction:column;align-items:center;gap:8px}
-  .yozuv{padding:8px 14px;border-radius:12px;background:#ffffff14;font-weight:800;font-size:clamp(.9rem,2.6vw,1.1rem)}
-  .shkala{width:min(100%,420px)}
-  .shkala .chiziq{height:12px;border-radius:8px;background:linear-gradient(90deg,#ff5d73,#ffc857 35%,#3ddc97 50%,#ffc857 65%,#ff5d73)}
-  .shkala .izoh{display:flex;justify-content:space-between;font-size:.72rem;font-weight:700;color:var(--xira);margin-top:4px}
-
-  .formula{font:700 clamp(1.1rem,4vw,2rem)/1.2 var(--sar);text-align:center;padding:14px 20px;border-radius:18px;background:#ffffff10;border:1px solid var(--chiziq)}
-  .fqator{font-weight:800;font-size:clamp(.95rem,3vw,1.3rem);padding:8px 16px;border-radius:12px;text-align:center}
-  .fqator.asosiy{background:var(--c);color:#241800;font-size:clamp(1.05rem,3.6vw,1.6rem)}
-  .fqator.ogoh{background:#ff6b5b26;color:#ffc1b9}
-
-  .savol-v{width:min(100%,560px)}
-  .savol-v h3{font-size:clamp(1rem,3.2vw,1.35rem);line-height:1.35;margin-bottom:12px;text-align:center}
-  .vars{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-  .var{padding:12px;border-radius:14px;background:#ffffff12;border:2px solid transparent;font-weight:800;text-align:center;transition:.5s}
-  .var.togri{background:#3ddc9733;border-color:var(--yashil)}
-  .var.xira{opacity:.35}
-  .savol-v .izoh{margin-top:10px;text-align:center;font-weight:800;color:var(--yashil)}
-
-  .raqamlar{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}
-  .raqam{padding:14px;border-radius:18px;background:#ffffff10;border:1px solid var(--chiziq)}
-  .raqam b{display:block;font:700 clamp(1.6rem,6vw,2.6rem)/1 var(--sar);color:var(--c)}
-  .raqam:nth-child(2) b{color:var(--b)} .raqam:nth-child(3) b{color:var(--a)} .raqam:nth-child(4) b{color:#b9b0ff}
-  .raqam span{display:block;margin-top:6px;color:var(--xira);font-weight:600;font-size:.82rem;line-height:1.3}
-  .manba{font-size:.68rem;color:#7d86ad;text-align:center;margin-top:4px}
-
-  .ikki{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}
-  .ustun{padding:14px;border-radius:18px;background:#ffffff10;border:1px solid var(--chiziq)}
-  .ustun h4{font-size:1rem;margin-bottom:8px}
-  .ustun p{font-size:.86rem;font-weight:700;padding:6px 8px;border-radius:10px;margin-bottom:6px;line-height:1.3}
-  .ustun p.ha{background:#3ddc9718} .ustun p.yoq{background:#ff5d7322}
-  .ustun p::before{margin-right:6px} .ustun p.ha::before{content:"✓";color:var(--yashil)} .ustun p.yoq::before{content:"✕";color:var(--qizil)}
-
-  .grafik{display:flex;gap:14px;width:100%;align-items:stretch}
-  .ustunlar{flex:1.4;display:flex;align-items:flex-end;gap:10px;height:clamp(150px,34vh,240px);padding-bottom:22px;border-bottom:1px solid var(--chiziq);position:relative}
-  .ust{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;position:relative}
-  .ust i{width:100%;max-width:56px;height:0;border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,var(--b),#1a8f85);transition:height 1.2s cubic-bezier(.2,1,.3,1)}
-  .ust.kor i{height:var(--h)}
-  .ust b{font-size:.85rem;margin-bottom:4px;opacity:0;transition:opacity .6s .6s}
-  .ust.kor b{opacity:1}
-  .ust span{position:absolute;bottom:-22px;font-size:.68rem;color:var(--xira);font-weight:700;white-space:nowrap}
-  .yon{flex:1;display:flex;flex-direction:column;gap:8px;justify-content:center}
-  .yon p{padding:8px 10px;border-radius:12px;background:#ffffff10;font-weight:700;font-size:.82rem;line-height:1.3}
-  @media (max-width:640px){ .grafik{flex-direction:column} .ustunlar{flex:none;height:26vh} }
-
-  .jadval{width:100%;border-collapse:separate;border-spacing:0 6px}
-  .jadval th{text-align:left;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--xira);padding:0 10px}
-  .jadval td{padding:9px 10px;background:#ffffff10;font-weight:700;font-size:clamp(.78rem,2.3vw,.92rem);line-height:1.3}
-  .jadval td:first-child{border-radius:12px 0 0 12px;white-space:nowrap} .jadval td:last-child{border-radius:0 12px 12px 0;color:#cfd5f2}
-  .jadval tr.q{transform:translateX(-12px)} .jadval tr.q.kor{transform:none}
-
-  .bilbord-v{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;width:100%;align-items:center}
-  @media (max-width:640px){ .bilbord-v{grid-template-columns:1fr} }
-  .bilbord{position:relative;aspect-ratio:2.2;border-radius:10px;background:linear-gradient(135deg,#1e6f8f,#0c3550);border:6px solid #2a3157;display:grid;place-items:center;text-align:center;padding:10px;box-shadow:0 18px 30px -12px #000}
-  .bilbord b{font:700 clamp(.95rem,3.4vw,1.5rem)/1.2 var(--sar)}
-  .bilbord::after{content:"";position:absolute;left:46%;bottom:-40px;width:8%;height:34px;background:#2a3157}
-  .taymer{position:absolute;top:-12px;right:-12px;width:44px;height:44px;border-radius:50%;background:var(--a);display:grid;place-items:center;font-weight:800;box-shadow:0 6px 16px #ff6b5b77}
-  .qoidalar{display:flex;flex-direction:column;gap:8px}
-  .qoida{display:flex;gap:10px;align-items:center;padding:9px 10px;border-radius:12px;background:#ffffff10;font-weight:700;font-size:.86rem;line-height:1.3}
-  .qoida i{font-style:normal;font-size:1.2rem}
-
-  .keys-v{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%}
-  @media (max-width:640px){ .keys-v{grid-template-columns:1fr;gap:8px} }
-  .panel{padding:14px;border-radius:18px;background:#ffffff10;border:1px solid var(--chiziq)}
-  .panel h4{font-size:.72rem;letter-spacing:.14em;color:var(--c);margin-bottom:8px}
-  .panel p{font-weight:700;font-size:.86rem;margin-bottom:6px;line-height:1.35}
-  .panel .sv{font-size:1rem;color:#fff;padding:8px 10px;border-radius:12px;background:#ff6b5b33;margin-bottom:8px}
-
-  .royxat{display:flex;flex-direction:column;gap:9px;width:100%}
-  .royxat p{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border-radius:14px;background:#ffffff10;font-weight:700;font-size:clamp(.8rem,2.4vw,.95rem);line-height:1.4}
-  .royxat p b{flex:none;width:28px;height:28px;border-radius:9px;background:var(--c);color:#241800;display:grid;place-items:center}
-
-  /* ============ PASTKI BO'LIMLAR ============ */
-  section.b{margin-top:22px;background:var(--karta);border-radius:20px;padding:18px 16px;box-shadow:0 1px 0 var(--chiziq2)}
-  section.b h2{font:700 1.15rem/1.3 var(--sar);margin-bottom:12px}
-  section.b h2 small{display:block;font:700 .75rem var(--sh);color:var(--matn2);letter-spacing:.06em;margin-top:2px}
-  details{border:1px solid var(--chiziq2);border-radius:14px;margin-bottom:8px;overflow:hidden}
-  summary{cursor:pointer;padding:12px 14px;font-weight:800;list-style:none;display:flex;gap:10px}
-  summary::-webkit-details-marker{display:none}
-  summary::before{content:"+";flex:none;width:22px;height:22px;border-radius:7px;background:var(--fon);display:grid;place-items:center;font-weight:800}
-  details[open] summary::before{content:"−"}
-  details .ich{padding:0 14px 14px 46px;color:#2d3456}
-  details .ich p{margin-bottom:8px}
-  details .ich ul{margin:0 0 8px 18px}
-  .formula-q{display:inline-block;padding:2px 8px;border-radius:8px;background:#fff3d6;font-weight:800}
-
-  .tsavol{padding:14px;border:1px solid var(--chiziq2);border-radius:16px;margin-bottom:10px}
-  .tsavol h3{font-size:1rem;margin-bottom:10px}
-  .tsavol h3 span{color:var(--matn2);margin-right:6px}
-  .tv{display:grid;gap:7px}
-  .tv button{text-align:left;padding:10px 12px;border-radius:12px;border:2px solid var(--chiziq2);font-weight:700;background:#fff}
-  .tv button.togri{border-color:var(--yashil);background:#e6faf1}
-  .tv button.xato{border-color:var(--qizil);background:#ffe9ec}
-  .tizoh{margin-top:8px;font-size:.9rem;padding:8px 10px;border-radius:10px;background:var(--fon)}
-  .natija{position:sticky;bottom:10px;margin-top:10px;padding:10px 14px;border-radius:14px;background:var(--tun);color:#fff;font-weight:800;text-align:center}
-
-  .kalk{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  @media (max-width:640px){ .kalk{grid-template-columns:1fr} }
-  .kalk div{padding:14px;border-radius:16px;background:var(--fon)}
-  .kalk h3{font-size:.95rem;margin-bottom:8px}
-  .kalk label{display:block;font-size:.8rem;font-weight:800;color:var(--matn2);margin-top:8px}
-  .kalk input{width:100%;padding:10px 12px;border-radius:12px;border:2px solid var(--chiziq2);font:700 1rem var(--sh);margin-top:4px}
-  .kalk output{display:block;margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--tun);color:var(--c);font-weight:800}
-  .kalk small{display:block;margin-top:6px;color:var(--matn2);font-size:.8rem}
-
-  .lugat{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-  @media (max-width:640px){ .lugat{grid-template-columns:1fr} }
-  .lugat div{padding:10px 12px;border-radius:12px;background:var(--fon);font-size:.9rem;line-height:1.45}
-  .lugat b{display:block}
-  footer{margin-top:22px;text-align:center;font-size:.78rem;color:var(--matn2)}
-
-  @media (prefers-reduced-motion:reduce){ .q,.ust i,.olomon i{transition:none} .yolv svg line{animation:none} }
-</style>
+<link rel="stylesheet" href="../pleyer.css?v=3">
 </head>
 <body>
 <main class="joy">
   <header class="bosh">
     <small id="fan">Marketing kommunikatsiyasi · 3-kurs</small>
-    <h1 id="sarlavha">2-ma'ruza: Media reklama vositalari</h1>
+    <h1 id="sarlavha">Video-dars</h1>
+    <nav class="maruzalar" id="maruzalar" aria-label="Ma'ruzalar"></nav>
   </header>
 
   <div class="pleyer">
@@ -232,7 +25,7 @@
       <div class="vizual" id="vizual"></div>
       <div class="subtitr" aria-live="polite"><span id="subtitr"></span></div>
       <div class="boshlash" id="boshlash">
-        <button type="button" id="boshlaTugma"><i>▶</i><span>Video-darsni boshlash</span><small id="davomiylik">~10 daqiqa · ovozli</small></button>
+        <button type="button" id="boshlaTugma"><i>▶</i><span>Video-darsni boshlash</span><small id="davomiylik">ovozli</small></button>
       </div>
     </div>
     <div class="boshqaruv">
@@ -246,48 +39,19 @@
   </div>
 
   <section class="b" id="savollar">
-    <h2>📝 Nazorat savollariga namunaviy javoblar<small>Oraliqda shu savollar so'raladi — javobni o'z so'zingiz bilan ayta olishingiz kerak</small></h2>
-    <details><summary>1. Media-reja nima va u qanday ko'rsatkichlarga asoslanadi?</summary><div class="ich">
-      <p><b>Media-reja</b> — reklama xabarini qaysi vositalarda, qachon, qancha muddat va qancha byudjet bilan joylashtirishning oldindan tuzilgan rejasi.</p>
-      <p>U quyidagi ko'rsatkichlarga asoslanadi:</p>
-      <ul><li><b>Qamrov (reach)</b> — necha foiz auditoriya kamida bir marta ko'rdi;</li><li><b>Chastota (frequency)</b> — o'rtacha necha marta ko'rdi;</li><li><b>GRP</b> — umumiy bosim (qamrov % × chastota);</li><li><b>CPM</b> — ming kontakt narxi;</li><li><b>Selektivlik</b> — vosita aynan kerakli auditoriyaga yeta oladimi;</li><li><b>Xabar umri</b> — xabar qancha vaqt "yashaydi" (TV — soniyalar, jurnal — oylar).</li></ul>
-      <p>Misol: yangi tur paketi uchun avval qamrov muhim (ko'p odam bilishi kerak), keyin chastota (esda qolishi kerak).</p></div></details>
-    <details><summary>2. Qamrov, chastota va GRP o'rtasidagi bog'liqlikni misolda tushuntiring</summary><div class="ich">
-      <p>Formula: <span class="formula-q">GRP = Qamrov % × Chastota</span></p>
-      <p>Misol: auditoriyaning 40% reklamani ko'rdi, har biri o'rtacha 3 marta → GRP = 40 × 3 = <b>120</b>.</p>
-      <p>Xuddi shu 120 GRP ni 60% × 2 bilan ham olish mumkin. Birinchisi — kam odamga ko'p marta (esda qoldirish), ikkinchisi — ko'p odamga kamroq (tanishtirish). Shuning uchun GRP yolg'iz emas, qamrov va chastota bilan birga tahlil qilinadi. GRP 100 dan oshishi mumkin, chunki u ko'rishlar bosimini o'lchaydi, odamlar sonini emas.</p></div></details>
-    <details><summary>3. CPM qanday hisoblanadi va u nima uchun kerak?</summary><div class="ich">
-      <p>Formula: <span class="formula-q">CPM = Narx ÷ Kontaktlar soni × 1000</span></p>
-      <p>Misol: 12 000 000 so'm ÷ 800 000 kontakt × 1000 = <b>15 000 so'm</b> — har ming ko'rish 15 ming so'mga tushdi.</p>
-      <p>Nima uchun kerak: turli vositalar narxi har xil (TV, Instagram, bilbord), CPM ularni bitta o'lchovda solishtirish imkonini beradi. Lekin eng past CPM har doim eng yaxshi degani emas — auditoriya sifati va selektivlikni ham hisobga olish kerak.</p></div></details>
-    <details><summary>4. Televizion reklamaning afzalliklari va kamchiliklari. CTV nima?</summary><div class="ich">
-      <p><b>Afzalliklari:</b> tasvir, ovoz va harakat bir vaqtda — kuchli emotsiya; eng keng qamrov (O'zbekistonda oylik 87%); obro' va ishonch.</p>
-      <p><b>Kamchiliklari:</b> yuqori narx; klatter (reklama ko'pligidan xabar yo'qolib qoladi); an'anaviy TV'da aniq targeting yo'q; xabar umri qisqa.</p>
-      <p><b>CTV (Connected TV)</b> — internetga ulangan televizor (Smart TV) orqali ko'rsatiladigan reklama. U televizorning katta ekran kuchini raqamli targeting va natijani o'lchash bilan birlashtiradi.</p></div></details>
-    <details><summary>5. Radio reklamani samarali qilish uchun qanday tavsiyalar mavjud?</summary><div class="ich">
-      <ul><li>Xabar oddiy va bitta g'oyaga qaratilgan bo'lsin — radio faqat ovoz;</li><li>Esda qoladigan <b>jingl</b> va brend nomini bir necha marta aytish;</li><li><b>Takror</b> (chastota) — radio tez unutiladi, shuning uchun ko'p marta efirga chiqish;</li><li>Tinglovchi ko'p bo'lgan vaqtni tanlash (masalan, ertalab va kechqurun yo'lda);</li><li>Tovush effektlari bilan "tasvir chizish" va aniq chaqiriq: qo'ng'iroq qiling, saytga kiring.</li></ul></div></details>
-    <details><summary>6. Raqamli reklamaning asosiy turlarini turizm misolida tavsiflang</summary><div class="ich">
-      <ul><li><b>Qidiruv reklama</b> — "Samarqandga tur" so'roviga e'lon: odam allaqachon qiziqqan;</li><li><b>Video</b> — YouTube'da 15 soniyalik destinatsiya roligi;</li><li><b>Ijtimoiy tarmoqlar</b> — Instagram Reels, TikTok, Telegram Ads;</li><li><b>Influenser</b> — xorijiy travel-blogerlarni safarga taklif qilish;</li><li><b>Riteyl-media</b> — bron platformalari ichidagi reklama, xarid arafasidagi odamga;</li><li><b>Programmatik</b> — reklama joyi real vaqt auksionida avtomatik sotib olinadi.</li></ul></div></details>
+    <h2>📝 Nazorat savollariga namunaviy javoblar<small>Javobni o'z so'zingiz bilan ayta olishingiz kerak</small></h2>
+    <div id="savollarRoyxat"></div>
   </section>
 
   <section class="b" id="test">
     <h2>✅ Test: o'zingizni tekshiring<small>Javobni bosing — darrov izoh chiqadi</small></h2>
     <div id="testlar"></div>
-    <div class="natija" id="testNatija">0 / 10</div>
+    <div class="natija" id="testNatija">0 / 0</div>
   </section>
 
-  <section class="b" id="kalkulyator">
-    <h2>🧮 Kalkulyator<small>Oraliqdagi masalalarni shu bilan tekshiring</small></h2>
-    <div class="kalk">
-      <div><h3>CPM — ming kontakt narxi</h3>
-        <label>Reklama narxi (so'm)<input id="kNarx" type="number" inputmode="numeric" value="12000000"></label>
-        <label>Kontaktlar soni<input id="kKontakt" type="number" inputmode="numeric" value="800000"></label>
-        <output id="kCPM"></output><small>CPM = Narx ÷ Kontakt × 1000</small></div>
-      <div><h3>GRP — umumiy bosim</h3>
-        <label>Qamrov (%)<input id="kQamrov" type="number" inputmode="decimal" value="40"></label>
-        <label>O'rtacha chastota<input id="kChastota" type="number" inputmode="decimal" value="3"></label>
-        <output id="kGRP"></output><small>GRP = Qamrov % × Chastota</small></div>
-    </div>
+  <section class="b" id="vosita">
+    <h2 id="vositaNom"></h2>
+    <div id="vositaIch"></div>
   </section>
 
   <section class="b" id="lugat">
@@ -295,263 +59,8 @@
     <div class="lugat" id="lugatlar"></div>
   </section>
 
-  <footer>Ma'ruza manbasi: «Marketing kommunikatsiyasi» fani, 2-ma'ruza taqdimoti. Statistika — taqdimotdagi manbalar bo'yicha.</footer>
+  <footer>Manba: «Marketing kommunikatsiyasi» fani ma'ruza taqdimotlari. Statistika — taqdimotdagi manbalar bo'yicha.</footer>
 </main>
-
-<script>
-"use strict";
-const $ = id => document.getElementById(id);
-const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
-// Ovoz uchun yozilgan talaffuzni ekranda asl atamaga qaytarish
-const EKRAN = [[/Si-Pi-Em/g,"CPM"],[/Ji-Ar-Pi/g,"GRP"],[/Si-Ti-Vi/g,"CTV"],[/Di-O-O-Eych/g,"DOOH"],[/inglizcha rich/g,"inglizcha reach"],[/inglizcha frikvensi/g,"inglizcha frequency"]];
-const ekranga = s => EKRAN.reduce((a, [r, t]) => a.replace(r, t), s);
-
-/* ================= Vizual chizuvchilar ================= */
-const q = (n, ichki, sinf = "", teg = "div", qoshimcha = "") => `<${teg} class="q ${sinf}" data-q="${n || 0}" ${qoshimcha}>${ichki}</${teg}>`;
-const CHIZ = {
-  muqova: v => `<div class="v-wrap muqova">
-      ${q(0, esc(v.kichik), "", "small")}${q(1, esc(v.katta), "", "h2")}${q(1, esc(v.ost), "", "p")}
-      <div class="chiplar">${v.chiplar.map(c => q(c.q, esc(c.t), "chip", "span")).join("")}</div></div>`,
-  yol: v => {
-    const n = v.kanallar.length, joylar = v.kanallar.map((k, i) => {
-      const a = -Math.PI / 2 + i * 2 * Math.PI / n; return { x: 50 + Math.cos(a) * 40, y: 44 + Math.sin(a) * 36 };
-    });
-    return `<div class="v-wrap"><div class="yolv">
-      <svg viewBox="0 0 100 100" preserveAspectRatio="none">${joylar.map((p, i) => `<line class="q" data-q="${v.kanallar[i].q}" x1="50" y1="44" x2="${p.x}" y2="${p.y}" vector-effect="non-scaling-stroke"/>`).join("")}</svg>
-      <div class="markaz">${q(0, `<div>${v.markaz}</div><b>${esc(v.markazNom)}</b>`)}</div>
-      ${v.kanallar.map((k, i) => q(k.q, `<div>${k.i}</div><span>${esc(k.t)}</span>`, "kanal", "div", `style="left:${joylar[i].x}%;top:${joylar[i].y}%"`)).join("")}
-    </div><div class="teglar">${v.teglar.map(t => q(t.q, esc(t.t), "teg", "span")).join("")}</div>${q(v.yakun.q, esc(v.yakun.t), "yakun-badge")}</div>`;
-  },
-  kartalar: v => `<div class="kartalar ${v.ixcham ? "ixcham" : ""}" style="grid-template-columns:repeat(${Math.min(v.ustun, innerWidth < 640 ? (v.ixcham ? 2 : 1) : v.ustun)},1fr)">
-      ${v.kartalar.map(k => q(k.q, `<div class="ik">${k.i}</div><div><b>${esc(k.nom)}</b><span>${esc(k.izoh)}</span></div>`, `karta ${k.urgu ? "urgu" : ""}`)).join("")}</div>`,
-  olomon: v => {
-    let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
-    const tartib = [...Array(v.jami).keys()].sort(() => r() - .5), korganlar = new Set(tartib.slice(0, v.korgan));
-    const sonlar = [1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,4,4,4,4,4,4,4,4,4,4,5,5,5,5,5,5,5,5,5,5];
-    let k = 0;
-    const nuqtalar = [...Array(v.jami).keys()].map(i => {
-      const kor = korganlar.has(i), son = kor ? sonlar[k++] : "";
-      return `<i data-korgan="${kor ? 1 : 0}" ${kor && k === 1 ? "data-birinchi" : ""}><em>${son}</em></i>`;
-    }).join("");
-    return `<div class="v-wrap"><div class="olomon" data-rejim="${v.rejim}">${nuqtalar}</div>
-      <div class="yozuvlar">${v.yozuvlar.map(y => q(y.q, esc(y.t), "yozuv")).join("")}</div>
-      ${v.shkala ? q(v.shkala.q, `<div class="chiziq"></div><div class="izoh"><span>${esc(v.shkala.chap)}</span><span>${esc(v.shkala.orta)}</span><span>${esc(v.shkala.ong)}</span></div>`, "shkala") : ""}</div>`;
-  },
-  formula: v => `<div class="v-wrap">${q(1, esc(v.formula), "formula")}${v.qatorlar.map(r => q(r.q, esc(r.t), `fqator ${r.asosiy ? "asosiy" : ""} ${r.ogoh ? "ogoh" : ""}`)).join("")}</div>`,
-  savol: v => `<div class="v-wrap"><div class="savol-v">${q(1, esc(v.savol), "", "h3")}
-      <div class="vars" data-togri="${v.togri}" data-ochish="${v.ochish}">${v.variantlar.map(t => q(1, esc(t), "var")).join("")}</div>
-      ${q(v.ochish, esc(v.izoh), "izoh")}</div></div>`,
-  raqamlar: v => `<div class="v-wrap"><div class="raqamlar">${v.raqamlar.map(r => q(r.q,
-      `<b ${r.son !== undefined ? `data-son="${r.son}" data-ort="${esc(r.ort)}"` : ""}>${r.son !== undefined ? "0" + esc(r.ort) : esc(r.matnSon)}</b><span>${esc(r.izoh)}</span>`, "raqam")).join("")}</div>
-      <p class="manba">${esc(v.manba)}</p></div>`,
-  ikki_ustun: v => {
-    const ust = u => `<div class="ustun"><h4>${u.i} ${esc(u.nom)}</h4>${u.qatorlar.map(r => q(r.q, esc(r.t), r.ijobiy ? "ha" : "yoq", "p")).join("")}</div>`;
-    return `<div class="ikki">${ust(v.chap)}${ust(v.ong)}</div>`;
-  },
-  grafik: v => {
-    const max = Math.max(...v.ustunlar.map(u => u.son));
-    return `<div class="v-wrap"><div class="grafik"><div class="ustunlar">${v.ustunlar.map(u =>
-      `<div class="ust" data-q="${u.q}" style="--h:${(u.son / max * 88).toFixed(1)}%"><b>${String(u.son).replace(".", ",")}</b><i></i><span>${esc(u.nom)}</span></div>`).join("")}</div>
-      <div class="yon">${v.yon.map(y => q(y.q, esc(y.t), "", "p")).join("")}</div></div><p class="manba">${esc(v.manba)}</p></div>`;
-  },
-  jadval: v => `<table class="jadval"><thead><tr>${v.ustunlar.map(u => `<th>${esc(u)}</th>`).join("")}</tr></thead><tbody>
-      ${v.qatorlar.map(r => `<tr class="q" data-q="${r.q}"><td>${esc(r.a)}</td><td>${esc(r.b)}</td></tr>`).join("")}</tbody></table>`,
-  bilbord: v => `<div class="bilbord-v"><div class="bilbord"><b>${esc(v.matn)}</b><div class="taymer" data-taymer>3</div></div>
-      <div class="qoidalar">${v.qoidalar.map(r => q(r.q, `<i>${r.i}</i><span>${esc(r.t)}</span>`, "qoida")).join("")}</div></div>`,
-  keys: v => `<div class="keys-v"><div class="panel"><h4>VAZIYAT</h4>${v.vaziyat.map(r => q(r.q, "• " + esc(r.t), "", "p")).join("")}</div>
-      <div class="panel">${q(v.savol.q, "❓ " + esc(v.savol.t), "sv", "p")}${v.javoblar.map(r => q(r.q, esc(r.t), "", "p")).join("")}</div></div>`,
-  royxat: v => `<div class="royxat">${v.qatorlar.map((r, i) => q(r.q, `<b>${i + 1}</b><span>${esc(r.t)}</span>`, "", "p")).join("")}</div>`,
-  yakun: v => `<div class="v-wrap"><div class="royxat" style="max-width:520px">${v.qatorlar.map((r, i) => q(r.q, `<span>${esc(r.t)}</span>`, "", "p")).join("")}</div>${q(1, esc(v.ost), "yakun-badge")}</div>`
-};
-
-/* ================= Holat ================= */
-let DARS, VAQT, joriy = 0, korsatilgan = 0, tezlik = 1, ijroda = false;
-const TEZLIKLAR = [1, 1.25, 1.5, .85];
-const audio = new Audio();
-audio.preload = "auto";
-
-function sahnaniChiz(i, avto){
-  joriy = i;
-  const s = DARS.sahnalar[i];
-  $("raqam").textContent = String(i + 1).padStart(2, "0");
-  $("snom").textContent = s.sarlavha;
-  $("vizual").innerHTML = `<div class="moslash">${CHIZ[s.vizual.tur](s.vizual)}</div>`;
-  moslash();
-  $("subtitr").textContent = "";
-  korsatilgan = -1;
-  belgilarniYangila(0);
-  document.querySelectorAll(".bolimlar button").forEach((b, k) => b.classList.toggle("faol", k === i));
-  document.querySelector(".bolimlar button.faol")?.scrollIntoView({ block:"nearest", inline:"center", behavior:"smooth" });
-  yolniYangila();
-  audio.src = `ovoz/${s.id}.mp3`;
-  audio.playbackRate = tezlik;
-  if(avto) audio.play().catch(()=>{});
-}
-
-/* Sahna mazmuni vizual maydonga sig'masa, butunligicha kichraytiriladi (yashirin qismlar ham hisobga olinadi) */
-function moslash(){
-  const quti = $("vizual"), ich = quti.firstElementChild; if(!ich) return;
-  ich.style.transform = "none";
-  const k = Math.min(1, quti.clientHeight / ich.scrollHeight, quti.clientWidth / ich.scrollWidth);
-  ich.style.transform = k < 1 ? `scale(${k.toFixed(3)})` : "none";
-}
-addEventListener("resize", () => { if(DARS){ const s = DARS.sahnalar[joriy]; if(s.vizual.tur === "kartalar"){ $("vizual").innerHTML = `<div class="moslash">${CHIZ.kartalar(s.vizual)}</div>`; korsatilgan = -1; belgilarniYangila(audio.currentTime); } moslash(); } });
-function belgiVaqti(n){ const v = VAQT[DARS.sahnalar[joriy].id]; return n === 0 ? 0 : (v.belgilar[n] ?? 0); }
-
-function belgilarniYangila(t){
-  const v = VAQT[DARS.sahnalar[joriy].id];
-  let eng = 0;
-  for(const [n, vt] of Object.entries(v.belgilar)) if(t >= vt) eng = Math.max(eng, +n);
-  if(eng === korsatilgan) return;
-  korsatilgan = eng;
-  document.querySelectorAll("#vizual [data-q]").forEach(el => {
-    const kor = +el.dataset.q <= eng;
-    el.classList.toggle("kor", kor);
-    if(kor && el.querySelector("[data-son]")) sanash(el.querySelector("[data-son]"));
-  });
-  // olomon
-  const ol = document.querySelector(".olomon");
-  if(ol){
-    const rejim = ol.dataset.rejim;
-    ol.querySelectorAll("i").forEach(nq => nq.classList.toggle("korgan", nq.dataset.korgan === "1" && (rejim === "chastota" || eng >= 1)));
-    ol.classList.toggle("sonlar", rejim === "chastota" && eng >= 1);
-    const bir = ol.querySelector("[data-birinchi]"); if(bir) bir.classList.toggle("urgu", rejim === "qamrov" && eng >= 3);
-  }
-  // savol
-  const vars = document.querySelector(".vars");
-  if(vars){
-    const och = eng >= +vars.dataset.ochish;
-    [...vars.children].forEach((b, k) => { b.classList.toggle("togri", och && k === +vars.dataset.togri); b.classList.toggle("xira", och && k !== +vars.dataset.togri); });
-  }
-}
-
-function sanash(el){
-  if(el.dataset.sanaldi) return; el.dataset.sanaldi = 1;
-  const oxir = +el.dataset.son, ort = el.dataset.ort, bosh = performance.now();
-  (function f(t){ const k = Math.min(1, (t - bosh) / 1200); el.textContent = Math.round(oxir * (1 - Math.pow(1 - k, 3))) + ort; if(k < 1) requestAnimationFrame(f); })(bosh);
-}
-
-function subtitrniYangila(t){
-  const g = VAQT[DARS.sahnalar[joriy].id].gaplar;
-  let joriyGap = "";
-  for(const [vt, matn] of g) if(t >= vt) joriyGap = matn;
-  const e = ekranga(joriyGap);
-  if($("subtitr").textContent !== e) $("subtitr").textContent = e;
-}
-
-function yolniYangila(){
-  const v = VAQT[DARS.sahnalar[joriy].id];
-  document.querySelectorAll("#yol i").forEach((el, k) => {
-    el.classList.toggle("otgan", k < joriy);
-    el.querySelector("b").style.width = k === joriy ? Math.min(100, audio.currentTime / v.davom * 100) + "%" : "";
-  });
-}
-
-audio.addEventListener("timeupdate", () => { belgilarniYangila(audio.currentTime); subtitrniYangila(audio.currentTime); yolniYangila(); });
-audio.addEventListener("play", () => { ijroda = true; $("ijro").textContent = "❚❚"; });
-audio.addEventListener("pause", () => { ijroda = false; $("ijro").textContent = "▶"; });
-audio.addEventListener("ended", () => { if(joriy < DARS.sahnalar.length - 1) setTimeout(() => sahnaniChiz(joriy + 1, true), 700); else { ijroda = false; $("ijro").textContent = "↺"; } });
-// bilbord taymeri
-setInterval(() => { const t = document.querySelector("[data-taymer]"); if(t) t.textContent = t.textContent === "1" ? "3" : String(+t.textContent - 1); }, 1000);
-
-$("boshlaTugma").addEventListener("click", () => { $("boshlash").hidden = true; audio.play().catch(()=>{}); });
-$("ijro").addEventListener("click", () => {
-  $("boshlash").hidden = true;
-  if(audio.ended && joriy === DARS.sahnalar.length - 1){ sahnaniChiz(0, true); return; }
-  audio.paused ? audio.play().catch(()=>{}) : audio.pause();
-});
-$("oldingi").addEventListener("click", () => sahnaniChiz(Math.max(0, joriy - 1), ijroda));
-$("keyingi").addEventListener("click", () => sahnaniChiz(Math.min(DARS.sahnalar.length - 1, joriy + 1), ijroda));
-$("tezlik").addEventListener("click", () => { tezlik = TEZLIKLAR[(TEZLIKLAR.indexOf(tezlik) + 1) % TEZLIKLAR.length]; audio.playbackRate = tezlik; $("tezlik").textContent = String(tezlik).replace(".", ",") + "×"; });
-document.addEventListener("keydown", e => {
-  if(e.target.tagName === "INPUT") return;
-  if(e.code === "Space"){ e.preventDefault(); $("ijro").click(); }
-  if(e.code === "ArrowRight") $("keyingi").click();
-  if(e.code === "ArrowLeft") $("oldingi").click();
-});
-
-/* ================= Test ================= */
-const TEST = [
-  { s:"Qamrov (reach) nimani bildiradi?", v:["Jami ko'rishlar soni","Auditoriyaning kamida 1 marta ko'rgan ulushi","Ming kontakt narxi","O'rtacha ko'rish soni"], t:1, iz:"Qamrov — necha foiz odamga yetdik. Bir kishi 5 marta ko'rsa ham qamrovda 1 marta hisoblanadi." },
-  { s:"Reklamani 50 kishi ko'rdi, jami 200 marta ko'rildi. O'rtacha chastota?", v:["2","4","50","250"], t:1, iz:"Chastota = jami ko'rishlar ÷ ko'rgan kishilar = 200 ÷ 50 = 4." },
-  { s:"Qamrov 50%, chastota 4 bo'lsa, GRP qancha?", v:["54","12,5","200","46"], t:2, iz:"GRP = Qamrov % × Chastota = 50 × 4 = 200. GRP 100 dan oshishi mumkin." },
-  { s:"9 mln so'mlik reklama 600 ming kontakt berdi. CPM?", v:["1 500 so'm","15 000 so'm","66 667 so'm","150 000 so'm"], t:1, iz:"9 000 000 ÷ 600 000 × 1000 = 15 000 so'm." },
-  { s:"«Klatter» nima?", v:["Reklama ko'pligidan alohida xabarning yo'qolib qolishi","Radio jingli","Bilbord turi","Internetga ulangan televizor"], t:0, iz:"Klatter — reklama shovqini. TV'da ayniqsa kuchli: roligingiz boshqalar orasida e'tibordan chetda qolishi mumkin." },
-  { s:"CTV nima?", v:["Kabel televideniye","Internetga ulangan televizor orqali targetingli reklama","Shahar televideniyesi","Tashqi raqamli ekran"], t:1, iz:"CTV (Connected TV) — Smart TV orqali reklama: TV kuchi + raqamli targeting va o'lchash." },
-  { s:"Bilbord matni necha so'zdan oshmasligi kerak?", v:["3","7","15","25"], t:1, iz:"Bilbord 2–5 soniya ko'riladi — 7 so'zgacha qoidasi (3 soniya qoidasi)." },
-  { s:"Davlat joylaridagi tashqi reklama joylari qanday beriladi?", v:["Tanlovsiz, to'g'ridan-to'g'ri","1 yillik ijara","5 yillik elektron auksion","Faqat davlat reklamasi uchun"], t:2, iz:"Ma'ruzaga ko'ra: davlat joylarida — 5 yillik elektron auksion." },
-  { s:"«Majburiy kutish» qaysi reklamaning kuchli tomoni?", v:["Radio","Gazeta","Transport (vokzal, aeroport)","Qidiruv reklama"], t:2, iz:"Yo'lovchi poyezd yoki reysni kutayotganda vaqti bor va atrofga qaraydi — e'tibor yuqori." },
-  { s:"Xarid arafasidagi odamga bron platformasi ichida ko'rsatiladigan reklama qaysi tur?", v:["Programmatik","Riteyl-media","Ambient","Influenser"], t:1, iz:"Riteyl-media — savdo/bron platformalarining o'z ichidagi reklama." }
-];
-let ball = 0, javoblangan = 0;
-function testniChiz(){
-  $("testlar").innerHTML = TEST.map((t, i) => `<div class="tsavol"><h3><span>${i + 1}.</span>${esc(t.s)}</h3><div class="tv">${t.v.map((v, k) => `<button type="button" data-i="${i}" data-k="${k}">${esc(v)}</button>`).join("")}</div><p class="tizoh" hidden></p></div>`).join("");
-  $("testlar").addEventListener("click", e => {
-    const b = e.target.closest("button[data-k]"); if(!b) return;
-    const t = TEST[+b.dataset.i], quti = b.closest(".tsavol");
-    if(quti.dataset.tugadi) return;
-    quti.dataset.tugadi = 1; javoblangan++;
-    const togri = +b.dataset.k === t.t;
-    if(togri) ball++;
-    b.classList.add(togri ? "togri" : "xato");
-    quti.querySelectorAll("button")[t.t].classList.add("togri");
-    const iz = quti.querySelector(".tizoh"); iz.hidden = false; iz.textContent = (togri ? "✅ To'g'ri. " : "❌ Noto'g'ri. ") + t.iz;
-    $("testNatija").textContent = `${ball} / ${TEST.length}` + (javoblangan === TEST.length ? (ball >= 8 ? " — a'lo, oraliqqa tayyorsiz! 🎉" : " — xato qilganlarini yana ko'rib chiqing") : "");
-  });
-}
-
-/* ================= Kalkulyator ================= */
-const fmt = n => isFinite(n) ? n.toLocaleString("ru-RU", { maximumFractionDigits: 2 }).replace(/ /g, " ") : "—";
-function kalk(){
-  const narx = +$("kNarx").value, kont = +$("kKontakt").value, qam = +$("kQamrov").value, ch = +$("kChastota").value;
-  $("kCPM").textContent = kont > 0 ? `CPM = ${fmt(narx / kont * 1000)} so'm` : "Kontaktlar sonini kiriting";
-  $("kGRP").textContent = `GRP = ${fmt(qam * ch)}`;
-}
-["kNarx","kKontakt","kQamrov","kChastota"].forEach(id => $(id).addEventListener("input", kalk));
-
-/* ================= Lug'at ================= */
-const LUGAT = [
-  ["Media","Reklama xabarini auditoriyaga yetkazadigan vosita yoki kanal: TV, radio, internet, bilbord va h.k."],
-  ["Media-reja","Xabarni qaysi vositada, qachon, qancha muddat va qancha byudjet bilan joylashtirish rejasi."],
-  ["Qamrov (Reach)","Auditoriyaning reklamani kamida bir marta ko'rgan qismi, foizda."],
-  ["Chastota (Frequency)","Ko'rgan odam reklamani o'rtacha necha marta ko'rgani."],
-  ["GRP","Gross Rating Points — umumiy bosim: qamrov % × chastota. 100 dan oshishi mumkin."],
-  ["CPM","Cost Per Mille — ming kontakt narxi: narx ÷ kontakt × 1000."],
-  ["Kontakt","Auditoriya vakilining reklama bilan bir marta to'qnashuvi (bir ko'rish yoki eshitish)."],
-  ["Selektivlik","Vositaning aynan kerakli auditoriyani ajratib yeta olish qobiliyati."],
-  ["Xabar umri","Reklama xabarining \"yashash\" davomiyligi: TV roligi — soniyalar, gazeta — kun, jurnal — oy, bilbord — oylar."],
-  ["Klatter","Reklama shovqini: reklama ko'pligidan alohida xabar e'tibordan chetda qolishi."],
-  ["Jingl","Brendga bog'langan qisqa, esda qoladigan musiqiy kuy."],
-  ["CTV","Connected TV — internetga ulangan televizor orqali targetingli reklama."],
-  ["Targeting","Reklamani faqat kerakli auditoriyaga (yosh, joy, qiziqish bo'yicha) ko'rsatish."],
-  ["Programmatik reklama","Reklama joylarini real vaqtdagi avtomatik auksion orqali sotib olish."],
-  ["OOH","Out-of-Home — uydan tashqaridagi reklama: bilbord, sitilayt, bekatlar."],
-  ["DOOH","Digital OOH — raqamli ekranlardagi tashqi reklama, kontent dinamik almashadi."],
-  ["Sitilayt","Ichidan yoritiladigan kichik formatli ko'cha reklama qutisi, asosan piyodalar uchun."],
-  ["Transit reklama","Transport vositalari va bekatlardagi reklama: metro, avtobus, vokzal, aeroport."],
-  ["Ambient reklama","Kutilmagan joy va obyektlardan (zinapoya, lift, o'rindiq) ijodiy foydalanadigan reklama."],
-  ["Riteyl-media","Savdo va bron platformalarining o'z ichidagi reklama."],
-  ["Influenser","O'z auditoriyasiga ta'sir qiladigan bloger; uning tavsiyasi reklama vositasiga aylanadi."]
-];
-$("lugatlar").innerHTML = LUGAT.map(([a, b]) => `<div><b>${esc(a)}</b>${esc(b)}</div>`).join("");
-
-/* ================= Yuklash ================= */
-Promise.all([fetch("dars.json").then(r => r.json()), fetch("vaqt.json").then(r => r.json())]).then(([d, v]) => {
-  DARS = d; VAQT = v;
-  $("fan").textContent = d.fan;
-  $("sarlavha").textContent = `${d.id}-ma'ruza: ${d.sarlavha}`;
-  const jami = d.sahnalar.reduce((a, s) => a + v[s.id].davom, 0);
-  $("davomiylik").textContent = `~${Math.round(jami / 60)} daqiqa · ${d.sahnalar.length} sahna · ovozli`;
-  $("yol").innerHTML = d.sahnalar.map(() => "<i><b></b></i>").join("");
-  $("yol").addEventListener("click", e => {
-    const r = $("yol").getBoundingClientRect(), k = Math.floor((e.clientX - r.left) / r.width * d.sahnalar.length);
-    sahnaniChiz(Math.max(0, Math.min(d.sahnalar.length - 1, k)), ijroda);
-  });
-  $("bolimlar").innerHTML = d.sahnalar.map((s, i) => `<button type="button" data-i="${i}">${String(i + 1).padStart(2, "0")} · ${esc(s.sarlavha)}</button>`).join("");
-  $("bolimlar").addEventListener("click", e => { const b = e.target.closest("button"); if(b){ $("boshlash").hidden = true; sahnaniChiz(+b.dataset.i, true); } });
-  sahnaniChiz(0, false);
-  testniChiz(); kalk();
-}).catch(e => { $("subtitr").textContent = "Dars fayllari yuklanmadi. Sahifani yangilang."; console.error(e); });
-</script>
+<script src="../pleyer.js?v=3"></script>
 </body>
 </html>

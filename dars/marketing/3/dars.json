@@ -1,0 +1,198 @@
+{
+  "id": "3",
+  "fan": "Marketing kommunikatsiyasi · 3-kurs",
+  "sarlavha": "Sotuvni rag'batlantirish. Shaxsiy savdo",
+  "vosita": "roi",
+  "sahnalar": [
+    {
+      "id": "kirish", "sarlavha": "Kirish",
+      "vizual": { "tur": "muqova", "kichik": "3-ma'ruza", "katta": "Sotuvni rag'batlantirish", "ost": "va shaxsiy savdo",
+        "chiplar": [ {"q":2, "t":"🏷️ Rag'batlantirish vositalari"}, {"q":2, "t":"🧮 ROI hisoblash"}, {"q":3, "t":"🤝 Shaxsiy sotuv va SPIN"} ] },
+      "matn": "Salom! Bu uchinchi ma'ruza. {1}Mavzu: sotuvni rag'batlantirish va shaxsiy savdo. {2}Avval odamni «hozir sotib ol» deyishga undaydigan vositalarni, push va pull strategiyalarini va aksiyaning foydasini ROI bilan hisoblashni o'rganamiz. {3}Keyin shaxsiy sotuvning yetti bosqichini va SPIN savollar usulini ko'ramiz. Oxirida keys, test va nazorat savollari."
+    },
+    {
+      "id": "nima", "sarlavha": "Sotuvni rag'batlantirish nima?",
+      "vizual": { "tur": "kartalar", "ustun": 2,
+        "tarif": {"q":1, "t":"Xaridni tezlashtirish va hajmini oshirish uchun qisqa muddatli rag'batlar. Reklama «nima uchun?»ga, rag'batlantirish «nima uchun HOZIR?»ga javob beradi"},
+        "kartalar": [
+          {"q":2, "i":"⏳", "nom":"Qisqa muddatli", "izoh":"Aksiya cheklangan vaqtga"},
+          {"q":3, "i":"⚡", "nom":"Tezkor natija", "izoh":"Savdo darhol o'sadi"},
+          {"q":4, "i":"🎁", "nom":"Qo'shimcha qiymat", "izoh":"Chegirma, sovg'a, bonus"},
+          {"q":5, "i":"📏", "nom":"O'lchanuvchan", "izoh":"Natijani raqam bilan baholash mumkin"} ] },
+      "matn": "Sotuvni rag'batlantirish nima? {1}Bu xaridni tezlashtirish va hajmini oshirish uchun qo'llaniladigan qisqa muddatli rag'batlar. Eng oson eslab qolish usuli: reklama «nima uchun sotib olish kerak?» degan savolga javob beradi, rag'batlantirish esa «nima uchun aynan hozir?» degan savolga. {2}Uning xususiyatlari: qisqa muddatli — aksiya cheklangan vaqtga beriladi. {3}Tezkor natija — savdo darhol o'sadi. {4}Qo'shimcha qiymat — mijoz chegirma, sovg'a yoki bonus oladi. {5}Va o'lchanuvchan — natijani aniq raqam bilan baholash mumkin."
+    },
+    {
+      "id": "pushpull", "sarlavha": "Push va Pull strategiyalari",
+      "vizual": { "tur": "ikki_ustun",
+        "chap": {"i":"➡️", "nom":"PUSH — itarish", "qatorlar":[ {"q":1,"t":"Kuch vositachilarga qaratiladi","ijobiy":true}, {"q":2,"t":"Tur agentlarga yuqori komissiya","ijobiy":true}, {"q":2,"t":"Fam-trip, savdo tanlovlari","ijobiy":true}, {"q":2,"t":"Agent mijozga faol taklif qiladi","ijobiy":true} ]},
+        "ong": {"i":"🧲", "nom":"PULL — tortish", "qatorlar":[ {"q":3,"t":"Kuch yakuniy iste'molchiga","ijobiy":true}, {"q":4,"t":"Reklama + to'g'ridan-to'g'ri chegirma","ijobiy":true}, {"q":4,"t":"Sodiqlik dasturi, promokod","ijobiy":true}, {"q":4,"t":"Mijoz o'zi so'rab keladi","ijobiy":true} ]} },
+      "matn": "Rag'batlantirishda ikkita strategiya bor. {1}Push — itarish strategiyasi. Bunda kuch vositachilarga qaratiladi. {2}Turizmda bu tur agentlarga yuqori komissiya, fam-trip va savdo tanlovlari demak. Rag'batlangan agent mahsulotni mijozga o'zi faol taklif qiladi, ya'ni mahsulot zanjir bo'ylab mijozga «itariladi». {3}Pull — tortish strategiyasi. Bunda kuch yakuniy iste'molchiga qaratiladi. {4}Reklama, to'g'ridan-to'g'ri chegirma, sodiqlik dasturi va promokodlar mijozni qiziqtiradi va u o'zi so'rab keladi. Amaliyotda ko'pincha ikkalasi birga ishlatiladi."
+    },
+    {
+      "id": "vositalar", "sarlavha": "Iste'molchilarni rag'batlantirish vositalari",
+      "vizual": { "tur": "kartalar", "ustun": 4, "ixcham": true,
+        "tarif": {"q":9, "t":"1–4: narxga asoslangan vositalar · 5–8: narxga asoslanmagan vositalar"},
+        "kartalar": [
+          {"q":1, "i":"％", "nom":"Chegirmalar", "izoh":"Erta bron, mavsumiy, last minute"},
+          {"q":2, "i":"🎟️", "nom":"Kupon va promokod", "izoh":"Onlayn savdoning asosiy vositasi"},
+          {"q":3, "i":"↩️", "nom":"Keshbek", "izoh":"Pul yoki ball qaytarish"},
+          {"q":4, "i":"📦", "nom":"Paket takliflar", "izoh":"Parvoz + mehmonxona + transfer"},
+          {"q":5, "i":"🎁", "nom":"Sovg'a va premiyalar", "izoh":"Bepul ekskursiya, suvenir"},
+          {"q":6, "i":"🏆", "nom":"Tanlov va o'yinlar", "izoh":"Fotokonkurs, lotereya"},
+          {"q":7, "i":"👑", "nom":"Sodiqlik dasturlari", "izoh":"Ball, status, imtiyoz"},
+          {"q":8, "i":"🎮", "nom":"Geymifikatsiya", "izoh":"Missiya, nishon, reyting"} ] },
+      "matn": "Iste'molchilarni rag'batlantirish vositalari sakkizta. {1}Chegirmalar: erta bron, mavsumiy va oxirgi daqiqa chegirmalari. {2}Kupon va promokod — onlayn savdoning asosiy vositasi. {3}Keshbek — xariddan keyin pul yoki ball qaytarish. {4}Paket takliflar: parvoz, mehmonxona va transfer bitta narxda. {5}Sovg'a va premiyalar: bepul ekskursiya yoki suvenir. {6}Tanlov va o'yinlar: fotokonkurs, lotereya. {7}Sodiqlik dasturlari: ball, status va imtiyozlar. {8}Va geymifikatsiya: missiya, nishon va reyting. {9}Oraliq uchun muhim tasnif: birinchi to'rttasi narxga asoslangan vositalar, qolgan to'rttasi esa narxga asoslanmagan vositalar."
+    },
+    {
+      "id": "sodiqlik", "sarlavha": "Sodiqlik va geymifikatsiya qanday ishlaydi?",
+      "vizual": { "tur": "kartalar", "ustun": 2, "kartalar": [
+        {"q":1, "i":"👑", "nom":"Sodiqlik dasturi", "izoh":"Har xarid → ball → status → imtiyoz. Misol: aviakompaniya millari, mehmonxona tarmog'i kartasi"},
+        {"q":2, "i":"🧲", "nom":"Nega ishlaydi?", "izoh":"Mijoz to'plagan ball va statusini yo'qotgisi kelmaydi — qayta-qayta qaytadi"},
+        {"q":3, "i":"🎮", "nom":"Geymifikatsiya", "izoh":"O'yin elementlari: missiya, nishon, reyting — xaridni qiziqarli qiladi"},
+        {"q":4, "i":"🗺️", "nom":"Turizmda misol", "izoh":"«5 ta shaharga boring — nishon oling»: har safar yangi missiya"} ] },
+      "matn": "Ikki zamonaviy vositani chuqurroq ko'ramiz. {1}Sodiqlik dasturi: har bir xarid uchun ball beriladi, ball ko'paysa status oshadi, status esa imtiyoz beradi. Masalan, aviakompaniyalarning milya dasturlari. {2}Nega ishlaydi? Mijoz to'plagan ballari va statusini yo'qotgisi kelmaydi, shuning uchun yana va yana o'sha kompaniyaga qaytadi. {3}Geymifikatsiya — xaridga o'yin elementlarini qo'shish: missiya, nishon va reyting. {4}Turizmda misol: «beshta shaharga boring va maxsus nishon oling». Har bir sayohat yangi missiyaga aylanadi."
+    },
+    {
+      "id": "vositachi", "sarlavha": "Vositachilar va xodimlarni rag'batlantirish",
+      "vizual": { "tur": "kartalar", "ustun": 1, "kartalar": [
+        {"q":1, "i":"💹", "nom":"Savdo chegirmalari va oshirilgan komissiya", "izoh":"Agent ko'proq sotsa — ko'proq oladi"},
+        {"q":2, "i":"✈️", "nom":"Fam-trip", "izoh":"Agentlar va jurnalistlar uchun tanishuv turi"},
+        {"q":3, "i":"🏬", "nom":"Ko'rgazma va yarmarkalar", "izoh":"B2B uchrashuvlar"},
+        {"q":4, "i":"🏅", "nom":"Savdo tanlovlari va bonuslar", "izoh":"«Oyning eng yaxshi menejeri»"},
+        {"q":5, "i":"🎓", "nom":"O'quv dasturlari", "izoh":"Treninglar va sertifikatlash"} ] },
+      "matn": "Rag'batlantirish faqat mijozga emas, vositachilar va o'z xodimlarimizga ham qaratiladi. Buni trade-marketing ham deyishadi. {1}Savdo chegirmalari va oshirilgan komissiya: agent qancha ko'p sotsa, shuncha ko'p oladi. {2}Fam-trip — agentlar va jurnalistlar uchun tanishuv turi. Agent yo'nalishni o'z ko'zi bilan ko'rsa, uni mijozga ishonch bilan sotadi. {3}Ko'rgazma va yarmarkalardagi B2B uchrashuvlar. {4}Savdo tanlovlari va bonuslar, masalan, «oyning eng yaxshi menejeri». {5}Va o'quv dasturlari hamda sertifikatlash."
+    },
+    {
+      "id": "dastur", "sarlavha": "Rag'batlantirish dasturi: 5 qadam",
+      "vizual": { "tur": "jarayon", "qadamlar": [
+        {"q":1, "nom":"Maqsad", "misol":"«Noyabr–fevral: bron +20%»"},
+        {"q":2, "nom":"Auditoriya", "misol":"Kimni rag'batlantiramiz?"},
+        {"q":3, "nom":"Vosita", "misol":"Chegirma? Sovg'a?"},
+        {"q":4, "nom":"Muddat va byudjet", "misol":"Shoshilinchlik effekti"},
+        {"q":5, "nom":"Baholash", "misol":"Savdo o'sishi, ROI"} ] },
+      "matn": "Rag'batlantirish dasturi besh qadamda ishlab chiqiladi. {1}Birinchi — aniq maqsad, raqam bilan: masalan, «noyabrdan fevralgacha bronlarni 20 foizga oshirish». {2}Ikkinchi — auditoriya: kimni rag'batlantiramiz — mijozlarnimi yoki agentlarnimi? {3}Uchinchi — vosita: chegirmami, sovg'ami yoki sodiqlik ballarimi? {4}To'rtinchi — muddat va byudjet. Muddat qisqa bo'lsa shoshilinchlik effekti paydo bo'ladi: «aksiya tugayapti!» degan his odamni harakatga undaydi. {5}Beshinchi — baholash: savdo qanchaga o'sdi va aksiya o'zini oqladimi? Bu ROI bilan o'lchanadi."
+    },
+    {
+      "id": "roi", "sarlavha": "ROI — aksiya o'zini oqladimi?",
+      "vizual": { "tur": "formula", "formula": "ROI = (Qo'shimcha foyda − Xarajat) ÷ Xarajat × 100%",
+        "qatorlar": [ {"q":2, "t":"Qo'shimcha foyda: 30 mln so'm · Aksiya xarajati: 12 mln so'm"}, {"q":3, "t":"(30 − 12) ÷ 12 × 100% = 150%", "asosiy":true}, {"q":4, "t":"ROI > 0 → aksiya o'zini oqladi · ROI < 0 → zarar"} ] },
+      "matn": "ROI — investitsiyaning qaytimi. {1}Formula: qo'shimcha foydadan aksiya xarajatini ayiramiz, natijani xarajatga bo'lamiz va yuzga ko'paytiramiz. {2}Ma'ruzadagi misol: aksiya 30 million so'm qo'shimcha foyda keltirdi, xarajati esa 12 million so'm bo'ldi. {3}30 minus 12 — 18. 18 bo'linadi 12 ga — 1 butun 5. Yuz foizga ko'paytirsak — 150 foiz. Ya'ni sarflangan har bir so'm bir yarim so'm sof foyda keltirdi. {4}Qoida oddiy: ROI noldan katta bo'lsa, aksiya o'zini oqlagan; noldan kichik bo'lsa — zarar."
+    },
+    {
+      "id": "blits", "sarlavha": "Blits-savol",
+      "vizual": { "tur": "savol", "savol": "Qo'shimcha foyda 20 mln so'm, aksiya xarajati 8 mln so'm. ROI qancha?",
+        "variantlar": ["A · 40%", "B · 150%", "C · 250%", "D · 60%"], "togri": 1, "ochish": 2,
+        "izoh": "(20 − 8) ÷ 8 × 100% = 150%" },
+      "matn": "Endi o'zingiz hisoblang. {1}Qo'shimcha foyda 20 million so'm, aksiya xarajati 8 million so'm. ROI qancha? Formulani eslang: foydadan xarajatni ayiring va xarajatga bo'ling. {2}To'g'ri javob — B, 150 foiz. 20 minus 8 — 12. 12 bo'linadi 8 ga — 1 butun 5, ya'ni 150 foiz. Diqqat: 250 foiz — bu xarajatni ayirmasdan hisoblaganda chiqadigan xato javob."
+    },
+    {
+      "id": "tuzoq", "sarlavha": "Ehtiyot bo'ling: chegirma tuzog'i",
+      "vizual": { "tur": "kartalar", "ustun": 1, "kartalar": [
+        {"q":1, "i":"📉", "nom":"Brend qadri tushadi", "izoh":"Mijoz «to'liq narx»ga ishonmay qoladi"},
+        {"q":2, "i":"⏸️", "nom":"«Aksiyani kutish» odati", "izoh":"Mavsum oldidan savdo to'xtab qoladi"},
+        {"q":3, "i":"🔀", "nom":"Sodiqlik yo'qoladi", "izoh":"Narxga sezgir mijoz raqobatchi aksiyasiga o'tib ketadi"} ] },
+      "matn": "Lekin ehtiyot bo'ling — chegirma tuzog'i bor. {1}Tez-tez chegirma qilinsa, brend qadri tushadi: mijoz to'liq narxga ishonmay qoladi. {2}Iste'molchilarda aksiyani kutish odati paydo bo'ladi — mavsum oldidan hamma kutib turadi va savdo to'xtab qoladi. {3}Va chegirma uchun kelgan, narxga sezgir mijozlar raqobatchi aksiya e'lon qilishi bilanoq osongina o'tib ketadi. Shuning uchun rag'batlantirish qisqa va o'ylangan bo'lishi kerak."
+    },
+    {
+      "id": "shaxsiy", "sarlavha": "Shaxsiy sotuv nima?",
+      "vizual": { "tur": "kartalar", "ustun": 3,
+        "tarif": {"q":1, "t":"Sotuvchining potentsial xaridor bilan bevosita, ikki tomonlama muloqoti orqali mahsulotni taqdim etish va sotish. Eng shaxsiy, eng moslashuvchan — lekin eng qimmat kontakt"},
+        "kartalar": [
+          {"q":2, "i":"🎚️", "nom":"Moslashuvchanlik", "izoh":"Har mijozga alohida yondashuv"},
+          {"q":3, "i":"🤝", "nom":"Uzoq muddatli munosabat", "izoh":"Bir martalik emas — doimiy mijoz"},
+          {"q":4, "i":"💼", "nom":"Murakkab B2B savdo", "izoh":"Korporativ turlar, guruh shartnomalari"} ] },
+      "matn": "Ma'ruzaning ikkinchi qismi — shaxsiy sotuv. {1}Bu sotuvchining potentsial xaridor bilan bevosita, ikki tomonlama muloqoti orqali mahsulotni taqdim etish va sotish. U eng shaxsiy va eng moslashuvchan vosita, lekin eng qimmat kontakt hamdir, chunki sotuvchi bir vaqtda faqat bitta mijoz bilan ishlaydi. {2}Afzalliklari: moslashuvchanlik — har bir mijozga alohida yondashuv. {3}Uzoq muddatli munosabat qurish. {4}Va murakkab B2B savdo, masalan, kompaniyaga korporativ tur sotish uchun eng zo'r vosita."
+    },
+    {
+      "id": "bosqichlar", "sarlavha": "Shaxsiy sotuvning 7 bosqichi",
+      "vizual": { "tur": "jadval", "ustunlar": ["Bosqich", "Turizm misolida (korporativ mijoz)"], "qatorlar": [
+        {"q":1, "a":"1. Mijozni izlash", "b":"Yirik kompaniyalar HR bo'limlari"},
+        {"q":2, "a":"2. Tayyorgarlik", "b":"Xodimlar soni, oldingi tadbirlar"},
+        {"q":3, "a":"3. Aloqa o'rnatish", "b":"Qisqa tanishuv, portfolio"},
+        {"q":4, "a":"4. Taqdimot", "b":"Team-building turi dasturi"},
+        {"q":5, "a":"5. E'tirozlar", "b":"«Qimmat» → kishi boshiga bir kunlik narx"},
+        {"q":6, "a":"6. Bitim", "b":"Shartnoma, oldindan to'lov"},
+        {"q":7, "a":"7. Kuzatish", "b":"Fikr so'rash, keyingi taklif (CRM)"} ] },
+      "matn": "Shaxsiy sotuv yetti bosqichdan iborat. Korporativ mijozga tur sotish misolida ko'ramiz. {1}Birinchi — mijozni izlash: masalan, yirik kompaniyalarning HR bo'limlari. {2}Ikkinchi — tayyorgarlik: xodimlar soni, oldin qanday tadbirlar o'tkazgani. {3}Uchinchi — aloqa o'rnatish: qisqa tanishuv va portfolio. {4}To'rtinchi — taqdimot: team-building turi dasturi. {5}Beshinchi — e'tirozlar bilan ishlash. Mijoz «qimmat» desa, narxni kishi boshiga bir kunlik summaga bo'lib ko'rsatamiz — kichik raqam kamroq qo'rqitadi. {6}Oltinchi — bitim: shartnoma va oldindan to'lov. {7}Yettinchi — kuzatish: fikr so'rash va keyingi taklif. Bu ma'lumotlar CRM tizimida saqlanadi, shunda mijoz bilan munosabat davom etadi."
+    },
+    {
+      "id": "spin", "sarlavha": "SPIN-sotuv: to'g'ri savollar san'ati",
+      "vizual": { "tur": "voronka", "bosqichlar": [
+        {"q":1, "harf":"S", "nom":"Situation — Vaziyat", "misol":"«Xodimlaringiz qayerda dam oladi?»"},
+        {"q":2, "harf":"P", "nom":"Problem — Muammo", "misol":"«Jamoa ruhi pasaymayaptimi?»"},
+        {"q":3, "harf":"I", "nom":"Implication — Oqibat", "misol":"«Bu unumdorlikka qanday ta'sir qiladi?»"},
+        {"q":4, "harf":"N", "nom":"Need-payoff — Foyda", "misol":"«3 kunlik tog' safari yordam beradimi?»"} ],
+        "izoh": {"q":5, "t":"SPIN (N. Rekxem): sotuvchi gapirishdan ko'ra ko'proq so'raydi va tinglaydi — mijoz yechim foydasini o'zi aytadi"} },
+      "matn": "Shaxsiy sotuvning eng kuchli usullaridan biri — SPIN. U to'g'ri savollar berishga asoslanadi. {1}S — Situation, vaziyat savoli: «Xodimlaringiz qayerda dam oladi?» {2}P — Problem, muammo savoli: «Jamoa ruhi pasaymayaptimi?» {3}I — Implication, oqibat savoli: «Bu unumdorlikka qanday ta'sir qiladi?» {4}N — Need-payoff, foyda savoli: «Uch kunlik tog' safari yordam beradimi?» {5}SPIN usulini Nil Rekxem ishlab chiqqan. Uning siri: sotuvchi gapirishdan ko'ra ko'proq so'raydi va tinglaydi, mijoz esa yechimning foydasini o'zi aytadi — o'zi aytgan gapiga odam ko'proq ishonadi."
+    },
+    {
+      "id": "keys", "sarlavha": "Keys: xalqaro ko'rgazmalar",
+      "vizual": { "tur": "keys",
+        "vaziyat": [ {"q":1,"t":"TTG Rimini (Italiya), CITM–2025 (Xitoy) — milliy stend"}, {"q":1,"t":"CITM–2025: 50+ mamlakat vakillari"}, {"q":2,"t":"«Путешествуй!» forumi: B2B va B2C uchrashuvlar"} ],
+        "savol": {"q":3, "t":"Stend menejeri sifatida xorijiy tur operator bilan suhbatni qanday qurasiz?"},
+        "javoblar": [ {"q":4,"t":"📋 Tayyorgarlik: operator bozori va mijozlari"}, {"q":5,"t":"❓ SPIN: «Mijozlaringiz nimani so'rayapti?»"}, {"q":6,"t":"🎁 Taqdimot + rag'bat: fam-trip, komissiya"}, {"q":7,"t":"🔁 Kuzatish: shartnoma, CRM"} ] },
+      "matn": "Keys: xalqaro ko'rgazmalar. {1}O'zbekiston TTG Rimini va Xitoydagi CITM 2025 ko'rgazmalarida milliy stend bilan qatnashdi; CITM'da ellikdan ortiq mamlakat vakillari bor edi. {2}Shuningdek, «Puteshestvuy» forumida B2B va B2C uchrashuvlar o'tkazildi. {3}Savol: siz stend menejeri sifatida xorijiy tur operator bilan suhbatni qanday qurasiz? Ma'ruzadagi bilimlarni birlashtiramiz. {4}Avval tayyorgarlik: operatorning bozori va mijozlari haqida bilib oling. {5}Suhbatni SPIN savollari bilan quring: «Mijozlaringiz qaysi yo'nalishlarni so'rayapti?» {6}Taqdimotga vositachilarni rag'batlantirishni qo'shing: fam-trip taklifi va agentlik komissiyasi. {7}Va kuzatish: ko'rgazmadan keyin shartnoma tuzing va aloqani CRM tizimida davom ettiring."
+    },
+    {
+      "id": "xulosa", "sarlavha": "Xulosa",
+      "vizual": { "tur": "royxat", "qatorlar": [
+        {"q":1, "t":"Sotuvni rag'batlantirish — xaridni «hozir» amalga oshirishga undovchi qisqa muddatli vositalar; iste'molchilar, vositachilar va sotuv xodimlariga yo'naltiriladi."},
+        {"q":2, "t":"Iste'molchilarni rag'batlantirish: narxga asoslangan (chegirma, kupon, keshbek) va narxga asoslanmagan (sovg'a, tanlov, sodiqlik, geymifikatsiya) vositalar."},
+        {"q":3, "t":"Dastur aniq maqsad, muddat va byudjet asosida tuziladi va ROI bilan baholanadi; haddan tashqari chegirma brend qadrini tushiradi."},
+        {"q":4, "t":"Shaxsiy sotuv — eng shaxsiy va moslashuvchan vosita: 7 bosqichli jarayon, SPIN usuli va CRM tizimlari asosida tashkil etiladi."} ] },
+      "matn": "Xulosa qilamiz. {1}Sotuvni rag'batlantirish — xaridni «hozir» amalga oshirishga undovchi qisqa muddatli vositalar majmui; u iste'molchilar, vositachilar va sotuv xodimlariga yo'naltiriladi. {2}Iste'molchilarni rag'batlantirish narxga asoslangan va narxga asoslanmagan vositalardan iborat. {3}Rag'batlantirish dasturi aniq maqsad, muddat va byudjet asosida tuziladi va ROI orqali baholanadi; haddan tashqari chegirma esa brend qadrini tushiradi. {4}Shaxsiy sotuv — eng shaxsiy va moslashuvchan vosita bo'lib, yetti bosqichli jarayon, SPIN usuli va CRM tizimlari asosida samarali tashkil etiladi."
+    },
+    {
+      "id": "oraliq", "sarlavha": "Oraliqqa tayyorgarlik",
+      "vizual": { "tur": "yakun", "qatorlar": [ {"q":1,"t":"📝 Nazorat savollariga namunaviy javoblar"}, {"q":1,"t":"✅ 10 savollik test"}, {"q":1,"t":"🧮 ROI kalkulyatori"}, {"q":1,"t":"📖 Atamalar lug'ati"} ], "ost": "Pastga tushing ↓" },
+      "matn": "Video ostida nazorat savollariga namunaviy javoblar, test, ROI kalkulyatori va atamalar lug'ati bor. {1}Ayniqsa push va pull farqini, ROI formulasini va SPIN savollarini o'z misolingiz bilan tushuntira oling. Omad!"
+    }
+  ],
+  "savollar": [
+    { "s": "Sotuvni rag'batlantirishning reklamadan farqi nimada?",
+      "javob": "<p>Reklama <b>«nima uchun sotib olish kerak?»</b> degan savolga javob beradi: sabab va obraz yaratadi, uzoq muddatda ishlaydi, ongga ta'sir qiladi.</p><p>Rag'batlantirish <b>«nima uchun aynan HOZIR?»</b> degan savolga javob beradi: qisqa muddatli, darhol xarid qildiradi, qo'shimcha qiymat beradi (chegirma, sovg'a), natijasi aniq o'lchanadi.</p><p>Misol: reklama — «Samarqand — Sharq durdonasi» roligi; rag'batlantirish — «Erta bron: 31-dekabrgacha −20%».</p>" },
+    { "s": "«Push» va «pull» strategiyalarini turizm misolida tushuntiring",
+      "javob": "<p><b>Push (itarish)</b> — kuch vositachilarga qaratiladi: tur agentlarga yuqori komissiya, fam-trip, savdo tanlovlari. Rag'batlangan agent mahsulotni mijozga o'zi faol taklif qiladi.</p><p><b>Pull (tortish)</b> — kuch yakuniy iste'molchiga qaratiladi: reklama, to'g'ridan-to'g'ri chegirma, sodiqlik dasturi, promokod. Mijoz qiziqib, o'zi so'rab keladi.</p><p>Amaliyotda ikkalasi birga ishlatiladi: masalan, mehmonxona agentlarga komissiya beradi (push) va Instagram'da promokod tarqatadi (pull).</p>" },
+    { "s": "Iste'molchilarni rag'batlantirishning narxga asoslangan va narxga asoslanmagan vositalarini sanab bering",
+      "javob": "<p><b>Narxga asoslangan:</b> chegirmalar (erta bron, mavsumiy, last minute), kupon va promokod, keshbek, paket takliflar (parvoz + mehmonxona + transfer).</p><p><b>Narxga asoslanmagan:</b> sovg'a va premiyalar (bepul ekskursiya, suvenir), tanlov va o'yinlar (fotokonkurs, lotereya), sodiqlik dasturlari (ball, status, imtiyoz), geymifikatsiya (missiya, nishon, reyting).</p><p>Narxga asoslanmagan vositalar brend qadrini kamroq tushiradi.</p>" },
+    { "s": "Sodiqlik dasturlari va geymifikatsiya qanday ishlaydi?",
+      "javob": "<p><b>Sodiqlik dasturi:</b> har bir xarid uchun ball → ball ko'paysa status → status imtiyoz beradi (masalan, aviakompaniya millari). Mijoz to'plagan ball va statusini yo'qotgisi kelmaydi, shuning uchun qayta-qayta qaytadi.</p><p><b>Geymifikatsiya:</b> xaridga o'yin elementlarini qo'shish — missiya, nishon, reyting. Misol: «5 ta shaharga boring — nishon oling». Xarid jarayoni qiziqarli bo'ladi va mijoz faolligi oshadi.</p>" },
+    { "s": "Savdo vositachilarini rag'batlantirish vositalariga misollar keltiring. Fam-trip nima?",
+      "javob": "<ul><li>savdo chegirmalari va oshirilgan komissiya;</li><li>fam-trip;</li><li>ko'rgazma va yarmarkalarda B2B uchrashuvlar;</li><li>savdo tanlovlari, bonuslar («oyning eng yaxshi menejeri»);</li><li>o'quv dasturlari va sertifikatlash.</li></ul><p><b>Fam-trip</b> (familiarization trip) — tur agentlar va jurnalistlar uchun tanishuv sayohati. Agent yo'nalishni o'z ko'zi bilan ko'rsa, uni mijozga ishonch bilan sotadi; jurnalist esa bepul (earned) material yozadi.</p>" },
+    { "s": "Rag'batlantirish dasturini ishlab chiqish bosqichlarini sanab bering",
+      "javob": "<ol style='margin-left:18px'><li><b>Maqsad</b> — raqam bilan: «noyabr–fevral: bron +20%»;</li><li><b>Auditoriya</b> — kimni rag'batlantiramiz: mijozni yoki agentni;</li><li><b>Vosita</b> — chegirma, sovg'a, sodiqlik va h.k.;</li><li><b>Muddat va byudjet</b> — qisqa muddat shoshilinchlik effektini beradi;</li><li><b>Baholash</b> — savdo o'sishi va ROI.</li></ol><p><span class='formula-q'>ROI = (Qo'shimcha foyda − Xarajat) ÷ Xarajat × 100%</span>. Misol: (30 − 12) ÷ 12 × 100% = 150%.</p>" }
+  ],
+  "test": [
+    { "s":"Sotuvni rag'batlantirish qaysi savolga javob beradi?", "v":["Nima uchun?","Nima uchun aynan hozir?","Kim sotadi?","Qayerda sotiladi?"], "t":1, "iz":"Reklama — «nima uchun?», rag'batlantirish — «nima uchun hozir?»." },
+    { "s":"Tur agentlarga yuqori komissiya berish — qaysi strategiya?", "v":["Pull","Push","PESO","AIDA"], "t":1, "iz":"Push — kuch vositachilarga qaratiladi, mahsulot zanjir bo'ylab «itariladi»." },
+    { "s":"Instagram'da yakuniy mijozlarga promokod tarqatish — qaysi strategiya?", "v":["Push","Pull","Trade-marketing","Fam-trip"], "t":1, "iz":"Pull — yakuniy iste'molchini qiziqtirib «tortadi»." },
+    { "s":"Narxga asoslanMAGAN rag'batlantirish vositasi:", "v":["Chegirma","Kupon","Keshbek","Geymifikatsiya"], "t":3, "iz":"Geymifikatsiya, sovg'a, tanlov, sodiqlik — narxga asoslanmagan vositalar." },
+    { "s":"Fam-trip nima?", "v":["Oilaviy tur paketi","Agentlar va jurnalistlar uchun tanishuv turi","Chegirmali parvoz","Sodiqlik dasturi"], "t":1, "iz":"Familiarization trip — vositachilarni rag'batlantirish vositasi." },
+    { "s":"Qo'shimcha foyda 15 mln, aksiya xarajati 5 mln. ROI?", "v":["300%","200%","66,7%","33%"], "t":1, "iz":"(15 − 5) ÷ 5 × 100% = 200%." },
+    { "s":"Chegirma tuzog'ining oqibati EMAS:", "v":["Brend qadri tushadi","«Aksiyani kutish» odati","Mijoz raqobatchiga o'tadi","Brendga sodiqlik kuchayadi"], "t":3, "iz":"Tez-tez chegirma sodiqlikni kuchaytirmaydi — aksincha, narxga sezgir mijoz osongina ketadi." },
+    { "s":"Shaxsiy sotuvning asosiy kamchiligi:", "v":["Moslashuvchan emas","Eng qimmat kontakt","Teskari aloqa yo'q","Faqat B2C uchun"], "t":1, "iz":"Shaxsiy sotuv eng shaxsiy va moslashuvchan, lekin eng qimmat kontakt." },
+    { "s":"Mijoz «qimmat» desa — shaxsiy sotuvning qaysi bosqichi?", "v":["Mijozni izlash","Taqdimot","E'tirozlar bilan ishlash","Kuzatish"], "t":2, "iz":"5-bosqich: e'tirozlar. Yechim: narxni kishi boshiga bir kunlik summaga bo'lib ko'rsatish." },
+    { "s":"SPIN'dagi I harfi:", "v":["Interest — qiziqish","Implication — oqibat","Information — axborot","Intention — niyat"], "t":1, "iz":"Situation → Problem → Implication (oqibat) → Need-payoff." }
+  ],
+  "lugat": [
+    ["Sotuvni rag'batlantirish","Sales promotion — xaridni tezlashtiruvchi qisqa muddatli rag'batlar."],
+    ["Push strategiyasi","Kuchni vositachilarga qaratish: komissiya, fam-trip, tanlovlar."],
+    ["Pull strategiyasi","Kuchni yakuniy iste'molchiga qaratish: reklama, chegirma, promokod."],
+    ["Erta bron / last minute","Oldindan bron qilganlarga yoki oxirgi daqiqada sotiladigan joylarga chegirma."],
+    ["Kupon, promokod","Chegirma huquqini beradigan kod yoki talon — onlayn savdoning asosiy vositasi."],
+    ["Keshbek","Xariddan keyin pulning bir qismini yoki ballni qaytarish."],
+    ["Paket taklif","Bir nechta xizmat bitta narxda: parvoz + mehmonxona + transfer."],
+    ["Sodiqlik dasturi","Ball → status → imtiyoz tizimi; mijozni qayta qaytaradi."],
+    ["Geymifikatsiya","Xaridga o'yin elementlarini qo'shish: missiya, nishon, reyting."],
+    ["Trade-marketing","Savdo vositachilari va sotuv xodimlarini rag'batlantirish."],
+    ["Fam-trip","Familiarization trip — agentlar va jurnalistlar uchun tanishuv turi."],
+    ["Shoshilinchlik effekti","«Aksiya tugayapti» hissi odamni darhol harakatga undashi."],
+    ["ROI","Return on Investment: (qo'shimcha foyda − xarajat) ÷ xarajat × 100%."],
+    ["Chegirma tuzog'i","Tez-tez chegirmadan brend qadrining tushishi va «aksiyani kutish» odati."],
+    ["Shaxsiy sotuv","Sotuvchining xaridor bilan bevosita, ikki tomonlama muloqoti orqali sotish."],
+    ["E'tiroz","Mijozning shubhasi yoki qarshi fikri («qimmat», «vaqtim yo'q»)."],
+    ["SPIN","Situation, Problem, Implication, Need-payoff — savollar orqali sotish usuli (N. Rekxem)."],
+    ["CRM","Customer Relationship Management — mijozlar bilan munosabatlarni boshqarish tizimi."],
+    ["B2B uchrashuv","Biznes vakillari o'rtasidagi muzokaralar (ko'rgazma va forumlarda)."]
+  ]
+}

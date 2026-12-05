@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marketing kommunikatsiyasi — video-darslar</title>
+<meta name="description" content="4 ta ma'ruza: ovozli animatsion video-darslar, nazorat savollariga javoblar, testlar va kalkulyatorlar.">
+<meta name="theme-color" content="#0d1326">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Unbounded:wght@500;700&display=swap">
+<link rel="stylesheet" href="pleyer.css?v=3">
+<style>
+  .hero{background:var(--tun);color:var(--oq);border-radius:22px;padding:22px 18px;
+    background:radial-gradient(90% 80% at 80% 0%,#25306a 0%,transparent 60%),radial-gradient(70% 60% at 0% 100%,#2b1d4f 0%,transparent 60%),var(--tun)}
+  .hero small{font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--c);font-size:.75rem}
+  .hero h1{font:700 clamp(1.4rem,5vw,2.1rem)/1.2 var(--sar);margin:6px 0 8px}
+  .hero p{color:var(--xira);font-weight:600}
+  .darslar{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+  @media (max-width:640px){ .darslar{grid-template-columns:1fr} }
+  .dars{display:flex;gap:14px;align-items:flex-start;padding:16px;border-radius:18px;background:#fff;text-decoration:none;color:var(--matn);box-shadow:0 1px 0 var(--chiziq2),0 12px 30px -24px #0d132688;transition:transform .2s}
+  .dars:active{transform:scale(.99)}
+  .dars b{flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font:700 1.2rem var(--sar);color:#fff;background:linear-gradient(135deg,var(--a),#ff9a5b)}
+  .dars:nth-child(2) b{background:linear-gradient(135deg,var(--b),#1a8f85)} .dars:nth-child(3) b{background:linear-gradient(135deg,var(--d),#5b4bdb)} .dars:nth-child(4) b{background:linear-gradient(135deg,#f0a92e,var(--c))}
+  .dars strong{display:block;font-size:1rem;line-height:1.3}
+  .dars span{display:block;margin-top:4px;color:var(--matn2);font-size:.82rem;font-weight:700}
+  .boshla-test{display:inline-block;margin-top:4px;padding:11px 18px;border-radius:999px;background:var(--tun);color:#fff;font-weight:800}
+</style>
+</head>
+<body>
+<main class="joy">
+  <section class="hero">
+    <small>Marketing kommunikatsiyasi · 3-kurs</small>
+    <h1>Ovozli video-darslar</h1>
+    <p>Har bir ma'ruza: animatsion tushuntirish, nazorat savollariga namunaviy javoblar, test, kalkulyator va lug'at.</p>
+  </section>
+
+  <div class="darslar" id="darslar"></div>
+
+  <section class="b" id="yakuniy">
+    <h2>🎯 Yakuniy aralash test<small>To'rtala ma'ruzadan tasodifiy 20 savol — oraliq va yakuniyga tayyorgarlik uchun</small></h2>
+    <button class="boshla-test" id="boshlaTest" type="button">Testni boshlash</button>
+    <div id="testlar" style="margin-top:12px"></div>
+    <div class="natija" id="testNatija" hidden>0 / 20</div>
+  </section>
+
+  <footer>Manba: «Marketing kommunikatsiyasi» fani ma'ruza taqdimotlari (1–4).</footer>
+</main>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
+const N = [1, 2, 3, 4];
+
+Promise.all(N.map(n => Promise.all([fetch(`${n}/dars.json`).then(r => r.json()), fetch(`${n}/vaqt.json`).then(r => r.json())])))
+  .then(barcha => {
+    $("darslar").innerHTML = barcha.map(([d, v]) => {
+      const min = Math.round(d.sahnalar.reduce((a, s) => a + v[s.id].davom, 0) / 60);
+      return `<a class="dars" href="${d.id}/"><b>${d.id}</b><div><strong>${esc(d.sarlavha)}</strong><span>▶ ${min} daqiqa · ${d.sahnalar.length} sahna · ${(d.test || []).length} test · ${(d.savollar || []).length} savol-javob</span></div></a>`;
+    }).join("");
+    const hovuz = barcha.flatMap(([d]) => (d.test || []).map(t => ({ ...t, m: d.id })));
+    $("boshlaTest").addEventListener("click", () => testniBoshla(hovuz));
+  })
+  .catch(() => { $("darslar").innerHTML = "<p>Darslar yuklanmadi. Sahifani yangilang.</p>"; });
+
+function testniBoshla(hovuz){
+  const tanlov = [...hovuz].sort(() => Math.random() - .5).slice(0, 20);
+  let ball = 0, javob = 0;
+  $("boshlaTest").textContent = "↺ Yangi savollar";
+  $("testNatija").hidden = false; $("testNatija").textContent = `0 / ${tanlov.length}`;
+  $("testlar").innerHTML = tanlov.map((t, i) => `<div class="tsavol"><h3><span>${i + 1}.</span>${esc(t.s)} <small style="color:var(--matn2)">· ${t.m}-ma'ruza</small></h3><div class="tv">${t.v.map((v, k) => `<button type="button" data-i="${i}" data-k="${k}">${esc(v)}</button>`).join("")}</div><p class="tizoh" hidden></p></div>`).join("");
+  $("testlar").onclick = e => {
+    const b = e.target.closest("button[data-k]"); if(!b) return;
+    const t = tanlov[+b.dataset.i], quti = b.closest(".tsavol");
+    if(quti.dataset.tugadi) return;
+    quti.dataset.tugadi = 1; javob++;
+    const togri = +b.dataset.k === t.t; if(togri) ball++;
+    b.classList.add(togri ? "togri" : "xato");
+    quti.querySelectorAll("button")[t.t].classList.add("togri");
+    const iz = quti.querySelector(".tizoh"); iz.hidden = false; iz.textContent = (togri ? "✅ To'g'ri. " : "❌ Noto'g'ri. ") + t.iz;
+    $("testNatija").textContent = `${ball} / ${tanlov.length}` + (javob === tanlov.length ? (ball >= 16 ? " — a'lo! 🎉" : ` — ${tanlov.length - ball} ta xato: o'sha ma'ruzalarni qayta ko'ring`) : "");
+  };
+}
+</script>
+</body>
+</html>

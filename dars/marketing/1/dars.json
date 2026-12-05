@@ -1,0 +1,214 @@
+{
+  "id": "1",
+  "fan": "Marketing kommunikatsiyasi · 3-kurs",
+  "sarlavha": "Marketing kommunikatsiyasining nazariy asoslari. Reklama turlari",
+  "vosita": "aida",
+  "sahnalar": [
+    {
+      "id": "kirish", "sarlavha": "Kirish",
+      "vizual": { "tur": "muqova", "kichik": "1-ma'ruza", "katta": "Marketing kommunikatsiyasi", "ost": "nazariy asoslar va reklamaning asosiy turlari",
+        "chiplar": [ {"q":2, "t":"🔄 Kommunikatsiya jarayoni"}, {"q":3, "t":"🧩 Promoushn-miks, IMK, PESO"}, {"q":3, "t":"📣 Reklama turlari va AIDA"} ] },
+      "matn": "Salom! Bu birinchi ma'ruza — butun fanning poydevori. {1}Mavzu: marketing kommunikatsiyasining nazariy asoslari, reklamaning asosiy turlari va ularning xususiyatlari. {2}Avval kommunikatsiya nima ekanini va xabar odamga qanday yo'l bilan yetib borishini ko'ramiz. {3}Keyin promoushn-miks, IMK va PESO modellarini, reklama turlarini va AIDA modelini o'rganamiz. Oxirida keys, test va nazorat savollari bor."
+    },
+    {
+      "id": "nima", "sarlavha": "Marketing kommunikatsiyasi nima?",
+      "vizual": { "tur": "kartalar", "ustun": 2,
+        "tarif": {"q":1, "t":"Kompaniya o'z tovar va brendlari haqida iste'molchilarga bevosita yoki bilvosita axborot berish, ularni ishontirish va eslatish vositalari tizimi (F. Kotler)"},
+        "kartalar": [
+          {"q":2, "i":"📢", "nom":"Xabardor qilish", "izoh":"Yangi tur, yangi yo'nalish haqida aytish"},
+          {"q":3, "i":"🤝", "nom":"Ishontirish", "izoh":"Nega aynan biz — afzallikni isbotlash"},
+          {"q":4, "i":"🔔", "nom":"Eslatish", "izoh":"Mavjud mijoz bizni unutmasin"},
+          {"q":5, "i":"⭐", "nom":"Imij yaratish", "izoh":"Brendga ishonch va obro'"} ] },
+      "matn": "Marketing kommunikatsiyasi nima? {1}Filip Kotler ta'rifiga ko'ra, bu kompaniya o'z tovar va brendlari haqida iste'molchilarga bevosita yoki bilvosita axborot berish, ularni ishontirish va eslatish vositalari tizimi. {2}Oddiy qilib aytganda, kommunikatsiyaning to'rtta vazifasi bor. Birinchisi — xabardor qilish: masalan, yangi tur yo'nalishi ochilganini aytish. {3}Ikkinchisi — ishontirish: nega aynan bizni tanlash kerakligini isbotlash. {4}Uchinchisi — eslatish: mijoz bizni unutmasligi uchun. {5}To'rtinchisi — imij yaratish: brendga ishonch va obro' qozonish."
+    },
+    {
+      "id": "jarayon", "sarlavha": "Kommunikatsiya jarayoni modeli",
+      "vizual": { "tur": "jarayon", "qadamlar": [
+        {"q":1, "nom":"Jo'natuvchi", "misol":"Tur operator"},
+        {"q":2, "nom":"Kodlash", "misol":"Video, matn"},
+        {"q":3, "nom":"Kanal", "misol":"Instagram, TV"},
+        {"q":4, "nom":"Dekodlash", "misol":"Talqin qilish"},
+        {"q":5, "nom":"Qabul qiluvchi", "misol":"Sayyoh"} ],
+        "shovqin": {"q":6, "t":"SHOVQIN butun jarayonga ta'sir qiladi"},
+        "aloqa": {"q":7, "t":"TESKARI ALOQA jo'natuvchiga qaytadi"},
+        "izoh": {"q":7, "t":"Shennon–Uiver va Shramm modellari"} },
+      "matn": "Endi kommunikatsiya jarayoni. Uni turizm misolida ko'ramiz. {1}Jo'natuvchi — xabarni yuboruvchi, masalan, tur operator. {2}Kodlash — fikrni so'z, rasm va videoga aylantirish. {3}Kanal — xabar boradigan yo'l: Instagram yoki televizor. {4}Dekodlash — qabul qiluvchi xabarni o'zicha talqin qilishi. {5}Qabul qiluvchi — bizning sayyoh. {6}Butun jarayonga shovqin ta'sir qiladi: boshqa reklamalar, chalg'ituvchi narsalar, noto'g'ri tushunish. {7}Va teskari aloqa — sayyohning javobi: qo'ng'iroq, izoh yoki bron — jo'natuvchiga qaytadi. Bu Shennon–Uiver va Shramm modellari."
+    },
+    {
+      "id": "toqqiz", "sarlavha": "Jarayonning 9 elementi",
+      "vizual": { "tur": "kartalar", "ustun": 3, "ixcham": true, "kartalar": [
+        {"q":1, "i":"1", "nom":"Jo'natuvchi", "izoh":"Tur operator"},
+        {"q":1, "i":"2", "nom":"Kodlash", "izoh":"Fikr → video, matn"},
+        {"q":1, "i":"3", "nom":"Xabar", "izoh":"«3 kunda 3 shahar»"},
+        {"q":2, "i":"4", "nom":"Kanal (media)", "izoh":"Instagram, TV"},
+        {"q":2, "i":"5", "nom":"Dekodlash", "izoh":"Sayyoh talqini"},
+        {"q":2, "i":"6", "nom":"Qabul qiluvchi", "izoh":"Sayyoh"},
+        {"q":3, "i":"7", "nom":"Javob reaksiyasi", "izoh":"Qiziqdi, saytga kirdi"},
+        {"q":3, "i":"8", "nom":"Teskari aloqa", "izoh":"Izoh, qo'ng'iroq, bron"},
+        {"q":3, "i":"9", "nom":"Shovqin", "izoh":"Boshqa reklamalar, chalg'ish", "urgu":true} ] },
+      "matn": "Kotler bu jarayonni to'qqiz elementga ajratadi — oraliqda aynan shu so'raladi. {1}Jo'natuvchi, kodlash va xabarning o'zi — masalan, «3 kunda 3 shahar». {2}Kanal yoki media, dekodlash va qabul qiluvchi. {3}Keyin javob reaksiyasi — sayyoh qiziqib saytga kirdi; teskari aloqa — izoh, qo'ng'iroq yoki bron; va hamma joyda ta'sir qiladigan shovqin. Eng muhim xulosa: samaradorlik xabar auditoriyaning tajriba maydoniga mos kodlanishiga bog'liq. Ya'ni xorijiy sayyohga «palov» so'zi tushunarsiz bo'lsa, uni rasm va tushuntirish bilan kodlash kerak."
+    },
+    {
+      "id": "promo", "sarlavha": "Promoushn-miks: 8 ta element",
+      "vizual": { "tur": "kartalar", "ustun": 4, "ixcham": true, "kartalar": [
+        {"q":1, "i":"📣", "nom":"Reklama", "izoh":"Pullik, ommaviy, shaxssiz"},
+        {"q":2, "i":"🏷️", "nom":"Sotuvni rag'batlantirish", "izoh":"Chegirma, kupon, bonus"},
+        {"q":3, "i":"🎪", "nom":"Tadbirlar", "izoh":"Festival, ko'rgazma"},
+        {"q":4, "i":"📰", "nom":"PR", "izoh":"Imij va ishonch"},
+        {"q":5, "i":"#️⃣", "nom":"Ijtimoiy media", "izoh":"Kontent va muloqot"},
+        {"q":6, "i":"📱", "nom":"Mobil marketing", "izoh":"Ilova, push, SMS"},
+        {"q":7, "i":"✉️", "nom":"To'g'ridan-to'g'ri", "izoh":"E-mail, CRM"},
+        {"q":8, "i":"🤵", "nom":"Shaxsiy sotuv", "izoh":"Yuzma-yuz muloqot"} ] },
+      "matn": "Endi marketing kommunikatsiyasi kompleksi, ya'ni promoushn-miks. Zamonaviy tarkibda sakkizta element bor. {1}Reklama — pullik, ommaviy va shaxssiz murojaat. {2}Sotuvni rag'batlantirish — chegirma, kupon, bonus. {3}Tadbirlar — festival va ko'rgazmalar. {4}PR — jamoatchilik bilan aloqalar: imij va ishonch. {5}Ijtimoiy media — kontent va muloqot. {6}Mobil marketing — ilova, push xabar va SMS. {7}To'g'ridan-to'g'ri marketing — e-mail va CRM. {8}Va shaxsiy sotuv — yuzma-yuz muloqot. Klassik tarkibda reklama, sotuvni rag'batlantirish, PR, shaxsiy sotuv va to'g'ridan-to'g'ri marketing bo'lgan; zamonaviysiga tadbirlar, ijtimoiy media va mobil marketing qo'shildi."
+    },
+    {
+      "id": "imk", "sarlavha": "IMK: integratsiya nima beradi?",
+      "vizual": { "tur": "ikki_ustun",
+        "chap": {"i":"✕", "nom":"Integratsiyasiz", "qatorlar":[ {"q":1,"t":"Har bir kanal o'z gapini aytadi","ijobiy":false}, {"q":1,"t":"TV — hashamat, Instagram — arzonlik","ijobiy":false}, {"q":2,"t":"Iste'molchi chalkashadi","ijobiy":false}, {"q":2,"t":"Byudjet sochilib ketadi","ijobiy":false} ]},
+        "ong": {"i":"✓", "nom":"IMK bilan", "qatorlar":[ {"q":3,"t":"Bitta ovoz, bitta obraz, bitta g'oya","ijobiy":true}, {"q":4,"t":"Kanallar bir-birini kuchaytiradi","ijobiy":true}, {"q":4,"t":"Ishonch va eslab qolish ortadi","ijobiy":true}, {"q":4,"t":"Xarajat samaraliroq","ijobiy":true} ]} },
+      "matn": "Bu sakkiz element alohida-alohida ishlasa nima bo'ladi? {1}Integratsiyasiz holatda har bir kanal o'z gapini aytadi: televizorda hashamat, Instagramda esa arzonlik. {2}Natijada iste'molchi chalkashadi, byudjet esa sochilib ketadi. {3}Integratsiyalashgan marketing kommunikatsiyalari, qisqasi IMK, esa bitta ovoz, bitta obraz va bitta g'oya demakdir. {4}Natijada kanallar bir-birini kuchaytiradi, ishonch va eslab qolish ortadi, xarajat esa samaraliroq bo'ladi."
+    },
+    {
+      "id": "peso", "sarlavha": "PESO modeli",
+      "vizual": { "tur": "kartalar", "ustun": 2, "kartalar": [
+        {"q":1, "i":"P", "nom":"Paid — to'lanadigan", "izoh":"Reklama, targeting"},
+        {"q":2, "i":"E", "nom":"Earned — ishlab topilgan", "izoh":"OAVdagi maqolalar, sharhlar"},
+        {"q":3, "i":"S", "nom":"Shared — ulashilgan", "izoh":"Repost, UGC"},
+        {"q":4, "i":"O", "nom":"Owned — o'ziniki", "izoh":"Sayt, Telegram-kanal"} ] },
+      "matn": "Zamonaviy media kanallarini tasniflashning qulay usuli — PESO modeli. {1}P — Paid, to'lanadigan media: reklama va targeting, ya'ni pul to'lab olingan e'tibor. {2}E — Earned, ishlab topilgan media: OAVdagi maqolalar va mijozlar sharhlari. Buni sotib olib bo'lmaydi, faqat ishlab topiladi. {3}S — Shared, ulashilgan media: repostlar va foydalanuvchilar yaratgan kontent. {4}O — Owned, o'ziniki: kompaniyaning sayti va Telegram kanali. Kuchli brend to'rttalasini birga ishlatadi."
+    },
+    {
+      "id": "turlar", "sarlavha": "Reklama turlari: tasniflash",
+      "vizual": { "tur": "jadval", "ustunlar": ["Belgisi", "Turlari"], "qatorlar": [
+        {"q":1, "a":"🎯 Maqsadi", "b":"Axborot beruvchi · Ishontiruvchi · Eslatuvchi"},
+        {"q":2, "a":"📦 Obyekti", "b":"Tovar · Korporativ · Ijtimoiy · Destinatsiya"},
+        {"q":3, "a":"👥 Auditoriya", "b":"B2C · B2B"},
+        {"q":4, "a":"🗺️ Hudud", "b":"Mahalliy · Milliy · Xalqaro"},
+        {"q":5, "a":"📺 Vosita", "b":"TV · Radio · OOH · Internet · Transport"},
+        {"q":6, "a":"🧠 Ta'sir usuli", "b":"Ratsional · Emotsional"} ] },
+      "matn": "Endi reklamaning o'ziga o'tamiz. Reklama bir necha belgi bo'yicha tasniflanadi. {1}Maqsadiga ko'ra: axborot beruvchi, ishontiruvchi va eslatuvchi. {2}Obyektiga ko'ra: tovar, korporativ, ijtimoiy va destinatsiya reklamasi — ya'ni butun bir shahar yoki mamlakatni reklama qilish. {3}Auditoriyasiga ko'ra: B2C — oddiy iste'molchiga, B2B — biznesga. {4}Hududiga ko'ra: mahalliy, milliy va xalqaro. {5}Vositasiga ko'ra: televideniye, radio, tashqi, internet va transport. {6}Ta'sir usuliga ko'ra: ratsional — mantiq va raqamlar bilan, emotsional — his-tuyg'u bilan."
+    },
+    {
+      "id": "xususiyat", "sarlavha": "Reklamaning kommunikativ xususiyatlari",
+      "vizual": { "tur": "kartalar", "ustun": 2, "kartalar": [
+        {"q":1, "i":"👥", "nom":"Ommaviylik", "izoh":"Bir vaqtda ko'p odamga, hammaga bir xil xabar"},
+        {"q":2, "i":"💳", "nom":"To'lovlilik", "izoh":"Joy va vaqt uchun to'lanadi — xabarni reklama beruvchi nazorat qiladi"},
+        {"q":3, "i":"🔁", "nom":"Takrorlanuvchanlik", "izoh":"Bitta xabar ko'p marta — esda qoladi"},
+        {"q":4, "i":"🎨", "nom":"Ekspressivlik", "izoh":"Rang, tovush, tasvir bilan yorqin ta'sir"} ] },
+      "matn": "Reklamaning asosiy kommunikativ xususiyatlari to'rtta. {1}Ommaviylik — xabar bir vaqtda juda ko'p odamga yetadi va hammaga bir xil. {2}To'lovlilik — reklama joyi va vaqti uchun pul to'lanadi, shuning uchun xabarni reklama beruvchining o'zi nazorat qiladi. {3}Takrorlanuvchanlik — bitta xabarni ko'p marta takrorlash mumkin, bu esda qolishga yordam beradi. {4}Ekspressivlik — rang, tovush va tasvir orqali xabarni yorqin va ta'sirchan ko'rsatish."
+    },
+    {
+      "id": "aida", "sarlavha": "AIDA: reklama qanday ishlaydi?",
+      "vizual": { "tur": "voronka", "bosqichlar": [
+        {"q":1, "harf":"A", "nom":"Attention — E'tibor", "misol":"Registon tongi kadri"},
+        {"q":2, "harf":"I", "nom":"Interest — Qiziqish", "misol":"«3 kunda 3 shahar»"},
+        {"q":3, "harf":"D", "nom":"Desire — Xohish", "misol":"Palov, ipak, hunarmandlar"},
+        {"q":4, "harf":"A", "nom":"Action — Harakat", "misol":"«Hozir bron qiling»"} ],
+        "izoh": {"q":5, "t":"AIDA — E. Sent-Elmo Lyuis, 1898. Keyinchalik 5-bosqich qo'shilgan: S — Satisfaction (qoniqish)"} },
+      "matn": "Reklama qanday ishlaydi? Buni AIDA modeli tushuntiradi. Uni 1898 yilda Elmo Lyuis taklif qilgan. {1}A — Attention, e'tibor: avval odamni to'xtatish kerak, masalan, Registon tongidagi kadr bilan. {2}I — Interest, qiziqish: «3 kunda 3 shahar» degan taklif. {3}D — Desire, xohish: palov, ipak va hunarmandlar — his uyg'otamiz. {4}A — Action, harakat: «Hozir bron qiling». {5}Keyinchalik modelga beshinchi bosqich — qoniqish qo'shilgan, chunki mamnun mijoz qaytib keladi va boshqalarga tavsiya qiladi."
+    },
+    {
+      "id": "bozor", "sarlavha": "Global reklama bozori: 2026",
+      "vizual": { "tur": "raqamlar", "raqamlar": [
+        {"q":1, "matnSon":"$1,3 trln", "izoh":"global reklama daromadi (WPP Media, 2026 prognoz)"},
+        {"q":2, "matnSon":"+8,9%", "izoh":"2026-yilda kutilayotgan o'sish"},
+        {"q":3, "son":69, "old":"", "ort":"%", "izoh":"raqamli reklama ulushi (dentsu)"},
+        {"q":4, "son":93, "old":"", "ort":"%", "izoh":"marketologlar AI'dan kontent uchun foydalanadi (Ahrefs)"} ],
+        "manba": "Manbalar: WPP Media (iyun 2026), dentsu (2026), Ahrefs (2026)" },
+      "matn": "Endi raqamlar. {1}2026 yilda global reklama daromadi 1 butun 3 trillion dollar bo'lishi prognoz qilinmoqda. {2}O'sish 8 butun 9 foiz. {3}Raqamli reklamaning ulushi 69 foiz. {4}Va marketologlarning 93 foizi kontent yaratishda sun'iy intellektdan foydalanadi. Bu zamonaviy tendensiya: raqamli kanallar va sun'iy intellekt kommunikatsiyani tobora ko'proq belgilamoqda."
+    },
+    {
+      "id": "tarkib", "sarlavha": "Reklama xarajatlari tarkibi",
+      "vizual": { "tur": "ulush", "qismlar": [ {"nom":"Raqamli", "son":68.7}, {"nom":"An'anaviy (TV, bosma, radio, OOH)", "son":31.3} ],
+        "yon": [ {"q":2, "t":"📈 Riteyl-media: +14,1%"}, {"q":2, "t":"🎬 Onlayn video: +11,5%"}, {"q":2, "t":"💬 Ijtimoiy media: +11,4%"} ],
+        "manba": "Manba: dentsu Global Ad Spend Forecasts, dekabr 2025 (2026 prognozi)" },
+      "matn": "Reklama xarajatlari tarkibini ko'ramiz. {1}Raqamli reklama 68 butun 7 foiz, an'anaviy — ya'ni televizor, bosma nashrlar, radio va tashqi reklama — 31 butun 3 foiz. {2}Eng tez o'sayotgan yo'nalishlar: riteyl-media — 14 butun 1 foiz, onlayn video — 11 butun 5 foiz va ijtimoiy media — 11 butun 4 foiz."
+    },
+    {
+      "id": "qonun", "sarlavha": "«Reklama to'g'risida»gi Qonun",
+      "vizual": { "tur": "kartalar", "ustun": 2, "kartalar": [
+        {"q":1, "i":"⚖️", "nom":"O'RQ-776", "izoh":"07.06.2022 imzolangan, sentabrda kuchga kirgan"},
+        {"q":2, "i":"🗣️", "nom":"Davlat tilida", "izoh":"Reklama davlat tilida tarqatiladi"},
+        {"q":3, "i":"💊", "nom":"Dori reklamasi", "izoh":"Mashhur shaxslar va shifokorlar ishtiroki taqiqlangan"},
+        {"q":4, "i":"🧒", "nom":"Voyaga yetmaganlar", "izoh":"Himoya qilish normalari kuchaytirilgan"} ] },
+      "matn": "Reklama faoliyati qonun bilan tartibga solinadi. {1}«Reklama to'g'risida»gi Qonun — O'RQ 776 — 2022 yil 7 iyunda imzolangan va sentabrda kuchga kirgan. {2}Asosiy talablardan biri: reklama davlat tilida tarqatiladi. {3}Dori vositalari reklamasida mashhur shaxslar va shifokorlar ishtiroki taqiqlangan. {4}Voyaga yetmaganlarni himoya qilish normalari kuchaytirilgan."
+    },
+    {
+      "id": "keys", "sarlavha": "Keys: O'zbekiston turizm brendi",
+      "vizual": { "tur": "keys",
+        "vaziyat": [ {"q":1,"t":"BBC News: «Sunrise in the Cities of Uzbekistan» (2025)"}, {"q":2,"t":"TTG Rimini, CITM–2025 ko'rgazmalarida milliy stend"}, {"q":2,"t":"Pekin, Budapesht LED-ekranlarida video roliklar"} ],
+        "savol": {"q":3, "t":"Promoushn-miksning qaysi elementlari ishlatilgan?"},
+        "javoblar": [ {"q":4,"t":"📣 Reklama — BBC roliklari, LED-ekranlar"}, {"q":5,"t":"🎪 Tadbirlar — xalqaro ko'rgazmalar"}, {"q":6,"t":"📰 PR — milliy stend, OAV e'tibori → imij"} ] },
+      "matn": "Keys: O'zbekiston turizm brendi dunyoda. {1}2025 yilda BBC News'da «Sunrise in the Cities of Uzbekistan» kampaniyasi efirga uzatildi. {2}TTG Rimini va CITM 2025 xalqaro ko'rgazmalarida milliy stend ochildi, Pekin va Budapeshtdagi LED ekranlarda video roliklar ko'rsatildi. {3}Savol: bu yerda promoushn-miksning qaysi elementlari ishlatilgan? {4}Birinchidan, reklama: BBC'dagi roliklar va shahar ekranlaridagi videolar — pullik, ommaviy murojaat. {5}Ikkinchidan, tadbirlar: xalqaro turizm ko'rgazmalari. {6}Uchinchidan, PR: milliy stend va xalqaro OAV e'tibori orqali imij yaratish. Barchasi bitta g'oya atrofida birlashgan — bu IMK ning yaxshi namunasi."
+    },
+    {
+      "id": "blits", "sarlavha": "Blits-savol",
+      "vizual": { "tur": "savol", "savol": "Qaysi vosita eng yuqori ishonchga ega, lekin kompaniya uni eng kam nazorat qiladi?",
+        "variantlar": ["A · TV reklama", "B · Og'izaki tavsiya", "C · Chegirma kuponi", "D · Banner"], "togri": 1, "ochish": 2,
+        "izoh": "Og'izaki tavsiya — PESO'da Earned media" },
+      "matn": "Blits-savol. {1}Qaysi vosita eng yuqori ishonchga ega, lekin kompaniya uni eng kam nazorat qiladi? Variantlar ekranda. Bir oz o'ylab ko'ring. {2}To'g'ri javob — B, og'izaki tavsiya. Odamlar tanishlarining gapiga reklamadan ko'ra ko'proq ishonadi, lekin kompaniya ular nima deyishini boshqara olmaydi. PESO modelida bu ishlab topilgan media."
+    },
+    {
+      "id": "xulosa", "sarlavha": "Xulosa",
+      "vizual": { "tur": "royxat", "qatorlar": [
+        {"q":1, "t":"Marketing kommunikatsiyasi — kompaniya va iste'molchi o'rtasidagi ikki tomonlama muloqot tizimi: xabardor qilish, ishontirish, eslatish, munosabatlarni mustahkamlash."},
+        {"q":2, "t":"Kommunikatsiya jarayoni 9 elementdan iborat; samaradorlik xabarning auditoriya «tajriba maydoni»ga mos kodlanishiga bog'liq."},
+        {"q":3, "t":"Zamonaviy promoushn-miks 8 elementdan iborat va ular IMK tamoyili asosida yagona strategiyaga birlashtiriladi."},
+        {"q":4, "t":"Reklama turli belgilar bo'yicha tasniflanadi; ommaviylik, to'lovlilik, takrorlanuvchanlik, ekspressivlik xususiyatlariga ega; O'RQ-776 Qonun bilan tartibga solinadi."} ] },
+      "matn": "Xulosa qilamiz. {1}Marketing kommunikatsiyasi — kompaniya va iste'molchi o'rtasidagi ikki tomonlama muloqot tizimi: u xabardor qiladi, ishontiradi, eslatadi va munosabatlarni mustahkamlaydi. {2}Kommunikatsiya jarayoni to'qqiz elementdan iborat, samaradorlik esa xabarning auditoriya tajriba maydoniga mos kodlanishiga bog'liq. {3}Zamonaviy promoushn-miks sakkiz elementdan iborat va ular IMK tamoyili asosida yagona strategiyaga birlashtiriladi. {4}Reklama turli belgilar bo'yicha tasniflanadi, ommaviylik, to'lovlilik, takrorlanuvchanlik va ekspressivlik xususiyatlariga ega va «Reklama to'g'risida»gi Qonun bilan tartibga solinadi."
+    },
+    {
+      "id": "oraliq", "sarlavha": "Oraliqqa tayyorgarlik",
+      "vizual": { "tur": "yakun", "qatorlar": [ {"q":1,"t":"📝 Nazorat savollariga namunaviy javoblar"}, {"q":1,"t":"✅ 10 savollik test"}, {"q":1,"t":"✍️ AIDA mashqi"}, {"q":1,"t":"📖 Atamalar lug'ati"} ], "ost": "Pastga tushing ↓" },
+      "matn": "Video ostida nazorat savollariga namunaviy javoblar, test, AIDA mashqi va atamalar lug'ati bor. {1}Ayniqsa kommunikatsiya jarayonining to'qqiz elementini va AIDA modelini o'z misolingiz bilan tushuntira oling. Omad!"
+    }
+  ],
+  "savollar": [
+    { "s": "Marketing kommunikatsiyasi tushunchasini ta'riflang va uning asosiy vazifalarini sanab bering",
+      "javob": "<p><b>Marketing kommunikatsiyasi</b> (F. Kotler) — kompaniya o'z tovar va brendlari haqida iste'molchilarga bevosita yoki bilvosita axborot berish, ularni ishontirish va eslatish vositalari tizimi. Bu bir tomonlama e'lon emas, kompaniya va iste'molchi o'rtasidagi <b>ikki tomonlama muloqot</b>.</p><p><b>Vazifalari:</b></p><ul><li><b>Xabardor qilish</b> — yangi tovar yoki yo'nalish haqida aytish (yangi tur ochildi);</li><li><b>Ishontirish</b> — nega aynan bizni tanlash kerakligini isbotlash;</li><li><b>Eslatish</b> — mavjud mijoz brendni unutmasligi;</li><li><b>Imij yaratish va munosabatlarni mustahkamlash</b> — ishonch, obro', sodiqlik.</li></ul>" },
+    { "s": "Kommunikatsiya jarayonining to'qqiz elementini turizm misolida tushuntiring",
+      "javob": "<ol style='margin-left:18px'><li><b>Jo'natuvchi</b> — tur operator;</li><li><b>Kodlash</b> — g'oyani so'z, rasm, videoga aylantirish;</li><li><b>Xabar</b> — «3 kunda 3 shahar» roligi;</li><li><b>Kanal (media)</b> — Instagram, TV;</li><li><b>Dekodlash</b> — sayyoh xabarni o'zicha tushunishi;</li><li><b>Qabul qiluvchi</b> — potentsial sayyoh;</li><li><b>Javob reaksiyasi</b> — qiziqdi, saytga kirdi;</li><li><b>Teskari aloqa</b> — izoh, qo'ng'iroq, bron (jo'natuvchiga qaytadi);</li><li><b>Shovqin</b> — boshqa reklamalar, chalg'ish, noto'g'ri tushunish.</li></ol><p>Asosiy xulosa: samaradorlik xabarning auditoriya <b>tajriba maydoni</b>ga mos kodlanishiga bog'liq — xorijlik sayyohga tushunarli til va obrazlar bilan gapirish kerak.</p>" },
+    { "s": "«Shovqin» tushunchasi nima va uni kamaytirish uchun qanday choralar ko'rish mumkin?",
+      "javob": "<p><b>Shovqin</b> — xabarning to'g'ri yetib borishi va tushunilishiga xalaqit beradigan har qanday omil: raqobatchi reklamalar ko'pligi (klatter), texnik nosozlik, til va madaniy farq, chalg'ituvchi muhit, juda murakkab xabar.</p><p><b>Kamaytirish choralari:</b></p><ul><li>auditoriyani to'g'ri tanlash (targeting);</li><li>oddiy, aniq va bitta g'oyali xabar;</li><li>auditoriya tilida kodlash (tajriba maydoniga moslash);</li><li>to'g'ri kanal va vaqtni tanlash;</li><li>takrorlash (chastota);</li><li>kreativ — boshqalardan ajralib turish;</li><li>teskari aloqani kuzatib, xabarni tuzatish.</li></ul>" },
+    { "s": "Promoushn-miksning an'anaviy va zamonaviy tarkibini taqqoslang",
+      "javob": "<p><b>An'anaviy tarkib:</b> reklama, sotuvni rag'batlantirish, PR, shaxsiy sotuv (keyinroq to'g'ridan-to'g'ri marketing qo'shilgan).</p><p><b>Zamonaviy tarkib — 8 element:</b> reklama, sotuvni rag'batlantirish, tadbirlar, PR, ijtimoiy media, mobil marketing, to'g'ridan-to'g'ri marketing, shaxsiy sotuv.</p><p><b>Farqi:</b> zamonaviy tarkib raqamli va mobil kanallarni qo'shadi, kommunikatsiya ikki tomonlama bo'ladi (izoh, muloqot), natijani o'lchash va xabarni shaxsiylashtirish osonlashadi. Shuning uchun elementlar IMK tamoyili asosida birlashtiriladi.</p>" },
+    { "s": "IMK konsepsiyasining mohiyati va afzalliklari nimada?",
+      "javob": "<p><b>IMK</b> (integratsiyalashgan marketing kommunikatsiyalari) — barcha kommunikatsiya vositalarini bitta strategiya, bitta g'oya va bitta obraz atrofida birlashtirish: <b>«bitta ovoz, bitta obraz, bitta g'oya»</b>.</p><p><b>Integratsiyasiz:</b> har kanal o'z gapini aytadi (TV — hashamat, Instagram — arzonlik), iste'molchi chalkashadi, byudjet sochiladi.</p><p><b>Afzalliklari:</b> kanallar bir-birini kuchaytiradi; ishonch va eslab qolish ortadi; xarajat samaraliroq bo'ladi. Misol: O'zbekiston turizm brendi kampaniyasi — BBC roliklari, ko'rgazmalar va LED-ekranlar bitta g'oya atrofida.</p>" },
+    { "s": "PESO modeli bo'yicha media kanallarini tasniflang va har biriga misol keltiring",
+      "javob": "<ul><li><b>P — Paid (to'lanadigan):</b> reklama va targeting — Instagram'dagi targetli reklama, Google qidiruv reklamasi;</li><li><b>E — Earned (ishlab topilgan):</b> OAVdagi maqolalar, mijozlar sharhlari, og'izaki tavsiya — kun.uz'dagi maqola, TripAdvisor sharhlari;</li><li><b>S — Shared (ulashilgan):</b> repostlar, foydalanuvchilar yaratgan kontent (UGC) — sayyohning safar videosi;</li><li><b>O — Owned (o'ziniki):</b> kompaniya sayti, Telegram-kanal, ilova.</li></ul><p>Earned media eng ishonchli, lekin eng kam nazorat qilinadi; Paid — tez va boshqariladigan, lekin pullik.</p>" }
+  ],
+  "test": [
+    { "s":"Kotler bo'yicha marketing kommunikatsiyasining vazifasiga KIRMAYDI:", "v":["Xabardor qilish","Ishontirish","Eslatish","Narx belgilash"], "t":3, "iz":"Kommunikatsiya vazifalari: xabardor qilish, ishontirish, eslatish (va imij). Narx — marketing-miksning boshqa elementi." },
+    { "s":"G'oyani so'z, rasm va videoga aylantirish — jarayonning qaysi elementi?", "v":["Dekodlash","Kodlash","Kanal","Teskari aloqa"], "t":1, "iz":"Kodlash — jo'natuvchi fikrini belgilarga aylantiradi; dekodlash — qabul qiluvchi uni talqin qiladi." },
+    { "s":"Sayyohning izoh yozishi yoki bron qilishi — bu:", "v":["Shovqin","Teskari aloqa","Kodlash","Kanal"], "t":1, "iz":"Teskari aloqa — qabul qiluvchining javobi jo'natuvchiga qaytadi." },
+    { "s":"Xabarning to'g'ri yetishiga xalaqit beradigan omil:", "v":["Kanal","Shovqin","Xabar","Jo'natuvchi"], "t":1, "iz":"Shovqin butun jarayonga ta'sir qiladi: boshqa reklamalar, chalg'ish, noto'g'ri tushunish." },
+    { "s":"IMK ning mohiyati:", "v":["Har bir kanal o'z xabarini beradi","Bitta ovoz, bitta obraz, bitta g'oya","Faqat televizion reklama","Faqat raqamli kanallar"], "t":1, "iz":"IMK — barcha vositalarni yagona strategiyaga birlashtirish." },
+    { "s":"Mijozlarning internetdagi sharhlari PESO modelining qaysi qismi?", "v":["Paid","Earned","Shared","Owned"], "t":1, "iz":"Earned — ishlab topilgan media: uni sotib olib bo'lmaydi." },
+    { "s":"Kompaniyaning o'z Telegram-kanali — bu:", "v":["Paid","Earned","Shared","Owned"], "t":3, "iz":"Owned — kompaniyaning o'ziga tegishli kanallar: sayt, Telegram-kanal." },
+    { "s":"AIDA modelidagi D harfi nimani bildiradi?", "v":["Decision — qaror","Desire — xohish","Demand — talab","Delivery — yetkazish"], "t":1, "iz":"Attention → Interest → Desire (xohish) → Action." },
+    { "s":"AIDA modelini kim va qachon taklif qilgan?", "v":["F. Kotler, 1967","E. Sent-Elmo Lyuis, 1898","U. Shramm, 1954","K. Shennon, 1948"], "t":1, "iz":"AIDA — E. Sent-Elmo Lyuis, 1898. Keyinchalik «qoniqish» bosqichi qo'shilgan." },
+    { "s":"«Reklama to'g'risida»gi Qonunning raqami:", "v":["O'RQ-776","O'RQ-547","O'RQ-612","O'RQ-399"], "t":0, "iz":"O'RQ-776, 07.06.2022 imzolangan, sentabrda kuchga kirgan." }
+  ],
+  "lugat": [
+    ["Marketing kommunikatsiyasi","Kompaniyaning iste'molchilarga axborot berish, ishontirish va eslatish vositalari tizimi (Kotler)."],
+    ["Kommunikatsiya jarayoni","Xabarning jo'natuvchidan qabul qiluvchiga yetib borish yo'li: 9 element."],
+    ["Kodlash","Jo'natuvchi g'oyasini so'z, rasm, tovush, videoga aylantirish."],
+    ["Dekodlash","Qabul qiluvchining xabarni o'zicha talqin qilishi."],
+    ["Shovqin","Xabarning to'g'ri yetishi va tushunilishiga xalaqit beradigan har qanday omil."],
+    ["Teskari aloqa","Qabul qiluvchining javobi jo'natuvchiga qaytishi: izoh, qo'ng'iroq, bron."],
+    ["Javob reaksiyasi","Xabarni olgandan keyingi harakat: qiziqish, saytga kirish, xarid."],
+    ["Tajriba maydoni","Odamning bilimi, tili va madaniyati; xabar unga mos kodlansa tushunarli bo'ladi."],
+    ["Promoushn-miks","Marketing kommunikatsiyasi kompleksi: zamonaviy tarkibda 8 element."],
+    ["IMK","Integratsiyalashgan marketing kommunikatsiyalari: bitta ovoz, bitta obraz, bitta g'oya."],
+    ["PESO","Media tasnifi: Paid, Earned, Shared, Owned."],
+    ["UGC","User-Generated Content — foydalanuvchilar yaratgan kontent (sayyoh videolari, postlar)."],
+    ["PR","Jamoatchilik bilan aloqalar: imij, ishonch va obro' yaratish."],
+    ["Reklama","Pullik, ommaviy, shaxssiz murojaat; aniq reklama beruvchi nomidan."],
+    ["Destinatsiya reklamasi","Shahar, hudud yoki mamlakatni turistik maskan sifatida reklama qilish."],
+    ["B2C / B2B","Iste'molchiga (business-to-consumer) / biznesga (business-to-business) qaratilgan reklama."],
+    ["Ratsional / emotsional reklama","Mantiq va raqamlarga / his-tuyg'uga tayanadigan reklama."],
+    ["AIDA","Attention → Interest → Desire → Action: reklama xabarining bosqichlari (Lyuis, 1898)."],
+    ["USP","Unique Selling Proposition — noyob savdo taklifi: raqobatchida yo'q aniq afzallik."],
+    ["O'RQ-776","«Reklama to'g'risida»gi Qonun, 07.06.2022."]
+  ]
+}

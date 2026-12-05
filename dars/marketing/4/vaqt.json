@@ -1,0 +1,640 @@
+{
+ "kirish": {
+  "davom": 30.41,
+  "belgilar": {
+   "1": 3.85,
+   "2": 12.32,
+   "3": 19.76
+  },
+  "gaplar": [
+   [
+    0.14,
+    "Salom!"
+   ],
+   [
+    1.64,
+    "Bu to'rtinchi ma'ruza."
+   ],
+   [
+    4.0,
+    "Mavzu: jamoatchilik bilan aloqalar, ya'ni PR chora-tadbirlari, hamda PR va reklama orqali iste'molchiga psixologik ta'sir."
+   ],
+   [
+    12.47,
+    "Avval PR nima ekanini, uning modellari va vositalarini, press-reliz va inqiroz kommunikatsiyasini ko'ramiz."
+   ],
+   [
+    19.91,
+    "Keyin odamlarni nima ishontirishini — psixologik ta'sir modellarini va Chaldinining yetti tamoyilini o'rganamiz."
+   ],
+   [
+    27.51,
+    "Oxirida etika, keys va nazorat savollari."
+   ]
+  ]
+ },
+ "farq": {
+  "davom": 41.04,
+  "belgilar": {
+   "1": 7.67,
+   "2": 11.84,
+   "3": 17.0,
+   "4": 25.23,
+   "5": 34.95
+  },
+  "gaplar": [
+   [
+    0.13,
+    "PR — bu tashkilot va jamoatchilik o'rtasida o'zaro manfaatli munosabatlarni o'rnatuvchi strategik kommunikatsiya."
+   ],
+   [
+    7.83,
+    "Uni reklama bilan solishtirsak, farq yaqqol ko'rinadi."
+   ],
+   [
+    11.99,
+    "Reklamaning maqsadi — sotuv, u to'lanadigan media orqali ishlaydi."
+   ],
+   [
+    17.15,
+    "Reklamada xabar to'liq kompaniya nazoratida, lekin odamlarning unga ishonchi o'rtacha: hamma biladi, bu pullik e'lon."
+   ],
+   [
+    25.38,
+    "PR ning maqsadi esa ishonch va obro'."
+   ],
+   [
+    28.57,
+    "U ishlab topiladigan media orqali ishlaydi: jurnalist o'zi yozadi, bloger o'zi aytadi."
+   ],
+   [
+    35.1,
+    "Shuning uchun nazorat cheklangan, lekin ishonch yuqori, chunki gapni uchinchi tomon aytyapti."
+   ]
+  ]
+ },
+ "imij": {
+  "davom": 43.29,
+  "belgilar": {
+   "1": 6.27,
+   "2": 14.12,
+   "3": 30.21
+  },
+  "gaplar": [
+   [
+    0.15,
+    "Nazorat savollarida imij va reputatsiya farqi so'raladi, keling, uni aniq ajratamiz."
+   ],
+   [
+    6.42,
+    "Imij — odamlar ongidagi hozirgi tasavvur."
+   ],
+   [
+    10.01,
+    "U tez shakllanadi va reklama hamda PR orqali quriladi."
+   ],
+   [
+    14.27,
+    "Reputatsiya esa yillar davomidagi haqiqiy ish-harakatlarga asoslangan baho."
+   ],
+   [
+    19.65,
+    "U sekin quriladi, lekin bitta inqiroz bilan tez buzilishi mumkin."
+   ],
+   [
+    24.49,
+    "Qisqasi: imij — biz nima demoqchimiz, reputatsiya — biz aslida nima qilamiz."
+   ],
+   [
+    30.36,
+    "Destinatsiya imiji — sayyohlar ongidagi joy haqidagi obraz."
+   ],
+   [
+    35.12,
+    "Masalan: «Samarqand — Sharq durdonasi»."
+   ],
+   [
+    38.5,
+    "Turizm PR ining asosiy vazifasi — shu obrazni yaratish va mustahkamlash."
+   ]
+  ]
+ },
+ "modellar": {
+  "davom": 39.28,
+  "belgilar": {
+   "1": 4.65,
+   "2": 12.44,
+   "3": 19.07,
+   "4": 28.65
+  },
+  "gaplar": [
+   [
+    0.15,
+    "Jeyms Grunig va Todd Xant PR ning to'rtta modelini ajratgan."
+   ],
+   [
+    4.8,
+    "Birinchisi — press-agentlik: bir tomonlama targ'ibot, maqsad faqat e'tibor qozonish, haqiqat ikkinchi o'rinda."
+   ],
+   [
+    12.59,
+    "Ikkinchisi — jamoatchilikni xabardor qilish: bu ham bir tomonlama, lekin axborot haqqoniy."
+   ],
+   [
+    19.22,
+    "Uchinchisi — ikki tomonlama asimmetrik model: kompaniya jamoatchilik fikrini o'rganadi, lekin undan faqat ularni ishontirish uchun foydalanadi."
+   ],
+   [
+    28.8,
+    "To'rtinchisi — ikki tomonlama simmetrik model: haqiqiy muloqot va kelishuv, kompaniya ham o'zgarishga tayyor."
+   ],
+   [
+    36.52,
+    "Aynan shu model eng samarali hisoblanadi."
+   ]
+  ]
+ },
+ "pencils": {
+  "davom": 40.27,
+  "belgilar": {
+   "1": 6.03,
+   "2": 9.68,
+   "3": 13.52,
+   "4": 17.75,
+   "5": 22.0,
+   "6": 26.44,
+   "7": 30.21,
+   "8": 36.27
+  },
+  "gaplar": [
+   [
+    0.13,
+    "PR vositalarini eslab qolish uchun PENCILS so'zi, ya'ni inglizcha «qalamlar» ishlatiladi."
+   ],
+   [
+    6.18,
+    "P — Publications: nashrlar va hisobotlar."
+   ],
+   [
+    9.83,
+    "E — Events: press-konferensiya va festivallar."
+   ],
+   [
+    13.67,
+    "N — News: yangiliklar, press-reliz va media-kit."
+   ],
+   [
+    17.9,
+    "C — Community: mahalliy hamjamiyat hayotida ishtirok."
+   ],
+   [
+    22.15,
+    "I — Identity: korporativ uslub, logotip va ranglar."
+   ],
+   [
+    26.59,
+    "L — Lobbying: davlat organlari bilan aloqalar."
+   ],
+   [
+    30.36,
+    "S — Social responsibility: korporativ ijtimoiy mas'uliyat va ekologik loyihalar."
+   ],
+   [
+    36.42,
+    "Va yana bir S — Speeches: rahbarning ommaviy chiqishlari."
+   ]
+  ]
+ },
+ "reliz": {
+  "davom": 46.09,
+  "belgilar": {
+   "1": 6.75,
+   "2": 11.16,
+   "3": 19.6,
+   "4": 25.32,
+   "5": 31.35,
+   "6": 36.75
+  },
+  "gaplar": [
+   [
+    0.13,
+    "PR ning asosiy hujjati — press-reliz."
+   ],
+   [
+    3.42,
+    "Uning tuzilishi teskari piramida shaklida."
+   ],
+   [
+    6.9,
+    "Birinchi — sarlavha: qisqa va unda yangilik bo'lishi shart."
+   ],
+   [
+    11.31,
+    "Ikkinchi — lid, ya'ni birinchi abzats."
+   ],
+   [
+    14.58,
+    "U beshta savolga javob beradi: kim, nima, qachon, qayerda va nega."
+   ],
+   [
+    19.75,
+    "Uchinchi — tafsilotlar: raqamlar va faktlar, muhimidan kamroq muhimiga qarab."
+   ],
+   [
+    25.47,
+    "To'rtinchi — iqtibos: rahbar yoki ekspertning so'zi, bu matnga jonlilik beradi."
+   ],
+   [
+    31.5,
+    "Beshinchi — kompaniya haqida qisqa ma'lumot va matbuot xizmati kontaktlari."
+   ],
+   [
+    36.9,
+    "Nega teskari piramida?"
+   ],
+   [
+    39.27,
+    "Jurnalistda vaqt kam: u birinchi abzatsni o'qib qaror qiladi, shuning uchun eng muhim gap boshida turishi kerak."
+   ]
+  ]
+ },
+ "inqiroz": {
+  "davom": 47.76,
+  "belgilar": {
+   "1": 14.05,
+   "2": 21.63,
+   "3": 28.87,
+   "4": 35.88,
+   "5": 42.61
+  },
+  "gaplar": [
+   [
+    0.17,
+    "Endi inqiroz kommunikatsiyasi."
+   ],
+   [
+    2.89,
+    "Transport kompaniyasi misolida: tasavvur qiling, poyezd yo'lda soatlab to'xtab qoldi va bu haqda ijtimoiy tarmoqlarda shov-shuv boshlandi."
+   ],
+   [
+    12.21,
+    "Beshta qoida bor."
+   ],
+   [
+    14.2,
+    "Tezkorlik: birinchi «oltin soat» ichida rasmiy bayonot berish kerak, aks holda bo'shliqni mish-mishlar to'ldiradi."
+   ],
+   [
+    21.78,
+    "Haqqoniylik: faktlarni yashirmaslik — yolg'on keyin baribir ochiladi va zararni ikki barobar oshiradi."
+   ],
+   [
+    29.02,
+    "Hamdardlik: jabrlangan yo'lovchilar birinchi o'rinda — uzr so'rash, suv va ovqat, kompensatsiya."
+   ],
+   [
+    36.03,
+    "Yagona spiker: kompaniyadan faqat bitta vakil gapiradi, shunda ziddiyatli gaplar chiqmaydi."
+   ],
+   [
+    42.76,
+    "Harakat rejasi: nima qilinayotganini va natijani muntazam xabar qilib borish."
+   ]
+  ]
+ },
+ "psix": {
+  "davom": 59.25,
+  "belgilar": {
+   "1": 8.57,
+   "2": 16.79,
+   "3": 25.29,
+   "4": 37.74,
+   "5": 46.78
+  },
+  "gaplar": [
+   [
+    0.17,
+    "Ma'ruzaning ikkinchi qismi — psixologik ta'sir."
+   ],
+   [
+    3.89,
+    "Reklama odamga qanday ta'sir qilishini bir nechta model tushuntiradi."
+   ],
+   [
+    8.72,
+    "AIDA, 1898 yil: e'tibor, qiziqish, xohish, harakat — buni birinchi ma'ruzada ko'rgandik."
+   ],
+   [
+    16.94,
+    "Ta'sir iyerarxiyasi, 1961 yil: xabardorlik, bilim, yoqtirish, afzal ko'rish, ishonch va xarid."
+   ],
+   [
+    25.44,
+    "DAGMAR, 1961 yil: bexabarlikdan xabardorlikka, tushunishga, ishonchga va harakatga."
+   ],
+   [
+    33.36,
+    "Uning g'oyasi — reklama maqsadini o'lchanadigan qilib qo'yish."
+   ],
+   [
+    37.89,
+    "FCB matritsasi xaridlarni ikki o'lchov bo'yicha ajratadi: odam qanchalik jalb etilgan va u fikrlab qaror qiladimi yoki his bilan."
+   ],
+   [
+    46.93,
+    "Customer journey, ya'ni mijoz yo'li: xabardorlik, ko'rib chiqish, xarid, tajriba va tavsiya."
+   ],
+   [
+    53.68,
+    "E'tibor bering, oxirgi bosqich — tavsiya: mamnun sayyoh yangi sayyoh olib keladi."
+   ]
+  ]
+ },
+ "apellyatsiya": {
+  "davom": 34.55,
+  "belgilar": {
+   "1": 3.07,
+   "2": 12.08,
+   "3": 17.17,
+   "4": 23.81
+  },
+  "gaplar": [
+   [
+    0.18,
+    "Reklama ikki yo'l bilan ishontiradi."
+   ],
+   [
+    3.22,
+    "Ratsional apellyatsiya — fakt, raqam va mantiq: «Samarqandga ikki soatda», «hammasi kiritilgan — 299 dollar»."
+   ],
+   [
+    12.23,
+    "U qimmat va murakkab xaridlarda kuchli, chunki odam hisob-kitob qiladi."
+   ],
+   [
+    17.32,
+    "Emotsional apellyatsiya — quvonch, nostalgiya va faxr hissi: «Oilangiz bilan unutilmas tong»."
+   ],
+   [
+    23.96,
+    "Uning vositalari — storitelling, ya'ni hikoya, va musiqa."
+   ],
+   [
+    28.44,
+    "Turizmda emotsional apellyatsiya ustunlik qiladi, chunki odam joy emas, taassurot sotib oladi."
+   ]
+  ]
+ },
+ "chaldini": {
+  "davom": 44.81,
+  "belgilar": {
+   "1": 4.97,
+   "2": 13.66,
+   "3": 18.7,
+   "4": 25.49,
+   "5": 29.99,
+   "6": 35.14,
+   "7": 40.92
+  },
+  "gaplar": [
+   [
+    0.17,
+    "Robert Chaldini odamlarni ishontirishning yetti tamoyilini aniqlagan."
+   ],
+   [
+    5.12,
+    "O'zaro javob: biror narsa bepul olgan odam minnatdorlik bilan javob qaytargisi keladi — masalan, mehmonxonadagi bepul choy."
+   ],
+   [
+    13.81,
+    "Izchillik: kichik «ha» degan odam keyin katta «ha» deyishga moyil bo'ladi."
+   ],
+   [
+    18.85,
+    "Ijtimoiy isbot: «1200 ta besh yulduzli sharh» — ko'pchilik tanlagan narsa to'g'ri tuyuladi."
+   ],
+   [
+    25.64,
+    "Hokimiyat: ekspert gidning tavsiyasiga ko'proq ishonamiz."
+   ],
+   [
+    30.14,
+    "Yoqimtoylik: o'zimizga yoqqan, samimiy odamning gapiga ishonamiz."
+   ],
+   [
+    35.29,
+    "Taqchillik: «faqat 3 ta xona qoldi!»"
+   ],
+   [
+    38.46,
+    "— kam narsaning qadri baland."
+   ],
+   [
+    41.07,
+    "Birlik: «vatandoshlar uchun» — o'zimiznikilar degan his."
+   ]
+  ]
+ },
+ "blits": {
+  "davom": 24.58,
+  "belgilar": {
+   "1": 1.8,
+   "2": 9.9
+  },
+  "gaplar": [
+   [
+    0.15,
+    "Blits-savol."
+   ],
+   [
+    1.95,
+    "«Faqat 3 ta xona qoldi!»"
+   ],
+   [
+    3.49,
+    "degan xabar Chaldinining qaysi tamoyiliga asoslangan?"
+   ],
+   [
+    7.75,
+    "Variantlar ekranda."
+   ],
+   [
+    10.05,
+    "To'g'ri javob — B, taqchillik."
+   ],
+   [
+    12.72,
+    "Kam narsaning qadri baland."
+   ],
+   [
+    15.32,
+    "Lekin muhim shart: bu xabar haqiqatga mos bo'lishi kerak."
+   ],
+   [
+    19.76,
+    "Xonalar ko'p bo'lsa-yu, «3 ta qoldi» deyilsa, bu allaqachon manipulyatsiya."
+   ]
+  ]
+ },
+ "ishonch": {
+  "davom": 34.25,
+  "belgilar": {
+   "1": 4.43,
+   "2": 10.98,
+   "3": 16.63,
+   "4": 22.8
+  },
+  "gaplar": [
+   [
+    0.17,
+    "Zamonaviy tendensiya: ishonch «yaqin doira»ga ko'chmoqda."
+   ],
+   [
+    4.58,
+    "Edelman tadqiqotiga ko'ra, xodimlarning 78 foizi o'z ish beruvchisiga ishonadi."
+   ],
+   [
+    11.13,
+    "Shu bilan birga 70 foiz odam o'zidan farqli odamga ishonishga ikkilanadi."
+   ],
+   [
+    16.78,
+    "Nielsen ma'lumotiga ko'ra, 83 foiz odam do'st va oila tavsiyasiga ishonadi."
+   ],
+   [
+    22.95,
+    "Shuning uchun influenser-marketing bozori 2025 yilda 33 milliard dollarga yetdi."
+   ],
+   [
+    30.21,
+    "Xulosa: sharhlar, tavsiyalar va mikro-blogerlar kuchaymoqda."
+   ]
+  ]
+ },
+ "etika": {
+  "davom": 31.38,
+  "belgilar": {
+   "1": 5.02,
+   "2": 14.54,
+   "3": 19.6
+  },
+  "gaplar": [
+   [
+    0.14,
+    "Psixologik ta'sir kuchli qurol, shuning uchun uning etik chegaralari bor."
+   ],
+   [
+    5.17,
+    "Soxta sharhlar, yolg'on taqchillik va yashirin reklama — bu manipulyatsiya."
+   ],
+   [
+    10.78,
+    "U fosh bo'lganda obro'ga jiddiy zarar yetkazadi."
+   ],
+   [
+    14.69,
+    "«Reklama to'g'risida»gi Qonun noetik va nomaqbul reklamani taqiqlaydi."
+   ],
+   [
+    19.75,
+    "Blogerlar bilan pullik hamkorlik ochiq belgilanishi kerak, masalan, «reklama» belgisi bilan."
+   ],
+   [
+    26.16,
+    "Ishonch — PR ning asosiy kapitali, uni yo'qotish oson, qaytarish esa juda qiyin."
+   ]
+  ]
+ },
+ "keys": {
+  "davom": 48.5,
+  "belgilar": {
+   "1": 3.62,
+   "2": 14.62,
+   "3": 18.49,
+   "4": 24.22,
+   "5": 30.37,
+   "6": 36.78
+  },
+  "gaplar": [
+   [
+    0.15,
+    "Keys: media kampus va brend elchilari."
+   ],
+   [
+    3.77,
+    "2025 yilda O'zbekiston xorijiy blogerlar va jurnalistlar uchun xalqaro media kampus o'tkazdi, Janubiy Koreyada esa turizm brend elchisi tayinlandi."
+   ],
+   [
+    14.77,
+    "Press-turda jurnalist joyni o'z ko'zi bilan ko'radi."
+   ],
+   [
+    18.64,
+    "Savol: nima uchun bu usullar oddiy reklamadan ko'ra ko'proq ishonch uyg'otadi?"
+   ],
+   [
+    24.37,
+    "Birinchidan, gapni kompaniya emas, uchinchi tomon aytadi — bu ishlab topilgan media."
+   ],
+   [
+    30.52,
+    "Ikkinchidan, jurnalist va bloger joyni o'z ko'zi bilan ko'rgan — ularning hikoyasi haqiqiy."
+   ],
+   [
+    36.93,
+    "Uchinchidan, Chaldini tamoyillari ishlaydi: auditoriya o'z blogerini yoqtiradi, koreys tomoshabin uchun o'z elchisi — «biznikilardan», ko'p blogerning bir xil fikri esa ijtimoiy isbot."
+   ]
+  ]
+ },
+ "xulosa": {
+  "davom": 47.47,
+  "belgilar": {
+   "1": 1.89,
+   "2": 13.12,
+   "3": 23.56,
+   "4": 36.88
+  },
+  "gaplar": [
+   [
+    0.14,
+    "Xulosa qilamiz."
+   ],
+   [
+    2.04,
+    "PR — tashkilot va jamoatchilik o'rtasidagi o'zaro manfaatli munosabatlar tizimi; u reklamadan farqli o'laroq ishlab topiladigan media orqali ishonch va reputatsiya yaratadi."
+   ],
+   [
+    13.27,
+    "PR vositalari — press-reliz, press-tur, tadbirlar va ijtimoiy mas'uliyat loyihalari; inqirozda esa tezkorlik, haqqoniylik va hamdardlik hal qiluvchi."
+   ],
+   [
+    23.71,
+    "Iste'molchiga psixologik ta'sir AIDA, ta'sir iyerarxiyasi, DAGMAR, FCB modellari va Chaldinining yetti tamoyili orqali tushuntiriladi; turizmda emotsional apellyatsiya va storitelling ustunlik qiladi."
+   ],
+   [
+    37.03,
+    "Ishonch yaqin doiraga ko'chmoqda: sharhlar, tavsiyalar va mikro-blogerlar kuchaymoqda — lekin psixologik ta'sir faqat etik va qonuniy chegaralarda qo'llanilishi kerak."
+   ]
+  ]
+ },
+ "oraliq": {
+  "davom": 17.47,
+  "belgilar": {
+   "1": 7.56
+  },
+  "gaplar": [
+   [
+    0.18,
+    "Video ostida nazorat savollariga namunaviy javoblar, test, press-reliz konstruktori va atamalar lug'ati bor."
+   ],
+   [
+    7.71,
+    "Ayniqsa Grunig–Xant modellari, PENCILS va Chaldini tamoyillarini misol bilan ayta oling, press-relizni esa o'zingiz yozib ko'ring."
+   ],
+   [
+    16.73,
+    "Omad!"
+   ]
+  ]
+ }
+}

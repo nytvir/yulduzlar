@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marketing kommunikatsiyasi — video-dars</title>
+<meta name="description" content="Marketing kommunikatsiyasi: ovozli animatsion video-dars, nazorat savollariga javoblar, test va lug'at.">
+<meta name="theme-color" content="#0d1326">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Unbounded:wght@500;700&display=swap">
+<link rel="stylesheet" href="../pleyer.css?v=3">
+</head>
+<body>
+<main class="joy">
+  <header class="bosh">
+    <small id="fan">Marketing kommunikatsiyasi · 3-kurs</small>
+    <h1 id="sarlavha">Video-dars</h1>
+    <nav class="maruzalar" id="maruzalar" aria-label="Ma'ruzalar"></nav>
+  </header>
+
+  <div class="pleyer">
+    <div class="sahna" id="sahna">
+      <div class="sahna-nom"><b id="raqam">01</b><span id="snom"></span></div>
+      <div class="vizual" id="vizual"></div>
+      <div class="subtitr" aria-live="polite"><span id="subtitr"></span></div>
+      <div class="boshlash" id="boshlash">
+        <button type="button" id="boshlaTugma"><i>▶</i><span>Video-darsni boshlash</span><small id="davomiylik">ovozli</small></button>
+      </div>
+    </div>
+    <div class="boshqaruv">
+      <button type="button" id="oldingi" aria-label="Oldingi sahna">⏮</button>
+      <button type="button" id="ijro" aria-label="Ijro / pauza">▶</button>
+      <button type="button" id="keyingi" aria-label="Keyingi sahna">⏭</button>
+      <div class="yol" id="yol" aria-label="Sahnalar"></div>
+      <button type="button" id="tezlik" aria-label="Tezlik">1×</button>
+    </div>
+    <div class="bolimlar" id="bolimlar"></div>
+  </div>
+
+  <section class="b" id="savollar">
+    <h2>📝 Nazorat savollariga namunaviy javoblar<small>Javobni o'z so'zingiz bilan ayta olishingiz kerak</small></h2>
+    <div id="savollarRoyxat"></div>
+  </section>
+
+  <section class="b" id="test">
+    <h2>✅ Test: o'zingizni tekshiring<small>Javobni bosing — darrov izoh chiqadi</small></h2>
+    <div id="testlar"></div>
+    <div class="natija" id="testNatija">0 / 0</div>
+  </section>
+
+  <section class="b" id="vosita">
+    <h2 id="vositaNom"></h2>
+    <div id="vositaIch"></div>
+  </section>
+
+  <section class="b" id="lugat">
+    <h2>📖 Atamalar lug'ati</h2>
+    <div class="lugat" id="lugatlar"></div>
+  </section>
+
+  <footer>Manba: «Marketing kommunikatsiyasi» fani ma'ruza taqdimotlari. Statistika — taqdimotdagi manbalar bo'yicha.</footer>
+</main>
+<script src="../pleyer.js?v=3"></script>
+</body>
+</html>
