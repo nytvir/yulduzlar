@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Oraliq nazorat — 100 savol</title>
+<meta name="description" content="Marketing kommunikatsiyasi: oraliq nazorat savollari banki — 100 savol, javoblar, test va xatolar ustida ishlash.">
+<meta name="theme-color" content="#0d1326">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Unbounded:wght@500;700&display=swap">
+<link rel="stylesheet" href="../pleyer.css?v=3">
+<style>
+  .hero{color:var(--oq);border-radius:22px;padding:20px 18px;
+    background:radial-gradient(90% 80% at 80% 0%,#25306a 0%,transparent 60%),radial-gradient(70% 60% at 0% 100%,#2b1d4f 0%,transparent 60%),var(--tun)}
+  .hero small{font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--c);font-size:.75rem}
+  .hero h1{font:700 clamp(1.35rem,5vw,2rem)/1.2 var(--sar);margin:6px 0}
+  .hero p{color:var(--xira);font-weight:600;font-size:.92rem}
+  .hero a{color:var(--c)}
+  .progress{margin-top:14px}
+  .progress .chiziq{height:10px;border-radius:8px;background:#ffffff1f;overflow:hidden}
+  .progress .chiziq i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--b),var(--yashil));transition:width .6s}
+  .progress p{margin-top:6px;font-weight:800;color:var(--oq);font-size:.9rem}
+  .tablar{display:flex;gap:6px;margin:16px 0 0;overflow-x:auto;scrollbar-width:none}
+  .tablar::-webkit-scrollbar{display:none}
+  .tablar button{flex:none;padding:10px 14px;border-radius:999px;background:#fff;border:1px solid var(--chiziq2);font-weight:800;font-size:.88rem}
+  .tablar button.faol{background:var(--tun);color:#fff;border-color:var(--tun)}
+  .sozlama{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+  .sozlama label{font-weight:800;font-size:.85rem;color:var(--matn2)}
+  .sozlama select{margin-left:6px;padding:8px 10px;border-radius:10px;border:2px solid var(--chiziq2);font:700 .9rem var(--sh);background:#fff}
+  .katta{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:999px;background:var(--a);color:#fff;font-weight:800}
+  .katta.ikki{background:var(--tun)}
+  .savol-quti{padding:16px;border:1px solid var(--chiziq2);border-radius:18px}
+  .savol-bosh{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:.8rem;color:var(--matn2);margin-bottom:8px}
+  .savol-bosh .yolcha{flex:1;height:6px;margin:0 10px;border-radius:6px;background:var(--chiziq2);overflow:hidden}
+  .savol-bosh .yolcha i{display:block;height:100%;background:var(--a);transition:width .3s}
+  .savol-quti h3{font-size:1.08rem;line-height:1.4;margin-bottom:12px}
+  .savol-quti .tv button{font-size:.95rem;line-height:1.35}
+  .tv button b{display:inline-block;min-width:22px;color:var(--matn2)}
+  .oxiri{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .natija-quti{text-align:center;padding:18px;border-radius:18px;background:var(--fon)}
+  .natija-quti b{display:block;font:700 2.4rem var(--sar)}
+  .natija-quti p{font-weight:700;color:var(--matn2);margin:4px 0 12px}
+  .qidir{width:100%;padding:12px 14px;border-radius:14px;border:2px solid var(--chiziq2);font:600 1rem var(--sh);margin-bottom:12px}
+  .javob-r{padding:12px 14px;border:1px solid var(--chiziq2);border-radius:14px;margin-bottom:8px}
+  .javob-r h4{font-size:.95rem;line-height:1.4}
+  .javob-r h4 span{color:var(--matn2);margin-right:4px}
+  .javob-r .j{margin-top:6px;padding:8px 10px;border-radius:10px;background:#e6faf1;font-weight:700;font-size:.92rem}
+  .javob-r .iz{margin-top:6px;font-size:.85rem;color:var(--matn2)}
+  .javob-r .meta{margin-top:6px;display:flex;gap:10px;font-size:.78rem;font-weight:800}
+  .javob-r .meta a{color:var(--d);text-decoration:none}
+  .belgi{padding:2px 8px;border-radius:999px;font-size:.72rem;font-weight:800}
+  .belgi.ok{background:#e6faf1;color:#138a55} .belgi.yoq{background:#ffe9ec;color:#c22c44}
+  .bosh-xabar{padding:14px;border-radius:14px;background:var(--fon);font-weight:700;color:var(--matn2)}
+</style>
+</head>
+<body>
+<main class="joy">
+  <section class="hero">
+    <small>Marketing kommunikatsiyasi · Oraliq nazorat</small>
+    <h1>Savollar banki: 100 ta savol</h1>
+    <p>Imtihonda shu savollar test bo'lib tushadi. Javobni bilib emas — <b>tushunib</b> eslab qoling: har bir savol ostida izoh va qaysi ma'ruzada borligi yozilgan. <a href="../">← Video-darslar</a></p>
+    <div class="progress"><div class="chiziq"><i id="pChiziq"></i></div><p id="pMatn">O'zlashtirildi: 0 / 100</p></div>
+  </section>
+
+  <nav class="tablar" id="tablar">
+    <button type="button" data-tab="test" class="faol">🎯 Test</button>
+    <button type="button" data-tab="xato">🔁 Xatolarim <span id="xatoSoni"></span></button>
+    <button type="button" data-tab="javob">📚 Barcha javoblar</button>
+  </nav>
+
+  <section class="b" id="tab-test">
+    <div id="testSozlama">
+      <div class="sozlama">
+        <label>Savollar soni<select id="sSon"><option value="20">20</option><option value="50">50</option><option value="100">100 (hammasi)</option></select></label>
+        <label>Ma'ruza<select id="sMaruza"><option value="0">Hammasi</option><option value="1">1-ma'ruza</option><option value="2">2-ma'ruza</option><option value="3">3-ma'ruza</option><option value="4">4-ma'ruza</option></select></label>
+      </div>
+      <button class="katta" type="button" id="testBoshla">▶ Testni boshlash</button>
+      <p class="bosh-xabar" style="margin-top:12px">Maslahat: avval 20 talik testlar bilan boshlang. Xato qilgan savollaringiz «Xatolarim» bo'limiga tushadi — ularni to'g'ri yechmaguningizcha o'sha yerda turadi.</p>
+    </div>
+    <div id="testMaydon" hidden></div>
+  </section>
+
+  <section class="b" id="tab-xato" hidden>
+    <div id="xatoMaydon"></div>
+  </section>
+
+  <section class="b" id="tab-javob" hidden>
+    <input class="qidir" id="qidir" type="search" placeholder="🔎 Savol yoki so'z bo'yicha qidirish (masalan: CPM, Chaldini, fam-trip)">
+    <div id="javoblar"></div>
+  </section>
+
+  <footer>Manba: «Marketing kommunikatsiyasi» fanidan oraliq nazorat savollari banki (60411200 – «Marketing», sirtqi, 3-bosqich). Javoblar ma'ruza materiallari asosida tayyorlangan.</footer>
+</main>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
+const aralash = a => { const b = [...a]; for(let i = b.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+const KALIT = "mk-oraliq";
+let SAVOLLAR = [], holat = {};
+try{ holat = JSON.parse(localStorage.getItem(KALIT) || "{}") || {}; }catch(e){ holat = {}; }
+const saqla = () => { try{ localStorage.setItem(KALIT, JSON.stringify(holat)); }catch(e){} };
+
+function belgila(n, togri){
+  const h = holat[n] || { t:0, x:0 };
+  togri ? h.t++ : h.x++;
+  h.o = togri;            // oxirgi urinish
+  holat[n] = h; saqla(); progress();
+}
+const ozlashgan = () => SAVOLLAR.filter(q => holat[q.n]?.o === true).length;
+const xatolar = () => SAVOLLAR.filter(q => holat[q.n]?.o === false);
+
+function progress(){
+  const k = ozlashgan();
+  $("pChiziq").style.width = k + "%";
+  $("pMatn").textContent = `O'zlashtirildi: ${k} / ${SAVOLLAR.length}` + (k === SAVOLLAR.length ? " — tayyorsiz! 🎉" : "");
+  const x = xatolar().length;
+  $("xatoSoni").textContent = x ? `(${x})` : "";
+}
+
+/* ---------- Tablar ---------- */
+$("tablar").addEventListener("click", e => {
+  const b = e.target.closest("button[data-tab]"); if(!b) return;
+  document.querySelectorAll("#tablar button").forEach(x => x.classList.toggle("faol", x === b));
+  ["test","xato","javob"].forEach(t => $("tab-" + t).hidden = t !== b.dataset.tab);
+  if(b.dataset.tab === "xato") xatoTab();
+});
+
+/* ---------- Test dvigateli (bitta savol — bitta ekran) ---------- */
+function testYurit(maydon, royxat, sarlavha, tugaganda){
+  let i = 0, ball = 0;
+  const xatoQilingan = [];
+  function chiz(){
+    if(i >= royxat.length) return natija();
+    const q = royxat[i];
+    const variantlar = aralash([q.j, ...q.x]);
+    maydon.innerHTML = `<div class="savol-quti">
+      <div class="savol-bosh"><span>${esc(sarlavha)} ${i + 1}/${royxat.length}</span><div class="yolcha"><i style="width:${i / royxat.length * 100}%"></i></div><span>№${q.n} · ${q.m}-ma'ruza</span></div>
+      <h3>${esc(q.s)}</h3>
+      <div class="tv">${variantlar.map((v, k) => `<button type="button" data-v="${esc(v)}"><b>${"ABCD"[k]})</b> ${esc(v)}</button>`).join("")}</div>
+      <p class="tizoh" hidden></p>
+      <div class="oxiri" hidden><button class="katta" type="button" id="keyingi">${i + 1 < royxat.length ? "Keyingi savol →" : "Natijani ko'rish"}</button></div></div>`;
+    let javoblandi = false;
+    maydon.querySelector(".tv").addEventListener("click", e => {
+      const b = e.target.closest("button"); if(!b || javoblandi) return;
+      javoblandi = true;
+      const togri = b.dataset.v === q.j;
+      if(togri) ball++; else xatoQilingan.push(q);
+      belgila(q.n, togri);
+      b.classList.add(togri ? "togri" : "xato");
+      maydon.querySelectorAll(".tv button").forEach(x => { if(x.dataset.v === q.j) x.classList.add("togri"); });
+      const iz = maydon.querySelector(".tizoh"); iz.hidden = false;
+      iz.innerHTML = (togri ? "✅ <b>To'g'ri.</b> " : `❌ <b>To'g'ri javob:</b> ${esc(q.j)}.<br>`) + esc(q.iz) + ` <a href="../${q.m}/" style="color:var(--d);font-weight:800">📺 ${q.m}-ma'ruza</a>`;
+      maydon.querySelector(".oxiri").hidden = false;
+      $("keyingi").addEventListener("click", () => { i++; chiz(); maydon.scrollIntoView({ block:"start", behavior:"smooth" }); });
+    });
+  }
+  function natija(){
+    const foiz = Math.round(ball / royxat.length * 100);
+    maydon.innerHTML = `<div class="natija-quti"><b>${ball} / ${royxat.length}</b>
+      <p>${foiz}% — ${foiz >= 86 ? "a'lo! 🎉" : foiz >= 71 ? "yaxshi, xatolarni qayta ko'ring" : foiz >= 55 ? "qoniqarli — xatolar ustida ishlang" : "videodarslarni qayta ko'rib chiqing"}</p>
+      <div class="oxiri" style="justify-content:center">
+        ${xatoQilingan.length ? `<button class="katta" type="button" id="xatoQayta">🔁 ${xatoQilingan.length} ta xatoni qayta yechish</button>` : ""}
+        <button class="katta ikki" type="button" id="yangiTest">↺ Yangi test</button></div></div>`;
+    $("xatoQayta")?.addEventListener("click", () => testYurit(maydon, aralash(xatoQilingan), "Qayta", tugaganda));
+    $("yangiTest").addEventListener("click", tugaganda);
+  }
+  chiz();
+}
+
+$("testBoshla").addEventListener("click", () => {
+  const son = +$("sSon").value, m = +$("sMaruza").value;
+  const hovuz = SAVOLLAR.filter(q => !m || q.m === m);
+  $("testSozlama").hidden = true; $("testMaydon").hidden = false;
+  testYurit($("testMaydon"), aralash(hovuz).slice(0, son), "Savol", () => { $("testMaydon").hidden = true; $("testSozlama").hidden = false; });
+});
+
+function xatoTab(){
+  const x = xatolar();
+  if(!x.length){ $("xatoMaydon").innerHTML = `<p class="bosh-xabar">Hozircha xato yo'q 👍 Test yechganingizda xato qilgan savollar shu yerga tushadi va to'g'ri yechmaguningizcha qoladi.</p>`; return; }
+  $("xatoMaydon").innerHTML = `<p class="bosh-xabar">${x.length} ta savolda oxirgi javobingiz xato bo'lgan. To'g'ri yechsangiz, ro'yxatdan chiqadi.</p><button class="katta" type="button" id="xatoBoshla" style="margin-top:12px">▶ Xatolarni yechish</button>`;
+  $("xatoBoshla").addEventListener("click", () => testYurit($("xatoMaydon"), aralash(x), "Xato", xatoTab));
+}
+
+/* ---------- Barcha javoblar ---------- */
+function javoblarniChiz(filtr = ""){
+  const f = filtr.trim().toLowerCase().replace(/[‘’`]/g, "'");
+  const r = SAVOLLAR.filter(q => !f || (q.s + " " + q.j + " " + q.iz).toLowerCase().includes(f));
+  $("javoblar").innerHTML = r.length ? r.map(q => {
+    const h = holat[q.n];
+    const b = h ? (h.o ? `<span class="belgi ok">✓ bilaman</span>` : `<span class="belgi yoq">✕ xato qilganman</span>`) : "";
+    return `<div class="javob-r"><h4><span>${q.n}.</span>${esc(q.s)}</h4><div class="j">✅ ${esc(q.j)}</div><div class="iz">💡 ${esc(q.iz)}</div>
+      <div class="meta"><a href="../${q.m}/">📺 ${q.m}-ma'ruza</a>${b}</div></div>`;
+  }).join("") : `<p class="bosh-xabar">Hech narsa topilmadi.</p>`;
+}
+$("qidir").addEventListener("input", e => javoblarniChiz(e.target.value));
+
+fetch("savollar.json").then(r => r.json()).then(d => {
+  SAVOLLAR = d; progress(); javoblarniChiz();
+}).catch(() => { $("testSozlama").innerHTML = "<p>Savollar yuklanmadi. Sahifani yangilang.</p>"; });
+</script>
+</body>
+</html>
